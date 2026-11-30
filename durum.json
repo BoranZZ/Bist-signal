@@ -15,8 +15,7 @@
     "PKART",
     "QUICK",
     "TAVHL",
-    "THYAO",
-    "TOASO"
+    "THYAO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -89,7 +88,7 @@
     "BVSAN": "SAT",
     "CANTE": "SAT",
     "CATES": "SAT",
-    "CCOLA": "SAT",
+    "CCOLA": "AL",
     "CELHA": "AL",
     "CEMZY": "SAT",
     "CGCAM": "AL",
@@ -247,7 +246,7 @@
     "ODAS": "SAT",
     "ODINE": "SAT",
     "OFSYM": "SAT",
-    "ONCSM": "SAT",
+    "ONCSM": "AL",
     "ONRYT": "SAT",
     "ORGE": "SAT",
     "ORZAX": "AL",
@@ -282,7 +281,7 @@
     "SARAE": "SAT",
     "SARKY": "SAT",
     "SASA": "SAT",
-    "SAYAS": "AL",
+    "SAYAS": "SAT",
     "SDTTR": "SAT",
     "SEGMN": "SAT",
     "SELEC": "SAT",
@@ -360,7 +359,23 @@
   "hafta_tarih": "2026-11-27",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "CCOLA": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-11-30"
+    },
+    "ONCSM": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-11-30"
+    },
+    "SAYAS": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-11-30"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
