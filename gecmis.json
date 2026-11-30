@@ -156,7 +156,7 @@
       "giris_fiyat": 429.0,
       "stop": 343.2,
       "durum": "açık",
-      "guncel": 376.0,
+      "guncel": 375.75,
       "anlik": -12.4,
       "tepe": 429.0
     },
@@ -167,8 +167,8 @@
       "stop": 255.0,
       "tepe": 318.75,
       "durum": "açık",
-      "guncel": 316.5,
-      "anlik": 0.8,
+      "guncel": 317.0,
+      "anlik": 1.0,
       "sinyal_tarih": "2026-11-27",
       "kural": "sma200",
       "kar_kilit": [
