@@ -13,21 +13,16 @@
     "ENERY",
     "ENTRA",
     "FRIGO",
-    "HKTM",
     "KBORU",
     "KLSER",
     "METEN",
     "MPARK",
     "ONCSM",
-    "PENTA",
     "PGSUS",
     "PKART",
     "SAYAS",
-    "TAVHL",
-    "TCKRC",
     "THYAO",
-    "VEYAS",
-    "YEOTK"
+    "VEYAS"
   ],
   "son": {
     "A1CAP": "SAT",
