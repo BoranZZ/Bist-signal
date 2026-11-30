@@ -6,7 +6,6 @@
     "BAHKM",
     "BIOEN",
     "BSOKE",
-    "CCOLA",
     "EGEGY",
     "ENERY",
     "ENTRA",
@@ -15,7 +14,8 @@
     "PKART",
     "QUICK",
     "TAVHL",
-    "THYAO"
+    "THYAO",
+    "TOASO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -310,7 +310,7 @@
     "TKNKA": "SAT",
     "TMPOL": "SAT",
     "TNZTP": "SAT",
-    "TOASO": "SAT",
+    "TOASO": "AL",
     "TRALT": "SAT",
     "TRENJ": "SAT",
     "TRGYO": "SAT",
@@ -373,6 +373,11 @@
     "SAYAS": {
       "sinyal": "SAT",
       "onceki": "AL",
+      "tarih": "2026-11-30"
+    },
+    "TOASO": {
+      "sinyal": "AL",
+      "onceki": "SAT",
       "tarih": "2026-11-30"
     }
   },
@@ -685,7 +690,10 @@
   "gunici": {
     "tarih": "2026-11-30",
     "g": [
-      "2dbde2427e1e7d50"
+      "2dbde2427e1e7d50",
+      "40e40798dbb68836",
+      "982d75687030b91d",
+      "c477c46cf33d921a"
     ]
   },
   "sabah_tarih": "2026-11-30",
