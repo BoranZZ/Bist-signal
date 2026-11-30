@@ -14,14 +14,11 @@
     "ENTRA",
     "FRIGO",
     "HKTM",
-    "KCAER",
     "ONCSM",
+    "PENTA",
     "PGSUS",
-    "PKART",
     "SAYAS",
-    "TAVHL",
-    "THYAO",
-    "VEYAS"
+    "THYAO"
   ],
   "son": {
     "A1CAP": "SAT",
