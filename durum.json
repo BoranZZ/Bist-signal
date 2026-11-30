@@ -4,8 +4,10 @@
     "ALARK",
     "BAHKM",
     "BIOEN",
+    "BSOKE",
     "BTCIM",
     "CCOLA",
+    "CELHA",
     "CITAS",
     "EGEGY",
     "ENERY",
@@ -13,12 +15,13 @@
     "FRIGO",
     "KBORU",
     "KCAER",
-    "METEN",
     "MPARK",
     "ONCSM",
     "PENTA",
+    "PGSUS",
     "PKART",
     "SAYAS",
+    "TAVHL",
     "TCKRC",
     "THYAO",
     "VEYAS"
@@ -645,7 +648,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1703517,
+  "kap_son": 1703554,
   "tk_gonderilen": {
     "tarih": "2026-11-30",
     "kodlar": []
