@@ -4,15 +4,11 @@
     "BAHKM",
     "BIOEN",
     "BSOKE",
-    "CCOLA",
-    "EGEGY",
     "ENERY",
     "ENTRA",
     "FRIGO",
     "ONCSM",
-    "PKART",
     "QUICK",
-    "TAVHL",
     "THYAO",
     "TOASO"
   ],
@@ -87,7 +83,7 @@
     "BVSAN": "SAT",
     "CANTE": "SAT",
     "CATES": "SAT",
-    "CCOLA": "AL",
+    "CCOLA": "SAT",
     "CELHA": "AL",
     "CEMZY": "SAT",
     "CGCAM": "AL",
@@ -354,37 +350,11 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-11-27",
+  "ozet_tarih": "2026-11-30",
   "hafta_tarih": "2026-11-27",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "CCOLA": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-11-30"
-    },
-    "MPARK": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-11-30"
-    },
-    "ONCSM": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-11-30"
-    },
-    "SAYAS": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-11-30"
-    },
-    "TOASO": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-11-30"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -630,7 +600,7 @@
     "TATEN": "SAT",
     "TAVHL": "SAT",
     "TCELL": "SAT",
-    "TCKRC": "AL",
+    "TCKRC": "SAT",
     "TEHOL": "SAT",
     "TERA": "SAT",
     "TGSAS": "SAT",
@@ -664,7 +634,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1703925,
+  "kap_son": 1703949,
   "tk_gonderilen": {
     "tarih": "2026-11-30",
     "kodlar": []
