@@ -16,10 +16,10 @@
     "KCAER",
     "KLSER",
     "METEN",
-    "MPARK",
+    "PENTA",
     "PKART",
     "QUICK",
-    "TAVHL",
+    "TGSAS",
     "VEYAS"
   ],
   "son": {
@@ -644,9 +644,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1703453,
+  "kap_son": 1703486,
   "tk_gonderilen": {
-    "tarih": "2026-11-27",
+    "tarih": "2026-11-30",
     "kodlar": []
   },
   "mom_ay": {
@@ -663,23 +663,18 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2026-11-27",
+    "tarih": "2026-11-30",
     "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2026-11-27",
-    "kodlar": [
-      "THYAO"
-    ]
+    "tarih": "2026-11-30",
+    "kodlar": []
   },
   "oa_tarih": "2026-11-27",
   "gunici": {
-    "tarih": "2026-11-27",
-    "g": [
-      "2dbde2427e1e7d50",
-      "2e7fc2f195421a8a"
-    ]
+    "tarih": "2026-11-30",
+    "g": []
   },
-  "sabah_tarih": "2026-11-27",
-  "makro_sabah": "2026-11-27"
+  "sabah_tarih": "2026-11-30",
+  "makro_sabah": "2026-11-30"
 }
