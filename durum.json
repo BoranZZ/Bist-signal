@@ -15,7 +15,8 @@
     "PKART",
     "QUICK",
     "TAVHL",
-    "THYAO"
+    "THYAO",
+    "TOASO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -660,7 +661,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1703894,
+  "kap_son": 1703915,
   "tk_gonderilen": {
     "tarih": "2026-11-30",
     "kodlar": []
