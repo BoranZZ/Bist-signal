@@ -1,7 +1,5 @@
 {
   "al": [
-    "AKSA",
-    "ALARK",
     "ARFYE",
     "BAHKM",
     "BIOEN",
@@ -238,7 +236,7 @@
     "MOBTL": "SAT",
     "MOGAN": "SAT",
     "MOPAS": "SAT",
-    "MPARK": "AL",
+    "MPARK": "SAT",
     "MRGYO": "SAT",
     "MRSHL": "SAT",
     "NETCD": "SAT",
@@ -364,6 +362,11 @@
     "CCOLA": {
       "sinyal": "AL",
       "onceki": "SAT",
+      "tarih": "2026-11-30"
+    },
+    "MPARK": {
+      "sinyal": "SAT",
+      "onceki": "AL",
       "tarih": "2026-11-30"
     },
     "ONCSM": {
@@ -661,7 +664,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1703915,
+  "kap_son": 1703925,
   "tk_gonderilen": {
     "tarih": "2026-11-30",
     "kodlar": []
