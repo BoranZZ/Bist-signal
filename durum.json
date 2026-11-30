@@ -5,7 +5,7 @@
     "ARFYE",
     "BAHKM",
     "BIOEN",
-    "BSOKE",
+    "BTCIM",
     "CCOLA",
     "CELHA",
     "CITAS",
@@ -19,11 +19,12 @@
     "METEN",
     "MPARK",
     "ONCSM",
+    "PENTA",
     "PGSUS",
     "PKART",
+    "SAYAS",
     "TAVHL",
     "TCKRC",
-    "TGSAS",
     "THYAO",
     "VEYAS",
     "YEOTK"
@@ -679,7 +680,9 @@
   "oa_tarih": "2026-11-27",
   "gunici": {
     "tarih": "2026-11-30",
-    "g": []
+    "g": [
+      "2dbde2427e1e7d50"
+    ]
   },
   "sabah_tarih": "2026-11-30",
   "makro_sabah": "2026-11-30"
