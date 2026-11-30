@@ -16,8 +16,8 @@
     "HKTM",
     "KCAER",
     "ONCSM",
-    "PENTA",
     "PGSUS",
+    "PKART",
     "SAYAS",
     "TAVHL",
     "THYAO",
@@ -645,7 +645,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1703568,
+  "kap_son": 1703580,
   "tk_gonderilen": {
     "tarih": "2026-11-30",
     "kodlar": []
