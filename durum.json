@@ -17,8 +17,10 @@
     "ONCSM",
     "PENTA",
     "PGSUS",
+    "PKART",
     "SAYAS",
-    "THYAO"
+    "THYAO",
+    "VEYAS"
   ],
   "son": {
     "A1CAP": "SAT",
