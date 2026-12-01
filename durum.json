@@ -7,11 +7,13 @@
     "CCOLA",
     "CITAS",
     "ENKAI",
+    "ENTRA",
     "FRIGO",
     "HKTM",
     "KBORU",
     "KCAER",
     "ONCSM",
+    "PENTA",
     "TAVHL",
     "THYAO",
     "VEYAS"
@@ -190,7 +192,7 @@
     "KAREL": "SAT",
     "KARSN": "SAT",
     "KARTN": "SAT",
-    "KATMR": "AL",
+    "KATMR": "SAT",
     "KAYSE": "SAT",
     "KBORU": "AL",
     "KCAER": "AL",
@@ -346,6 +348,7 @@
     "086f8a7d69703205",
     "0be769a36b9521e4",
     "1f9eadea25b59b84",
+    "5c6630f2ba493310",
     "7f376159709e58a8",
     "8b657f1af04933e5",
     "8c88d6acca091a1b",
@@ -354,42 +357,11 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-11-30",
+  "ozet_tarih": "2026-12-01",
   "hafta_tarih": "2026-11-27",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "BLUME": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-01"
-    },
-    "BRSAN": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-01"
-    },
-    "CCOLA": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-01"
-    },
-    "ENKAI": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-01"
-    },
-    "KATMR": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-01"
-    },
-    "KBORU": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-01"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -404,7 +376,7 @@
     "AKFIS": "AL",
     "AKFYE": "SAT",
     "AKGRT": "SAT",
-    "AKSA": "SAT",
+    "AKSA": "AL",
     "AKSEN": "SAT",
     "AKSUE": "SAT",
     "ALARK": "SAT",
@@ -451,7 +423,7 @@
     "BVSAN": "SAT",
     "CANTE": "SAT",
     "CATES": "SAT",
-    "CCOLA": "SAT",
+    "CCOLA": "AL",
     "CELHA": "AL",
     "CEMZY": "SAT",
     "CGCAM": "SAT",
@@ -669,27 +641,34 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1704830,
+  "kap_son": 1704834,
   "tk_gonderilen": {
     "tarih": "2026-12-01",
     "kodlar": []
   },
   "mom_ay": {
-    "ay": "2026-11",
+    "ay": "2026-12",
     "kodlar": [
-      "TKFEN",
-      "AHGAZ",
       "ENERY",
+      "AHGAZ",
       "TUPRS",
+      "TKFEN",
       "BRSAN",
+      "TAVHL",
+      "GARAN",
+      "CCOLA",
+      "ALARK",
       "RYSAS",
-      "GLYHO",
-      "ENJSA"
+      "AKSA",
+      "ENTRA",
+      "THYAO"
     ]
   },
   "bs_gonderilen": {
     "tarih": "2026-12-01",
-    "kodlar": []
+    "kodlar": [
+      "BRSAN"
+    ]
   },
   "d2_gonderilen": {
     "tarih": "2026-12-01",
