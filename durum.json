@@ -7,12 +7,11 @@
     "CCOLA",
     "CITAS",
     "ENKAI",
-    "ENTRA",
     "FRIGO",
+    "HKTM",
     "KBORU",
     "KCAER",
     "ONCSM",
-    "PENTA",
     "TAVHL",
     "THYAO",
     "VEYAS"
@@ -670,7 +669,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1704819,
+  "kap_son": 1704830,
   "tk_gonderilen": {
     "tarih": "2026-12-01",
     "kodlar": []
