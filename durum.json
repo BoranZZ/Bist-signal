@@ -9,10 +9,10 @@
     "ENKAI",
     "ENTRA",
     "FRIGO",
-    "HKTM",
-    "KATMR",
+    "KBORU",
     "KCAER",
     "ONCSM",
+    "PENTA",
     "TAVHL",
     "THYAO",
     "VEYAS"
@@ -193,7 +193,7 @@
     "KARTN": "SAT",
     "KATMR": "AL",
     "KAYSE": "SAT",
-    "KBORU": "SAT",
+    "KBORU": "AL",
     "KCAER": "AL",
     "KCHOL": "SAT",
     "KGYO": "SAT",
@@ -381,6 +381,11 @@
       "tarih": "2026-12-01"
     },
     "KATMR": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-01"
+    },
+    "KBORU": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-01"
@@ -665,7 +670,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1704712,
+  "kap_son": 1704819,
   "tk_gonderilen": {
     "tarih": "2026-12-01",
     "kodlar": []
