@@ -1,19 +1,18 @@
 {
   "al": [
     "ALARK",
+    "ARFYE",
     "BAHKM",
     "BIOEN",
-    "CCOLA",
     "CITAS",
     "EGEGY",
     "ENERY",
-    "ENTRA",
     "FRIGO",
     "FROTO",
-    "KBORU",
     "KLSER",
-    "MOPAS",
+    "ONCSM",
     "PGSUS",
+    "PKART",
     "QUICK",
     "TAVHL",
     "THYAO"
@@ -640,7 +639,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1704102,
+  "kap_son": 1704221,
   "tk_gonderilen": {
     "tarih": "2026-12-01",
     "kodlar": []
