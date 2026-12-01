@@ -1,12 +1,12 @@
 {
   "al": [
     "AKSA",
-    "ALARK",
     "BAHKM",
     "BIOEN",
     "BRSAN",
     "CCOLA",
     "CITAS",
+    "EGEGY",
     "ENKAI",
     "ENTRA",
     "FRIGO",
@@ -16,8 +16,7 @@
     "PGSUS",
     "QUICK",
     "TAVHL",
-    "THYAO",
-    "VEYAS"
+    "THYAO"
   ],
   "son": {
     "A1CAP": "SAT",
