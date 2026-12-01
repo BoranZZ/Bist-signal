@@ -1,14 +1,20 @@
 {
   "al": [
+    "AKSA",
+    "ALARK",
     "ARFYE",
     "BAHKM",
     "BIOEN",
     "BSOKE",
+    "CCOLA",
+    "EGEGY",
     "ENERY",
     "ENTRA",
     "FRIGO",
     "ONCSM",
+    "PKART",
     "QUICK",
+    "TAVHL",
     "THYAO",
     "TOASO"
   ],
@@ -634,9 +640,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1704019,
+  "kap_son": 1704029,
   "tk_gonderilen": {
-    "tarih": "2026-11-30",
+    "tarih": "2026-12-01",
     "kodlar": []
   },
   "mom_ay": {
@@ -653,23 +659,18 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2026-11-30",
+    "tarih": "2026-12-01",
     "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2026-11-30",
+    "tarih": "2026-12-01",
     "kodlar": []
   },
   "oa_tarih": "2026-11-30",
   "gunici": {
-    "tarih": "2026-11-30",
-    "g": [
-      "2dbde2427e1e7d50",
-      "40e40798dbb68836",
-      "982d75687030b91d",
-      "c477c46cf33d921a"
-    ]
+    "tarih": "2026-12-01",
+    "g": []
   },
-  "sabah_tarih": "2026-11-30",
-  "makro_sabah": "2026-11-30"
+  "sabah_tarih": "2026-12-01",
+  "makro_sabah": "2026-12-01"
 }
