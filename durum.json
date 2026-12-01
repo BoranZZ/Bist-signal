@@ -10,6 +10,7 @@
     "ENKAI",
     "ENTRA",
     "FRIGO",
+    "HKTM",
     "KCAER",
     "ONCSM",
     "PGSUS",
@@ -73,12 +74,12 @@
     "BIOEN": "AL",
     "BJKAS": "SAT",
     "BKRGY": "SAT",
-    "BLUME": "AL",
+    "BLUME": "SAT",
     "BMSTL": "SAT",
     "BOBET": "SAT",
     "BORLS": "SAT",
     "BRLSM": "SAT",
-    "BRSAN": "SAT",
+    "BRSAN": "AL",
     "BRYAT": "SAT",
     "BSOKE": "AL",
     "BTCIM": "SAT",
@@ -88,7 +89,7 @@
     "BVSAN": "SAT",
     "CANTE": "SAT",
     "CATES": "SAT",
-    "CCOLA": "SAT",
+    "CCOLA": "AL",
     "CELHA": "AL",
     "CEMZY": "SAT",
     "CGCAM": "AL",
@@ -123,7 +124,7 @@
     "ENDAE": "SAT",
     "ENERY": "AL",
     "ENJSA": "SAT",
-    "ENKAI": "SAT",
+    "ENKAI": "AL",
     "ENPRA": "SAT",
     "ENSRI": "SAT",
     "ENTRA": "AL",
@@ -359,7 +360,28 @@
   "hafta_tarih": "2026-11-27",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "BLUME": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-01"
+    },
+    "BRSAN": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-01"
+    },
+    "CCOLA": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-01"
+    },
+    "ENKAI": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-01"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
