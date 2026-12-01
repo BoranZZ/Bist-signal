@@ -10,10 +10,9 @@
     "ENKAI",
     "ENTRA",
     "FRIGO",
+    "HKTM",
     "KCAER",
     "ONCSM",
-    "PGSUS",
-    "PKART",
     "TAVHL",
     "THYAO",
     "VEYAS"
@@ -692,7 +691,8 @@
     "tarih": "2026-12-01",
     "g": [
       "5058e79b7a0b834a",
-      "c915c7cc20dea539"
+      "c915c7cc20dea539",
+      "d26062bb53c412c3"
     ]
   },
   "sabah_tarih": "2026-12-01",
