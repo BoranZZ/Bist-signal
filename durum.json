@@ -10,6 +10,7 @@
     "ENTRA",
     "FRIGO",
     "HKTM",
+    "KATMR",
     "KCAER",
     "ONCSM",
     "TAVHL",
@@ -190,7 +191,7 @@
     "KAREL": "SAT",
     "KARSN": "SAT",
     "KARTN": "SAT",
-    "KATMR": "SAT",
+    "KATMR": "AL",
     "KAYSE": "SAT",
     "KBORU": "SAT",
     "KCAER": "AL",
@@ -375,6 +376,11 @@
       "tarih": "2026-12-01"
     },
     "ENKAI": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-01"
+    },
+    "KATMR": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-01"
