@@ -14,10 +14,12 @@
     "KBORU",
     "KCAER",
     "KLSER",
+    "ONCSM",
     "PGSUS",
     "QUICK",
     "TAVHL",
-    "THYAO"
+    "THYAO",
+    "VEYAS"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -671,6 +673,7 @@
   "gunici": {
     "tarih": "2026-12-01",
     "g": [
+      "5058e79b7a0b834a",
       "c915c7cc20dea539"
     ]
   },
