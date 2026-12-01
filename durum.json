@@ -10,10 +10,10 @@
     "ENKAI",
     "ENTRA",
     "FRIGO",
-    "HKTM",
     "KCAER",
     "ONCSM",
     "PGSUS",
+    "PKART",
     "TAVHL",
     "THYAO",
     "VEYAS"
@@ -661,7 +661,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1704701,
+  "kap_son": 1704712,
   "tk_gonderilen": {
     "tarih": "2026-12-01",
     "kodlar": []
