@@ -3,12 +3,12 @@
     "AHGAZ",
     "AKENR",
     "BAHKM",
+    "BLUME",
     "BRSAN",
     "CITAS",
     "ENKAI",
     "FRIGO",
     "HKTM",
-    "TAVHL",
     "VEYAS"
   ],
   "son": {
@@ -67,7 +67,7 @@
     "BIOEN": "AL",
     "BJKAS": "SAT",
     "BKRGY": "SAT",
-    "BLUME": "SAT",
+    "BLUME": "AL",
     "BMSTL": "SAT",
     "BOBET": "SAT",
     "BORLS": "SAT",
@@ -365,6 +365,11 @@
       "onceki": "SAT",
       "tarih": "2026-12-02"
     },
+    "BLUME": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-02"
+    },
     "ORZAX": {
       "sinyal": "SAT",
       "onceki": "AL",
@@ -650,7 +655,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1705596,
+  "kap_son": 1705614,
   "tk_gonderilen": {
     "tarih": "2026-12-02",
     "kodlar": []
