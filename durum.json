@@ -1,10 +1,10 @@
 {
   "al": [
     "AHGAZ",
+    "AKFIS",
     "AKSA",
     "BAHKM",
     "BIOEN",
-    "BRLSM",
     "BRSAN",
     "CCOLA",
     "CITAS",
@@ -12,15 +12,10 @@
     "ENTRA",
     "FRIGO",
     "FROTO",
-    "FZLGY",
     "HKTM",
+    "KATMR",
     "KCAER",
-    "ONCSM",
-    "PENTA",
-    "PKART",
-    "TAVHL",
-    "THYAO",
-    "YEOTK"
+    "TAVHL"
   ],
   "son": {
     "A1CAP": "SAT",
