@@ -1,5 +1,6 @@
 {
   "al": [
+    "AHGAZ",
     "BAHKM",
     "BRSAN",
     "CITAS",
@@ -7,9 +8,9 @@
     "FRIGO",
     "HKTM",
     "KATMR",
-    "KCAER",
-    "PENTA",
-    "TAVHL"
+    "TAVHL",
+    "THYAO",
+    "VEYAS"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -634,7 +635,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1705278,
+  "kap_son": 1705393,
   "tk_gonderilen": {
     "tarih": "2026-12-02",
     "kodlar": []
