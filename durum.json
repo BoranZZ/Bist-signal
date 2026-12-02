@@ -1,9 +1,11 @@
 {
   "al": [
+    "AKFIS",
     "AKSA",
     "ALARK",
     "BAHKM",
     "BIOEN",
+    "BLUME",
     "BRSAN",
     "CITAS",
     "ENKAI",
@@ -16,7 +18,8 @@
     "METRO",
     "TAVHL",
     "THYAO",
-    "TUPRS"
+    "TUPRS",
+    "YEOTK"
   ],
   "son": {
     "A1CAP": "SAT",
