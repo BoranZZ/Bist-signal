@@ -7,9 +7,11 @@
     "BRSAN",
     "CITAS",
     "ENKAI",
+    "ENTRA",
     "FRIGO",
     "HKTM",
-    "KATMR",
+    "TAVHL",
+    "THYAO",
     "VEYAS"
   ],
   "son": {
@@ -635,7 +637,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1705393,
+  "kap_son": 1705421,
   "tk_gonderilen": {
     "tarih": "2026-12-02",
     "kodlar": []
@@ -666,7 +668,7 @@
     "tarih": "2026-12-02",
     "kodlar": []
   },
-  "oa_tarih": "2026-12-01",
+  "oa_tarih": "2026-12-02",
   "gunici": {
     "tarih": "2026-12-02",
     "g": []
