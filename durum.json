@@ -11,6 +11,8 @@
     "FROTO",
     "HDFGS",
     "KATMR",
+    "KBORU",
+    "KCAER",
     "TAVHL"
   ],
   "son": {
@@ -636,7 +638,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1705178,
+  "kap_son": 1705184,
   "tk_gonderilen": {
     "tarih": "2026-12-02",
     "kodlar": []
