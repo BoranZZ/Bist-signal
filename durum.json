@@ -6,14 +6,13 @@
     "BRSAN",
     "CCOLA",
     "CITAS",
+    "EGEGY",
     "ENKAI",
-    "ENTRA",
     "FRIGO",
     "HKTM",
     "KBORU",
     "KCAER",
     "ONCSM",
-    "PENTA",
     "TAVHL",
     "THYAO",
     "VEYAS"
@@ -641,9 +640,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1704852,
+  "kap_son": 1704903,
   "tk_gonderilen": {
-    "tarih": "2026-12-01",
+    "tarih": "2026-12-02",
     "kodlar": []
   },
   "mom_ay": {
@@ -665,24 +664,18 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2026-12-01",
-    "kodlar": [
-      "BRSAN"
-    ]
+    "tarih": "2026-12-02",
+    "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2026-12-01",
+    "tarih": "2026-12-02",
     "kodlar": []
   },
   "oa_tarih": "2026-12-01",
   "gunici": {
-    "tarih": "2026-12-01",
-    "g": [
-      "5058e79b7a0b834a",
-      "c915c7cc20dea539",
-      "d26062bb53c412c3"
-    ]
+    "tarih": "2026-12-02",
+    "g": []
   },
-  "sabah_tarih": "2026-12-01",
-  "makro_sabah": "2026-12-01"
+  "sabah_tarih": "2026-12-02",
+  "makro_sabah": "2026-12-02"
 }
