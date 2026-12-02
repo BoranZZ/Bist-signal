@@ -1,7 +1,6 @@
 {
   "al": [
     "AHGAZ",
-    "AKFIS",
     "AKSA",
     "BAHKM",
     "BIOEN",
@@ -12,13 +11,15 @@
     "ENTRA",
     "FRIGO",
     "FROTO",
-    "HKTM",
     "KATMR",
     "KCAER",
-    "KLSER",
+    "METRO",
+    "MOPAS",
+    "PENTA",
     "TAVHL",
     "THYAO",
-    "VEYAS"
+    "VEYAS",
+    "YEOTK"
   ],
   "son": {
     "A1CAP": "SAT",
