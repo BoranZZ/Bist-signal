@@ -6,7 +6,6 @@
     "BAHKM",
     "BIOEN",
     "BRSAN",
-    "CCOLA",
     "CITAS",
     "ENKAI",
     "ENTRA",
@@ -17,9 +16,9 @@
     "KBORU",
     "KCAER",
     "METRO",
+    "PENTA",
     "TAVHL",
-    "THYAO",
-    "YEOTK"
+    "THYAO"
   ],
   "son": {
     "A1CAP": "SAT",
