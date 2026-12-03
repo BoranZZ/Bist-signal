@@ -11,7 +11,8 @@
     "FRIGO",
     "HKTM",
     "PGSUS",
-    "SEGMN"
+    "SEGMN",
+    "TAVHL"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -636,7 +637,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706149,
+  "kap_son": 1706154,
   "tk_gonderilen": {
     "tarih": "2026-12-03",
     "kodlar": []
@@ -667,7 +668,7 @@
     "tarih": "2026-12-03",
     "kodlar": []
   },
-  "oa_tarih": "2026-12-02",
+  "oa_tarih": "2026-12-03",
   "gunici": {
     "tarih": "2026-12-03",
     "g": [
