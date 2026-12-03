@@ -1,5 +1,6 @@
 {
   "al": [
+    "AKENR",
     "AKFIS",
     "ALARK",
     "BAHKM",
@@ -7,11 +8,13 @@
     "CCOLA",
     "CITAS",
     "ENERY",
+    "ENTRA",
     "FRIGO",
+    "FZLGY",
     "HKTM",
+    "METRO",
     "MOBTL",
     "PGSUS",
-    "SEGMN",
     "TAVHL",
     "THYAO"
   ],
@@ -672,7 +675,11 @@
   "oa_tarih": "2026-12-02",
   "gunici": {
     "tarih": "2026-12-03",
-    "g": []
+    "g": [
+      "074fb82fb8f3de0f",
+      "0f151d7e837b01b8",
+      "fa6c0e91db44cc27"
+    ]
   },
   "sabah_tarih": "2026-12-03",
   "makro_sabah": "2026-12-03"
