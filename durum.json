@@ -6,11 +6,13 @@
     "BRSAN",
     "CCOLA",
     "CITAS",
+    "EGEGY",
     "ENERY",
     "ENTRA",
     "FRIGO",
     "HKTM",
-    "PGSUS"
+    "PGSUS",
+    "THYAO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -107,7 +109,7 @@
     "EDATA": "SAT",
     "EFOR": "SAT",
     "EGEEN": "SAT",
-    "EGEGY": "SAT",
+    "EGEGY": "AL",
     "EGEPO": "SAT",
     "EGGUB": "SAT",
     "EKDMR": "SAT",
@@ -362,8 +364,8 @@
       "tarih": "2026-12-03"
     },
     "EGEGY": {
-      "sinyal": "SAT",
-      "onceki": "AL",
+      "sinyal": "AL",
+      "onceki": "SAT",
       "tarih": "2026-12-03"
     },
     "EGGUB": {
@@ -671,7 +673,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706201,
+  "kap_son": 1706219,
   "tk_gonderilen": {
     "tarih": "2026-12-03",
     "kodlar": []
