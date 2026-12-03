@@ -12,6 +12,7 @@
     "FRIGO",
     "HKTM",
     "PGSUS",
+    "SSAAT",
     "THYAO"
   ],
   "son": {
@@ -289,7 +290,7 @@
     "SNGYO": "SAT",
     "SOHOE": "SAT",
     "SOKM": "SAT",
-    "SSAAT": "SAT",
+    "SSAAT": "AL",
     "SUNTK": "SAT",
     "SURGY": "SAT",
     "SVGYO": "SAT",
@@ -384,6 +385,11 @@
       "tarih": "2026-12-03"
     },
     "SEGMN": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-03"
+    },
+    "SSAAT": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-03"
@@ -673,7 +679,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706219,
+  "kap_son": 1706235,
   "tk_gonderilen": {
     "tarih": "2026-12-03",
     "kodlar": []
