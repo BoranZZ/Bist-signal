@@ -8,11 +8,9 @@
     "CITAS",
     "EGEGY",
     "ENERY",
-    "ENTRA",
     "FRIGO",
     "HKTM",
     "PGSUS",
-    "SSAAT",
     "THYAO"
   ],
   "son": {
@@ -679,7 +677,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706235,
+  "kap_son": 1706257,
   "tk_gonderilen": {
     "tarih": "2026-12-03",
     "kodlar": []
