@@ -13,7 +13,6 @@
     "FZLGY",
     "HKTM",
     "METRO",
-    "MOBTL",
     "PGSUS",
     "TAVHL",
     "THYAO"
@@ -641,7 +640,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1705836,
+  "kap_son": 1705854,
   "tk_gonderilen": {
     "tarih": "2026-12-03",
     "kodlar": []
