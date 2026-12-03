@@ -280,7 +280,7 @@
     "SASA": "SAT",
     "SAYAS": "SAT",
     "SDTTR": "SAT",
-    "SEGMN": "AL",
+    "SEGMN": "SAT",
     "SELEC": "SAT",
     "SISE": "SAT",
     "SKBNK": "SAT",
@@ -289,7 +289,7 @@
     "SNGYO": "SAT",
     "SOHOE": "SAT",
     "SOKM": "SAT",
-    "SSAAT": "AL",
+    "SSAAT": "SAT",
     "SUNTK": "SAT",
     "SURGY": "SAT",
     "SVGYO": "SAT",
@@ -353,52 +353,11 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-02",
+  "ozet_tarih": "2026-12-03",
   "hafta_tarih": "2026-11-27",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "AKFIS": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-03"
-    },
-    "EGEGY": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-03"
-    },
-    "EGGUB": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-03"
-    },
-    "METEN": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-03"
-    },
-    "PKART": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-03"
-    },
-    "SEGMN": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-03"
-    },
-    "SSAAT": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-03"
-    },
-    "ZGYO": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-03"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -413,7 +372,7 @@
     "AKFIS": "AL",
     "AKFYE": "SAT",
     "AKGRT": "SAT",
-    "AKSA": "AL",
+    "AKSA": "SAT",
     "AKSEN": "SAT",
     "AKSUE": "SAT",
     "ALARK": "SAT",
@@ -678,7 +637,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706271,
+  "kap_son": 1706289,
   "tk_gonderilen": {
     "tarih": "2026-12-03",
     "kodlar": []
