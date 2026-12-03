@@ -26,7 +26,7 @@
     "AKBNK": "SAT",
     "AKCNS": "SAT",
     "AKENR": "AL",
-    "AKFIS": "SAT",
+    "AKFIS": "AL",
     "AKFYE": "SAT",
     "AKGRT": "SAT",
     "AKHAN": "SAT",
@@ -108,9 +108,9 @@
     "EDATA": "SAT",
     "EFOR": "SAT",
     "EGEEN": "SAT",
-    "EGEGY": "AL",
+    "EGEGY": "SAT",
     "EGEPO": "SAT",
-    "EGGUB": "AL",
+    "EGGUB": "SAT",
     "EKDMR": "SAT",
     "EKGYO": "SAT",
     "EKIM": "SAT",
@@ -225,7 +225,7 @@
     "MCARD": "SAT",
     "MEGMT": "SAT",
     "MERCN": "SAT",
-    "METEN": "AL",
+    "METEN": "SAT",
     "METRO": "AL",
     "MEYSU": "SAT",
     "MGROS": "SAT",
@@ -259,7 +259,7 @@
     "PENTA": "AL",
     "PETKM": "SAT",
     "PGSUS": "AL",
-    "PKART": "AL",
+    "PKART": "SAT",
     "PRZMA": "SAT",
     "PSGYO": "SAT",
     "QUAGR": "SAT",
@@ -279,7 +279,7 @@
     "SASA": "SAT",
     "SAYAS": "SAT",
     "SDTTR": "SAT",
-    "SEGMN": "SAT",
+    "SEGMN": "AL",
     "SELEC": "SAT",
     "SISE": "SAT",
     "SKBNK": "SAT",
@@ -336,7 +336,7 @@
     "YIGIT": "SAT",
     "YKBNK": "SAT",
     "ZERGY": "SAT",
-    "ZGYO": "AL",
+    "ZGYO": "SAT",
     "ZOREN": "SAT"
   },
   "iz_kirilim_g": [
@@ -356,7 +356,43 @@
   "hafta_tarih": "2026-11-27",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "AKFIS": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-03"
+    },
+    "EGEGY": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-03"
+    },
+    "EGGUB": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-03"
+    },
+    "METEN": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-03"
+    },
+    "PKART": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-03"
+    },
+    "SEGMN": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-03"
+    },
+    "ZGYO": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-03"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -636,7 +672,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706180,
+  "kap_son": 1706185,
   "tk_gonderilen": {
     "tarih": "2026-12-03",
     "kodlar": []
