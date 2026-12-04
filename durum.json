@@ -3,18 +3,19 @@
     "AHGAZ",
     "AKFIS",
     "ALARK",
-    "ARFYE",
     "BAHKM",
     "BRSAN",
     "CCOLA",
-    "CELHA",
     "CITAS",
     "EGEGY",
     "ENERY",
     "ENKAI",
+    "ENTRA",
     "HKTM",
     "METRO",
     "QUICK",
+    "THYAO",
+    "TOASO",
     "VEYAS"
   ],
   "son": {
@@ -646,7 +647,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706946,
+  "kap_son": 1706963,
   "tk_gonderilen": {
     "tarih": "2026-12-04",
     "kodlar": []
