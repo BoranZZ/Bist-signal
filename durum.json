@@ -9,6 +9,7 @@
     "CCOLA",
     "CELHA",
     "CITAS",
+    "EGEGY",
     "ENERY",
     "ENKAI",
     "HKTM",
@@ -645,7 +646,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706937,
+  "kap_son": 1706946,
   "tk_gonderilen": {
     "tarih": "2026-12-04",
     "kodlar": []
