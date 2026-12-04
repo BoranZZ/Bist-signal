@@ -6,12 +6,11 @@
     "BRSAN",
     "CCOLA",
     "CITAS",
-    "EGEGY",
     "ENERY",
     "ENTRA",
     "FRIGO",
-    "HKTM",
     "PGSUS",
+    "SEGMN",
     "THYAO"
   ],
   "son": {
@@ -637,7 +636,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706471,
+  "kap_son": 1706494,
   "tk_gonderilen": {
     "tarih": "2026-12-04",
     "kodlar": []
