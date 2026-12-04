@@ -8,7 +8,6 @@
     "CELHA",
     "CITAS",
     "ENERY",
-    "ENTRA",
     "FRIGO",
     "METRO",
     "PGSUS",
@@ -637,7 +636,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706558,
+  "kap_son": 1706633,
   "tk_gonderilen": {
     "tarih": "2026-12-04",
     "kodlar": []
