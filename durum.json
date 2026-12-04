@@ -10,7 +10,6 @@
     "CITAS",
     "ENERY",
     "ENKAI",
-    "ENTRA",
     "FRIGO",
     "HKTM",
     "METRO",
@@ -646,7 +645,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706826,
+  "kap_son": 1706901,
   "tk_gonderilen": {
     "tarih": "2026-12-04",
     "kodlar": []
@@ -680,7 +679,9 @@
   "oa_tarih": "2026-12-04",
   "gunici": {
     "tarih": "2026-12-04",
-    "g": []
+    "g": [
+      "9c11d0588090da27"
+    ]
   },
   "sabah_tarih": "2026-12-04",
   "makro_sabah": "2026-12-04"
