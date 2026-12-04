@@ -8,10 +8,8 @@
     "CCOLA",
     "CITAS",
     "ENERY",
-    "ENKAI",
     "FRIGO",
     "METRO",
-    "PGSUS",
     "THYAO"
   ],
   "son": {
@@ -637,7 +635,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706661,
+  "kap_son": 1706714,
   "tk_gonderilen": {
     "tarih": "2026-12-04",
     "kodlar": []
