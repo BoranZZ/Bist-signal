@@ -8,8 +8,10 @@
     "BRSAN",
     "CCOLA",
     "ENERY",
+    "ENKAI",
     "FRIGO",
     "METRO",
+    "QUICK",
     "TOASO"
   ],
   "son": {
@@ -635,7 +637,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706767,
+  "kap_son": 1706777,
   "tk_gonderilen": {
     "tarih": "2026-12-04",
     "kodlar": []
