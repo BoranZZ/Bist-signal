@@ -7,10 +7,12 @@
     "CCOLA",
     "CITAS",
     "ENERY",
+    "ENKAI",
     "ENTRA",
     "FRIGO",
     "METRO",
-    "PGSUS"
+    "PGSUS",
+    "THYAO"
   ],
   "son": {
     "A1CAP": "SAT",
