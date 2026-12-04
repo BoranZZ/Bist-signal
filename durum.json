@@ -3,12 +3,16 @@
     "AKFIS",
     "ALARK",
     "BAHKM",
+    "BRSAN",
     "CCOLA",
     "CITAS",
     "ENERY",
     "ENKAI",
     "ENTRA",
-    "FRIGO"
+    "FRIGO",
+    "PGSUS",
+    "SEGMN",
+    "THYAO"
   ],
   "son": {
     "A1CAP": "SAT",
