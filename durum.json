@@ -1,18 +1,18 @@
 {
   "al": [
-    "AKENR",
     "AKFIS",
     "ALARK",
     "BAHKM",
-    "BLUME",
     "BRSAN",
     "CCOLA",
     "CITAS",
     "ENERY",
     "ENTRA",
     "FRIGO",
+    "METRO",
     "PGSUS",
-    "SEGMN"
+    "SEGMN",
+    "THYAO"
   ],
   "son": {
     "A1CAP": "SAT",
