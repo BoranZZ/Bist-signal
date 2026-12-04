@@ -4,17 +4,17 @@
     "AKFIS",
     "ALARK",
     "BAHKM",
+    "BLUME",
     "BRSAN",
     "CCOLA",
+    "CELHA",
     "CITAS",
     "EGEGY",
     "ENERY",
     "ENKAI",
-    "ENTRA",
     "HKTM",
     "METRO",
     "QUICK",
-    "THYAO",
     "TOASO",
     "VEYAS"
   ],
@@ -35,7 +35,7 @@
     "AKFYE": "SAT",
     "AKGRT": "SAT",
     "AKHAN": "SAT",
-    "AKSA": "AL",
+    "AKSA": "SAT",
     "AKSEN": "SAT",
     "AKSUE": "SAT",
     "ALARK": "AL",
@@ -358,16 +358,10 @@
     "fc9a269fa7f1b36a"
   ],
   "ozet_tarih": "2026-12-03",
-  "hafta_tarih": "2026-11-27",
+  "hafta_tarih": "2026-12-04",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "BSOKE": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-04"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -591,7 +585,7 @@
     "RTALB": "SAT",
     "RUBNS": "SAT",
     "RYGYO": "AL",
-    "RYSAS": "AL",
+    "RYSAS": "SAT",
     "SAFKR": "SAT",
     "SAHOL": "SAT",
     "SANFM": "SAT",
@@ -647,7 +641,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706963,
+  "kap_son": 1706979,
   "tk_gonderilen": {
     "tarih": "2026-12-04",
     "kodlar": []
