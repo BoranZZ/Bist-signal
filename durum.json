@@ -9,8 +9,7 @@
     "CITAS",
     "ENERY",
     "FRIGO",
-    "METRO",
-    "THYAO"
+    "METRO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -635,7 +634,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706714,
+  "kap_son": 1706748,
   "tk_gonderilen": {
     "tarih": "2026-12-04",
     "kodlar": []
