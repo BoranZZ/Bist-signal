@@ -9,8 +9,10 @@
     "ENERY",
     "ENKAI",
     "FRIGO",
+    "HKTM",
     "METRO",
-    "QUICK"
+    "QUICK",
+    "THYAO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -635,7 +637,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1706791,
+  "kap_son": 1706807,
   "tk_gonderilen": {
     "tarih": "2026-12-04",
     "kodlar": []
