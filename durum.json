@@ -12,7 +12,9 @@
     "ENKAI",
     "ENTRA",
     "HKTM",
-    "QUICK"
+    "METRO",
+    "QUICK",
+    "THYAO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -77,7 +79,7 @@
     "BRLSM": "SAT",
     "BRSAN": "AL",
     "BRYAT": "SAT",
-    "BSOKE": "AL",
+    "BSOKE": "SAT",
     "BTCIM": "SAT",
     "BUCIM": "SAT",
     "BULGS": "SAT",
@@ -357,7 +359,13 @@
   "hafta_tarih": "2026-11-27",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "BSOKE": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-04"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
