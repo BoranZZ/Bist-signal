@@ -9,7 +9,8 @@
     "CELHA",
     "ENERY",
     "HKTM",
-    "QUICK"
+    "QUICK",
+    "TOASO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -67,7 +68,7 @@
     "BIOEN": "SAT",
     "BJKAS": "SAT",
     "BKRGY": "SAT",
-    "BLUME": "AL",
+    "BLUME": "SAT",
     "BMSTL": "SAT",
     "BOBET": "SAT",
     "BORLS": "SAT",
@@ -356,6 +357,11 @@
   "alarm_tetik": [],
   "on_sinyal": {
     "BIOEN": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-07"
+    },
+    "BLUME": {
       "sinyal": "SAT",
       "onceki": "AL",
       "tarih": "2026-12-07"
@@ -665,7 +671,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1708017,
+  "kap_son": 1708021,
   "tk_gonderilen": {
     "tarih": "2026-12-07",
     "kodlar": []
