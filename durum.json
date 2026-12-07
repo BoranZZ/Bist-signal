@@ -5,15 +5,13 @@
     "ALARK",
     "ARFYE",
     "BAHKM",
-    "BLUME",
     "BRSAN",
     "CCOLA",
     "CELHA",
-    "EGEGY",
     "ENERY",
-    "ENKAI",
     "HKTM",
     "METRO",
+    "PKART",
     "TOASO",
     "VEYAS"
   ],
@@ -640,7 +638,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1707113,
+  "kap_son": 1707143,
   "tk_gonderilen": {
     "tarih": "2026-12-07",
     "kodlar": []
