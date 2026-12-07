@@ -8,7 +8,8 @@
     "ENERY",
     "HKTM",
     "PKART",
-    "QUICK"
+    "QUICK",
+    "TOASO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -664,7 +665,7 @@
     "tarih": "2026-12-07",
     "kodlar": []
   },
-  "oa_tarih": "2026-12-04",
+  "oa_tarih": "2026-12-07",
   "gunici": {
     "tarih": "2026-12-07",
     "g": []
