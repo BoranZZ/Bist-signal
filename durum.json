@@ -7,6 +7,7 @@
     "CCOLA",
     "ENERY",
     "HKTM",
+    "PKART",
     "QUICK"
   ],
   "son": {
@@ -632,7 +633,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1707382,
+  "kap_son": 1707437,
   "tk_gonderilen": {
     "tarih": "2026-12-07",
     "kodlar": []
