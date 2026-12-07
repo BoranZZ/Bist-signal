@@ -5,6 +5,7 @@
     "ALARK",
     "BAHKM",
     "CCOLA",
+    "CELHA",
     "ENERY",
     "HKTM",
     "PKART",
@@ -84,7 +85,7 @@
     "CCOLA": "AL",
     "CELHA": "AL",
     "CEMZY": "SAT",
-    "CGCAM": "AL",
+    "CGCAM": "SAT",
     "CIMSA": "SAT",
     "CITAS": "AL",
     "CRDFA": "SAT",
@@ -355,6 +356,11 @@
   "alarm_tetik": [],
   "on_sinyal": {
     "BIOEN": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-07"
+    },
+    "CGCAM": {
       "sinyal": "SAT",
       "onceki": "AL",
       "tarih": "2026-12-07"
