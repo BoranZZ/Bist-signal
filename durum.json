@@ -9,7 +9,6 @@
     "CELHA",
     "ENERY",
     "HKTM",
-    "PKART",
     "QUICK"
   ],
   "son": {
@@ -666,7 +665,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1707856,
+  "kap_son": 1708017,
   "tk_gonderilen": {
     "tarih": "2026-12-07",
     "kodlar": []
