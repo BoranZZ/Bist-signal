@@ -8,7 +8,7 @@
     "ENERY",
     "HKTM",
     "PKART",
-    "TOASO"
+    "QUICK"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -187,7 +187,7 @@
     "KATMR": "SAT",
     "KAYSE": "SAT",
     "KBORU": "SAT",
-    "KCAER": "AL",
+    "KCAER": "SAT",
     "KCHOL": "SAT",
     "KGYO": "SAT",
     "KLKIM": "SAT",
@@ -360,6 +360,11 @@
       "tarih": "2026-12-07"
     },
     "KBORU": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-07"
+    },
+    "KCAER": {
       "sinyal": "SAT",
       "onceki": "AL",
       "tarih": "2026-12-07"
