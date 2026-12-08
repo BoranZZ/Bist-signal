@@ -9,7 +9,10 @@
     "GZNMI",
     "HKTM",
     "QUAGR",
-    "THYAO"
+    "SANFM",
+    "TAVHL",
+    "THYAO",
+    "TOASO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -668,7 +671,11 @@
   "oa_tarih": "2026-12-07",
   "gunici": {
     "tarih": "2026-12-08",
-    "g": []
+    "g": [
+      "35d569bc666f9edb",
+      "4f869f4e6faadde9",
+      "be68327ef5335aed"
+    ]
   },
   "sabah_tarih": "2026-12-08",
   "makro_sabah": "2026-12-08"
