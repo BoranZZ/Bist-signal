@@ -118,7 +118,7 @@
     "ENDAE": "SAT",
     "ENERY": "AL",
     "ENJSA": "SAT",
-    "ENKAI": "AL",
+    "ENKAI": "SAT",
     "ENPRA": "SAT",
     "ENSRI": "SAT",
     "ENTRA": "AL",
@@ -154,7 +154,7 @@
     "GUBRF": "SAT",
     "GUNDG": "SAT",
     "GWIND": "SAT",
-    "GZNMI": "SAT",
+    "GZNMI": "AL",
     "HALKB": "SAT",
     "HATSN": "SAT",
     "HDFGS": "SAT",
@@ -225,11 +225,11 @@
     "MEGMT": "SAT",
     "MERCN": "SAT",
     "METEN": "SAT",
-    "METRO": "AL",
+    "METRO": "SAT",
     "MEYSU": "SAT",
     "MGROS": "SAT",
     "MIATK": "SAT",
-    "MOBTL": "SAT",
+    "MOBTL": "AL",
     "MOGAN": "SAT",
     "MOPAS": "SAT",
     "MPARK": "SAT",
@@ -241,7 +241,7 @@
     "ODAS": "SAT",
     "ODINE": "SAT",
     "OFSYM": "SAT",
-    "ONCSM": "SAT",
+    "ONCSM": "AL",
     "ONRYT": "SAT",
     "ORGE": "SAT",
     "ORZAX": "SAT",
@@ -261,7 +261,7 @@
     "PKART": "SAT",
     "PRZMA": "SAT",
     "PSGYO": "SAT",
-    "QUAGR": "SAT",
+    "QUAGR": "AL",
     "QUICK": "AL",
     "RALYH": "SAT",
     "REEDR": "SAT",
@@ -355,7 +355,38 @@
   "hafta_tarih": "2026-12-04",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "ENKAI": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-08"
+    },
+    "GZNMI": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-08"
+    },
+    "METRO": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-08"
+    },
+    "MOBTL": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-08"
+    },
+    "ONCSM": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-08"
+    },
+    "QUAGR": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-08"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
