@@ -1,14 +1,12 @@
 {
   "al": [
     "AHGAZ",
-    "AKFIS",
     "BAHKM",
     "CITAS",
     "ENERY",
     "GZNMI",
     "HKTM",
     "MOBTL",
-    "ONCSM",
     "QUAGR",
     "TOASO"
   ],
@@ -666,7 +664,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1708751,
+  "kap_son": 1708776,
   "tk_gonderilen": {
     "tarih": "2026-12-08",
     "kodlar": []
@@ -703,7 +701,8 @@
     "g": [
       "35d569bc666f9edb",
       "4f869f4e6faadde9",
-      "be68327ef5335aed"
+      "be68327ef5335aed",
+      "f06c2a0459459eaf"
     ]
   },
   "sabah_tarih": "2026-12-08",
