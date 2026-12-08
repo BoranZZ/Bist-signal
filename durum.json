@@ -3,6 +3,7 @@
     "AHGAZ",
     "AKFIS",
     "BAHKM",
+    "CCOLA",
     "CITAS",
     "ENERY",
     "GZNMI",
@@ -85,7 +86,7 @@
     "CCOLA": "AL",
     "CELHA": "AL",
     "CEMZY": "SAT",
-    "CGCAM": "AL",
+    "CGCAM": "SAT",
     "CIMSA": "SAT",
     "CITAS": "AL",
     "CRDFA": "SAT",
@@ -355,6 +356,11 @@
   "karar_kirilim_g": [],
   "alarm_tetik": [],
   "on_sinyal": {
+    "CGCAM": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-08"
+    },
     "ENKAI": {
       "sinyal": "SAT",
       "onceki": "AL",
@@ -665,7 +671,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1708837,
+  "kap_son": 1708845,
   "tk_gonderilen": {
     "tarih": "2026-12-08",
     "kodlar": []
