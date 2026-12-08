@@ -7,8 +7,8 @@
     "ENERY",
     "GZNMI",
     "HKTM",
-    "MOBTL",
-    "QUAGR"
+    "QUAGR",
+    "SARAE"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -633,7 +633,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1708189,
+  "kap_son": 1708408,
   "tk_gonderilen": {
     "tarih": "2026-12-08",
     "kodlar": []
