@@ -4,6 +4,7 @@
     "AKFIS",
     "BAHKM",
     "CCOLA",
+    "CELHA",
     "CITAS",
     "ENERY",
     "GZNMI",
@@ -241,7 +242,7 @@
     "ODAS": "SAT",
     "ODINE": "SAT",
     "OFSYM": "SAT",
-    "ONCSM": "AL",
+    "ONCSM": "SAT",
     "ONRYT": "SAT",
     "ORGE": "SAT",
     "ORZAX": "SAT",
@@ -351,47 +352,11 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-07",
+  "ozet_tarih": "2026-12-08",
   "hafta_tarih": "2026-12-04",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "CGCAM": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-08"
-    },
-    "ENKAI": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-08"
-    },
-    "GZNMI": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-08"
-    },
-    "METRO": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-08"
-    },
-    "MOBTL": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-08"
-    },
-    "ONCSM": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-08"
-    },
-    "QUAGR": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-08"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -671,7 +636,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1708881,
+  "kap_son": 1708886,
   "tk_gonderilen": {
     "tarih": "2026-12-08",
     "kodlar": []
