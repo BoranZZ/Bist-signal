@@ -124,13 +124,10 @@ tam da onların bulunacağı yer: gerçek sonuç tablodakinden <b>kötüdür</b>
 <script>
 var D=null,H={},KODLAR=[],GOSTER=20,EG_ACIK=true;
 try{EG_ACIK=localStorage.getItem("harita_eg")!=="0";}catch(e){}
-var RZ={y:["🟢","tuttu"],s:["🟡","kısmen"],r:["🔴","tutmadı"],o:["⚪","henüz ölçülmedi"],t:["🧪","test sürüyor"]};var EMS=null;
+var EMS=null;
+/*GRAFIK_JS*/
 var ANA_URL="https://boranzz.github.io/Bist-signal/harita.json";
-function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
-function sayi(v,n){if(v==null||!isFinite(v))return "—";if(n==null)n=v<1?3:2;return Number(v).toLocaleString("tr-TR",{minimumFractionDigits:n,maximumFractionDigits:n});}
 function yz(v,n){if(v==null||!isFinite(v))return "—";var s=(v*100).toLocaleString("tr-TR",{maximumFractionDigits:n==null?0:n});return "%"+s;}
-function fark(x,f){if(!x||!f)return "";var r=x/f-1;return (r>=0?"+":"−")+"%"+Math.abs(r*100).toLocaleString("tr-TR",{maximumFractionDigits:r>-0.1&&r<0.1?1:0});}
-function tr(t){if(!t)return "—";var p=String(t).split("-");return p[2]+"."+p[1]+"."+p[0];}
 function yil(t){return t?String(t).slice(0,4):"";}
 function oky(){return '<span class="oky">▲</span>';}function okk(){return '<span class="okk">▼</span>';}
 function kelMetin(k,kod){var e=k.kel,d=k.d||{},f=k.f,h="";if(!e)return "";
@@ -168,63 +165,11 @@ function svMetin(k){var s=k.sv,d=k.d||{},h="";if(!s)return "";
  h+='<p class="not">Taban süresi: '+s.sure+" hafta (kapanışlar 1,5 kat aralıkta). Uzun taban büyük ralli getirmedi.</p>";
  return h;}
 function yabMetin(k){if(!D.bayrak||!D.bayrak.yabanci||!k.yb)return "";return "<p>📊 Yabancı payı: %"+sayi(k.yb.oran,1)+"</p>";}
-function seviyeListesi(k){var L=[],s=k.sv,e=k.kel,y=k.yon,b=k.kutu&&(k.d||{}).kutu?k.kutu:null;
- if(s){L.push(["Büyük tepe","son 3 yılın en yükseği · "+tr(s.tepe_t),s.tepe,"var(--gri)","",1]);
-  L.push(["Orta nokta","tepe-dip ortası (ucuz/pahalı yarı sınırı)",s.orta,"var(--gri)","3 4",0,0,1]);
-  if(s.kilit)L.push(["Kutu üst kenarı","son 26 haftanın en yüksek kapanışı",s.kilit,"var(--kilit)","",1.4]);
-  L.push(["Değer alanı üstü","52 haftada işlemin %70'i bu aralıkta",s.vah,"var(--kutu)","2 3",0.8,0,1]);
-  L.push(["En yoğun fiyat","52 haftada en çok işlem gören fiyat",s.poc,"var(--kutu)","1 2",1]);
-  L.push(["Değer alanı altı","",s.val,"var(--kutu)","2 3",0.8,0,1]);
-  if(s.mal)L.push(["Maliyet vekili","dipten bugüne hacim ağırlıklı ortalama",s.mal,"var(--mal)","",1.4]);
-  L.push(["Büyük dip",tr(s.dip_t)+" · "+(s.dip_yas===0?"bu hafta":s.dip_yas+" hafta önce"),s.dip,"var(--gri)","",1]);}
- if(y&&y.asildi==null){L.push(["Ana tepe","büyük düşüşteki son düşen tepe",y.ana_tepe,"var(--neg)","5 3",1.2]);if(y.tepecik)L.push(["Tepecik","dipten sonraki ilk küçük tepe"+(y.tgec?" · geçildi":""),y.tepecik,"var(--neg)","1 3",1]);}
- if(b){L.push(["Kutu üstü (8 hafta)","",b.ust,"var(--kutu)","",1]);L.push(["Kutu altı (8 hafta)","",b.alt,"var(--kutu)","",1]);}
- var t=k.tb;if(t){L.push(["Kırılan tepe","🧱 tabanın tavanı = kırılan eski tepe (en yüksek fitil)",t.tv,"var(--tb)","6 3",1.3]);
-  L.push(["Taban üstü","🧱 taban bölgesi · "+tr(t.bt)+" – "+tr(t.bs)+" · "+t.n+" hafta",t.u,"var(--tb)","",1.5]);
-  L.push(["Taban altı","🧱 taban bölgesi · gövdelerin yoğunlaştığı bant",t.a,"var(--tb)","",1.5]);}
- L=L.concat(atSeviye(k));
- if(e&&e.kat>=4){L.push(["Ralli tepesi",tr(e.P_t)+" · "+sayi(e.kat,1)+" kat",e.P,"var(--kel)","4 3",0.9,0,s&&Math.abs(e.P/s.tepe-1)<0.03?1:0]);
-  L.push(["Ucuz bandı üstü","taban + rallinin %21,4'ü",e.ucuz_ust,"var(--kel)","4 3",1]);
-  L.push(["Kelepir bandı üstü","taban +%30",e.kel_ust,"var(--kel)","",1.2,0,1]);
-  L.push(["Ralli tabanı",tr(e.T_t),e.T,"var(--kel)","",1.6]);
-  L.push(["Kelepir bandı altı","tabanın %70'i",e.kel_alt,"var(--kel)","",1.2,0,1]);}
- return L;}
 function tablo(k){var L=seviyeListesi(k).slice(),f=k.f,h='<table class="sv">';L.push(["Fiyat (şimdi)","",f,"var(--ink)","",0,1]);
  L.sort(function(a,b){return (b[2]||0)-(a[2]||0);});
  L.forEach(function(r){if(r[2]==null)return;h+="<tr"+(r[6]?' class="fy"':"")+'><td><span class="nokta" style="background:'+r[3]+'"></span>'+esc(r[0])+(r[1]?'<br><span class="a">'+esc(r[1])+"</span>":"")+'</td><td class="r">'+sayi(r[2])+'</td><td class="r">'+(r[6]?"":'<span class="a">'+fark(r[2],f)+"</span>")+"</td></tr>";});
  if(k.kel&&k.kel.kat<4)h+='<tr><td colspan="3"><span class="a">Kelepir: son 5 yılda büyük ralli yok (tepe/taban '+sayi(k.kel.kat,1)+" kat; en az 4 kat gerekir).</span></td></tr>";
  return h+"</table>";}
-function grafik(k){var s=k.s||[],n=s.length;if(n<10)return "";var W=Math.max(300,Math.min(640,(window.innerWidth||640)-50)),Hh=W<480?240:260,ml=4,mr=W<480?92:118,mt=10,mb=20,pw=W-ml-mr,ph=Hh-mt-mb;
- var v=s.filter(function(x){return x!=null&&x>0;});if(v.length<5)return "";var lo=Math.min.apply(null,v),hi=Math.max.apply(null,v);
- var L=seviyeListesi(k).concat(egSeviye(k)),ic=[],dis=[];L.forEach(function(r){if(r[7])return;if(r[2]>0&&r[2]>=lo/1.7&&r[2]<=hi*1.7)ic.push(r);else if(r[2]>0)dis.push(r);});
- ic.forEach(function(r){lo=Math.min(lo,r[2]);hi=Math.max(hi,r[2]);});
- var tc=EG_ACIK&&k.eg&&k.eg.tc&&k.eg.tc.a,ta=null;if(tc&&tc[1]>0&&tc[3]>0&&tc[1]>=lo/1.7&&tc[1]<=hi*1.7&&tc[3]>=lo/1.7&&tc[3]<=hi*1.7){ta=tc;lo=Math.min(lo,tc[1],tc[3]);hi=Math.max(hi,tc[1],tc[3]);}
- var AT=[];atListe(k,"t").forEach(function(z){z.tip="t";AT.push(z);});atListe(k,"a").forEach(function(z){z.tip="a";AT.push(z);});AT=AT.filter(function(z){return z.a>=lo/1.7&&z.u<=hi*1.7;});AT.forEach(function(z){lo=Math.min(lo,z.a);hi=Math.max(hi,z.u);});
- var a=Math.log(lo/1.03),b=Math.log(hi*1.03);function Y(p){return mt+ph*(1-(Math.log(p)-a)/(b-a));}function X(i){return ml+pw*i/(n-1);}
- var g='<svg class="graf" viewBox="0 0 '+W+" "+Hh+'" role="img" width="100%" aria-label="Haftalık kapanış grafiği ve seviyeler">';
- var e=k.kel;if(e&&e.kat>=4&&e.kel_ust>=lo&&e.kel_alt<=hi){var y1=Y(Math.min(e.kel_ust,hi*1.03)),y2=Y(Math.max(e.kel_alt,lo/1.03));g+='<rect x="'+ml+'" y="'+y1+'" width="'+pw+'" height="'+Math.max(1,y2-y1)+'" fill="var(--kel)" opacity=".12"/>';}
- var da=EG_ACIK&&k.eg&&k.eg.da;if(da&&da.y>0&&da.u>=lo&&da.a<=hi){var y5=Y(Math.min(da.u,hi*1.03)),y6=Y(Math.max(da.a,lo/1.03));g+='<rect x="'+ml+'" y="'+y5+'" width="'+pw+'" height="'+Math.max(1,y6-y5)+'" fill="var(--eg)" opacity=".14"/>';}
- var tb=k.tb;if(tb&&tb.u>=lo&&tb.a<=hi){var gx=new Date((k.g0||D.g0)+"T00:00:00").getTime(),i0=Math.max(0,Math.round((new Date(tb.bt+"T00:00:00").getTime()-gx)/(7*864e5))),y7=Y(Math.min(tb.u,hi*1.03)),y8=Y(Math.max(tb.a,lo/1.03));if(i0<n-1)g+='<rect x="'+X(i0)+'" y="'+y7+'" width="'+(X(n-1)-X(i0))+'" height="'+Math.max(1,y8-y7)+'" fill="var(--tb)" opacity=".2"/>';}
- var gxa=new Date((k.g0||D.g0)+"T00:00:00").getTime(),atL=[],atE={};AT.forEach(function(z){var i0=Math.max(0,Math.min(n-2,Math.round((new Date(z.t+"T00:00:00").getTime()-gxa)/(7*864e5)))),y1=Y(z.u),y2=Y(z.a),c=z.tip==="t"?"var(--tal)":"var(--arz)",hw=z.tf==="h",x0=Math.min(X(i0),X(n-1)-10),w=X(n-1)-x0,hh=Math.max(1.5,y2-y1);
-  g+='<rect x="'+x0+'" y="'+y1+'" width="'+w+'" height="'+hh+'" fill="'+c+'" opacity="'+(hw?".24":".15")+'"/><rect x="'+x0+'" y="'+y1+'" width="'+w+'" height="'+hh+'" fill="none" stroke="'+c+'" stroke-width="'+(hw?1.1:0.9)+'"'+(hw?"":' stroke-dasharray="3 2"')+' opacity=".95"/>';
-  var ak=z.tip+z.tf;if(!atE[ak]){atE[ak]=1;atL.push([Y((z.a+z.u)/2),(z.tip==="t"?"Talep ":"Arz ")+(hw?"H":"G"),c]);}});
- var sv=k.sv;if(sv&&sv.vah&&sv.val){var y3=Y(Math.min(sv.vah,hi*1.03)),y4=Y(Math.max(sv.val,lo/1.03));g+='<rect x="'+ml+'" y="'+y3+'" width="'+pw+'" height="'+Math.max(1,y4-y3)+'" fill="var(--kutu)" opacity=".07"/>';}
- var g0=new Date((k.g0||D.g0)+"T00:00:00"),son=-1;for(var i=0;i<n;i++){var dt=new Date(g0.getTime()+i*7*864e5);var yl=dt.getFullYear();if(son>=0&&yl!==son){g+='<line x1="'+X(i)+'" x2="'+X(i)+'" y1="'+mt+'" y2="'+(mt+ph)+'" stroke="var(--line)"/><text x="'+(X(i)+3)+'" y="'+(Hh-6)+'">'+yl+"</text>";}son=yl;}
- var et=[];ic.forEach(function(r){var y=Y(r[2]);g+='<line x1="'+ml+'" x2="'+(ml+pw)+'" y1="'+y+'" y2="'+y+'" stroke="'+r[3]+'" stroke-width="'+(r[5]||1)+'"'+(r[4]?' stroke-dasharray="'+r[4]+'"':"")+(r[5]?"":' opacity=".7"')+"/>";et.push([y,r[0],r[3]]);});
- atL.forEach(function(q){et.push(q);});
- if(ta){g+='<line x1="'+X(ta[0])+'" x2="'+X(ta[2])+'" y1="'+Y(ta[1])+'" y2="'+Y(ta[3])+'" stroke="var(--eg)" stroke-width="1.4" stroke-dasharray="8 3"/>';et.push([Y(ta[3]),(k.eg.tc.y>0?"↗":"↘")+" Trend ×"+k.eg.tc.n,"var(--eg)"]);}
- var p="",acik=false;for(i=0;i<n;i++){if(s[i]==null||!(s[i]>0)){acik=false;continue;}p+=(acik?"L":"M")+X(i).toFixed(1)+" "+Y(s[i]).toFixed(1)+" ";acik=true;}
- g+='<path d="'+p+'" fill="none" stroke="var(--ink)" stroke-width="1.6"/>';
- if(k.f>0){g+='<circle cx="'+X(n-1)+'" cy="'+Y(k.f)+'" r="3" fill="var(--accent)"/>';et.push([Y(k.f),"Fiyat "+sayi(k.f),"var(--accent)"]);}
- et.sort(function(u,w){return u[0]-w[0];});var top=mt+4;et.forEach(function(q){q[3]=Math.max(q[0]+4,top);top=q[3]+13;});
- var asl=mt+ph+6;for(i=et.length-1;i>=0;i--){if(et[i][3]>asl)et[i][3]=asl;asl=et[i][3]-13;}
- et.forEach(function(q){g+='<text x="'+(ml+pw+4)+'" y="'+q[3]+'" style="fill:'+q[2]+'">'+esc(q[1].length>16?q[1].slice(0,15)+"…":q[1])+"</text>";});
- g+="</svg>";if(dis.length)g+='<div class="bos" style="font-size:11.5px">Grafiğin dışında kalan: '+dis.map(function(r){return esc(r[0])+" "+sayi(r[2]);}).join(" · ")+"</div>";
- return g+'<div class="bos" style="font-size:11.5px">Son 3 yıl, haftalık kapanış (log ölçek). '+(k.tb?'Sarı şerit = 🧱 taban bölgesi (tabanın başladığı haftadan bugüne). ':'')+'Yeşil şerit = kelepir bandı, mavi şerit = değer alanı.'+(AT.length?' Çerçeveli kutular = ⚖️ talep (turkuaz) / arz (kırmızı) bölgeleri, oluştuğu yerden bugüne (dolu çerçeve = haftalık, kesikli = günlük).':'')+' Son nokta = anlık fiyat. Tüm seviyeler tabloda.'+(EG_ACIK&&k.eg?' Turuncu = 📚 eğitim katmanı (yaklaşık; rozetlere bak), turuncu şerit = dip arası takip bölgesi.':'')+'</div>';}
-function rozet(ad){var r=((D&&D.egr)||{})[ad];if(!r)return "";var z=RZ[r[0]]||RZ.o,h='<div class="rz"><b>'+(r[0]==="t"?"Ölçüm: ":"BIST'te ölçüldü: ")+z[0]+" "+z[1]+"</b> "+esc(r[1])+"</div>";
- if(r[2]&&r[2].length){var u=RZ[r[2][0]]||RZ.o;h+='<div class="rz"><b>'+"ABD'de ölçüldü: "+u[0]+" "+u[1]+"</b> "+esc(r[2][1])+"</div>";}return h;}
-function rzKisa(ad){var r=((D&&D.egr)||{})[ad];if(!r)return "—";var z=RZ[r[0]]||RZ.o;return z[0]+" "+z[1];}
-function egYakin(e,yon,cok){var a=e&&(yon<0?e.sd:e.sr);if(!a||!a.length)return null;if(!cok)return a[0];for(var i=0;i<a.length;i++)if(a[i][1]>=3)return a[i];return null;}
 function egMetin(k,ek){var e=k.eg,f=k.f,L=[];if(!e||!f)return "";
  function li(b,m,rz){L.push("<li><b>"+b+"</b> "+m+rozet(rz)+"</li>");}
  var t=e.tc,m;
@@ -277,16 +222,6 @@ function egMetin(k,ek){var e=k.eg,f=k.f,L=[];if(!e||!f)return "";
   li("10 · Ekmek kırıntısı",m,"kirinti");}
  return "<div class=\"eg\"><div class=\"egb\">📚 Eğitim katmanı <span>· eğitmenin gözüyle · ölçüler bizim yaklaşık tanımlarımız · AL/SAT değil</span></div>"+(ek?'<div class="bos" style="margin-bottom:6px">'+ek+"</div>":"")+"<ul>"+L.join("")+"</ul>"+
   "<details><summary>Tanımlar (nasıl ölçtük?)</summary><p>Destek/direnç ve süpürme dışındakiler tamamlanmış haftalık mumlarla. <b>Temas (trend çizgisi):</b> haftanın en düşüğü (en yükseği) çizgiye ya da seviyeye 0,5 haftalık ATR kadar yaklaşması; ardışık haftalar tek temas. <b>Trend çizgisi:</b> son 2 yılın iki haftalık dönüş noktası arasından çekilen, o günden beri haftalık kapanışla kırılmamış en çok temaslı çizgi (log fiyat). <b>Bariz destek/direnç</b> (20.11 temas araştırmasının tanımı, GÜNLÜK): iki yanındaki 5 günün en düşüğü olan dip seviye kurar (1. temas); fiyat seviyeye 0,5 ATR(14) yaklaşıp kapanışla 2 tolerans yukarı zıplarsa temas +1; son temastan 250 gün sonra seviye düşer; yalnız kapanışın %15 içindekiler gösterilir. Direnç aynı kuralın tersi. <b>Durak:</b> haftalık kapanışta %15 dönüş yapan son dip (üst) ve ondan en az %5 derin önceki dip (alt). <b>Ana tepe:</b> büyük düşüş (%40+) varsa araştırmanın tanımı, yoksa son dipten önceki son %15'lik tepe; tepecik = dipten sonra %8 geri çekilen ilk tepe. <b>Kutu:</b> son 8 haftanın en yüksek ve en düşüğü. <b>Kilit:</b> son tamamlanan hafta hariç son 26 haftanın en yüksek haftalık kapanışı. <b>Süpürme</b> (günlük, aynı araştırma): 3+ temaslı desteğin bir tolerans altında kapanış, en çok 5 işlem günü içinde yeniden seviyenin üstünde kapanış; son 40 işlem günü. <b>Dip arası takip bölgesi</b>: önceki dip = son 3 yılın en düşük haftalık dibi (ana dip), yukarıdaki dip = ondan sonraki ilk onaylı dip (haftalık en yüksek/en düşükle %15 zigzag), en az %3 yüksekse yükselen yapı; şerit ikisinin arası. Videodaki ENTRA kutusunu bu tanım veriyor. Ana dipten %3'ten az yüksek dipler tabanın parçası sayılır (ikili dip). Bölgeye inişten sonraki 12 haftada yukarıdaki dibin %5 üstünde kapanış = teyit; ana dibin altında kapanış = kırılım (yeni dip ana dip olur, yapı sıfırlanır). <b>Ekmek kırıntısı:</b> aynı zigzagda son 3 yılın en büyük tepesine çıkarken bırakılan, her biri bir öncekinden yüksek en çok 4 dip.</p></details></div>";}
-function egSeviye(k){var e=k.eg,f=k.f,L=[];if(!e||!EG_ACIK)return L;var C="var(--eg)";
- [[-1,"Destek"],[1,"Direnç"]].forEach(function(q){var a=egYakin(e,q[0]),c=egYakin(e,q[0],1);if(a)L.push([q[1]+" ×"+a[1],"",a[0],C,"",1.1]);if(c&&c!==a)L.push([q[1]+" ×"+c[1],"",c[0],C,"",1.1]);});
- var da=e.da&&e.da.y>0?e.da:null;function yakin(v){return da&&(Math.abs(v/da.u-1)<0.01||Math.abs(v/da.a-1)<0.01);}
- if(e.dr){if(!yakin(e.dr.u))L.push(["Üst durak","",e.dr.u,C,"7 3",1]);if(e.dr.a&&!yakin(e.dr.a))L.push(["Alt durak","",e.dr.a,C,"7 3",1]);}
- if(da){L.push(["Yukarıdaki dip","",da.u,C,"",1]);L.push(["Önceki (ana) dip","",da.a,C,"",1]);}
- if(e.kr&&e.kr.s)e.kr.s.forEach(function(x){if(!yakin(x[0])&&!L.some(function(r){return Math.abs(r[2]/x[0]-1)<0.01;}))L.push(["Kırıntı","",x[0],C,"1 3",1]);});
- if(e.kl)L.push(["Kilit ≈","",e.kl.v,C,"2 2",1.2]);
- if(e.tp&&e.tp.k==="zz"&&!e.tp.g)L.push(["Ana tepe (son dip)","",e.tp.at,C,"5 3",1]);
- return L;}
-function atListe(k,tip){var a=k.at||{},o=[];["h","g"].forEach(function(tf){(a[tip+tf]||[]).forEach(function(z){o.push({tf:tf,a:z[0],u:z[1],t:z[2],n:z[3],t1:z[4],y:z[5],yeni:z[6]});});});return o;}
 function atDurum(z,tip,f){var h;
  if(tip==="t"){if(f>z.u)h="üst kenarı "+fark(z.u,f);else if(f>=z.a)h="<b>fiyat bölgenin içinde</b>";else h="<b>fiyat bölgenin altında</b> (kırılıyor; kapanışta kesinleşir)";}
  else{if(f<z.a)h="alt kenarı "+fark(z.a,f);else if(f<=z.u)h="<b>fiyat bölgenin içinde</b>";else h="<b>fiyat bölgenin üstünde</b> (aşılıyor; kapanışta kesinleşir)";}
@@ -300,10 +235,6 @@ function atMetin(k){var f=k.f;if(!f)return "";var T=atListe(k,"t"),A=atListe(k,"
  h+=rozet("arztalep");
  h+="<details><summary>Kural (nasıl çizildi?)</summary><p><b>İtki:</b> 1-3 mumda kapanış, önceki kapanışın en az 3 ATR(14) üstüne çıkıyor (arz için altına iniyor). <b>Talep bölgesi:</b> itkiden hemen önceki 2-8 mumluk dar taban (en yüksek − en düşük ≤ 2 ATR, en uzunu); bölge = o tabanın en düşüğü – en yükseği; yüksekliği %25'i geçen ya da itkinin üstüne kapanmadığı tabanlar atılır. <b>Dokunuş:</b> itkiden en az 3 mum sonra en düşüğün bölge üst kenarına değmesi; sonraki dokunuş fiyat bölgeden 1 ATR uzaklaşıp geri gelince sayılır. <b>Taze</b> = hiç dokunulmamış. Bölge dibinin altında kapanış = bölge kırıldı, gösterilmez. <b>Ucuz yarı:</b> bölgenin ortası son 120 günün / 52 haftanın aralığının ortasının altında. Günlükte son 500 gün, haftalıkta son 104 hafta içindeki itkiler; fiyatın %40 uzağına kadar, her yönde en yakın 2 bölge (kesişenlerden fiyata yakın olan). <b>Arz bölgesi</b> aynı kuralın aynası: sert düşüşten hemen önceki dar tepe; dokunuş = en yüksek bölge alt kenarına değer, kırılma = bölge üstünde kapanış (test yalnız talep tarafını ölçtü). Tanım 28.11 SMC testinin ana ayarıyla (dar taban, 3 ATR) aynı. Bölgeler günde bir kez hesaplanır; uzaklık anlık fiyatla.</p></details>";
  return h+"</div>";}
-function atSeviye(k){var L=[],f=k.f;if(!f)return L;
- atListe(k,"t").forEach(function(z){L.push(["⚖️ Talep "+(z.tf==="h"?"H":"G"),"üst kenar · bölge "+sayi(z.a)+" – "+sayi(z.u)+" · "+tr(z.t)+" · "+(z.n===0?"taze":z.n+" dokunuş"),z.u,"var(--tal)","",1,0,1]);});
- atListe(k,"a").forEach(function(z){L.push(["⚖️ Arz "+(z.tf==="h"?"H":"G"),"alt kenar · bölge "+sayi(z.a)+" – "+sayi(z.u)+" · "+tr(z.t)+" · "+(z.n===0?"taze":z.n+" dokunuş"),z.a,"var(--arz)","",1,0,1]);});
- return L;}
 function emF(k,v){return v==null?"—":sayi(v)+" "+k.br;}
 function tbMetin(k){var t=k.tb,f=k.f,h;
  if(!t)return '<div class="tbp"><p>🧱 <b>Taban bölgesi:</b> son 10 yılda tanıma uyan taban yok (en az 8 hafta yatay, ardından bir yıl içinde %40+ yükseliş).</p>'+rozet("taban")+tbrMetin()+"</div>";
@@ -383,3 +314,88 @@ document.getElementById("suzgec").addEventListener("change",function(){document.
 al("harita.json").then(basla).catch(function(){if(location.hostname.indexOf("boranzz.github.io")<0&&location.protocol!=="file:")al(ANA_URL).then(basla).catch(hata);else hata();});
 </script></body></html>
 """
+
+# Haftalık 3 yıllık grafik + seviye listesi: harita.html ve panodaki hisse penceresi ('3 yıl · seviyeler') AYNI kodu kullanır.
+# Pano bunu kendi değişkenleriyle karışmasın diye bir fonksiyon kapsamına sarar (pano.HARITA_GRAFIK_JS). Global beklentisi: D, EG_ACIK.
+GRAFIK_JS = r"""var RZ={y:["🟢","tuttu"],s:["🟡","kısmen"],r:["🔴","tutmadı"],o:["⚪","henüz ölçülmedi"],t:["🧪","test sürüyor"],b:["📊","bilgi"]};
+// Seviyelerin dürüstlük anahtarı (satırın 9. öğesi, r[8]): D.egr (harita.EGITIM_ROZET) ya da aşağıdaki SV_RZ. Pano penceresi lejantı bunu okur.
+// SV_RZ = EGITIM_ROZET'te olmayan harita seviyeleri; metinler sayfadaki Dürüstlük notunun sayısız özeti (sayı eklenecekse oradan, ikisini birlikte değiştir).
+var SV_RZ={bilgi:["b","Yalnız referans nokta (en yüksek / en düşük fiyat); bir öngörü iddiası yok."],
+ konum:["r","Tepe-dip aralığının ucuz/pahalı yarısı AL'lere filtre olarak değer katmadı."],
+ deger:["o","Eğitmenin seviye hesabı çözülemedi; değer alanı ve en yoğun fiyat ayrıca getiri testinden geçirilmedi."],
+ mal:["o","Maliyet vekili doğrulanmadı: eğitmenin maliyet sayılarını hiçbir formül tutturmadı (doğrulanmamış tahmin)."],
+ ucuz:["r","Ucuz bandı aynı hafta benzer düşmüş hisselerden kötü gitti; kelepirden zayıf."]};
+function rk(a,r){r[8]=a;return r;}
+function rzBilgi(a){var r=((D&&D.egr)||{})[a]||SV_RZ[a];return r||null;}
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
+function sayi(v,n){if(v==null||!isFinite(v))return "—";if(n==null)n=v<1?3:2;return Number(v).toLocaleString("tr-TR",{minimumFractionDigits:n,maximumFractionDigits:n});}
+function fark(x,f){if(!x||!f)return "";var r=x/f-1;return (r>=0?"+":"−")+"%"+Math.abs(r*100).toLocaleString("tr-TR",{maximumFractionDigits:r>-0.1&&r<0.1?1:0});}
+function tr(t){if(!t)return "—";var p=String(t).split("-");return p[2]+"."+p[1]+"."+p[0];}
+function seviyeListesi(k){var L=[],s=k.sv,e=k.kel,y=k.yon,b=k.kutu&&(k.d||{}).kutu?k.kutu:null;
+ if(s){L.push(rk("bilgi",["Büyük tepe","son 3 yılın en yükseği · "+tr(s.tepe_t),s.tepe,"var(--gri)","",1]));
+  L.push(rk("konum",["Orta nokta","tepe-dip ortası (ucuz/pahalı yarı sınırı)",s.orta,"var(--gri)","3 4",0,0,1]));
+  if(s.kilit)L.push(rk("kilit",["Kutu üst kenarı","son 26 haftanın en yüksek kapanışı",s.kilit,"var(--kilit)","",1.4]));
+  L.push(rk("deger",["Değer alanı üstü","52 haftada işlemin %70'i bu aralıkta",s.vah,"var(--kutu)","2 3",0.8,0,1]));
+  L.push(rk("deger",["En yoğun fiyat","52 haftada en çok işlem gören fiyat",s.poc,"var(--kutu)","1 2",1]));
+  L.push(rk("deger",["Değer alanı altı","",s.val,"var(--kutu)","2 3",0.8,0,1]));
+  if(s.mal)L.push(rk("mal",["Maliyet vekili","dipten bugüne hacim ağırlıklı ortalama",s.mal,"var(--mal)","",1.4]));
+  L.push(rk("bilgi",["Büyük dip",tr(s.dip_t)+" · "+(s.dip_yas===0?"bu hafta":s.dip_yas+" hafta önce"),s.dip,"var(--gri)","",1]));}
+ if(y&&y.asildi==null){L.push(rk("tepe",["Ana tepe","büyük düşüşteki son düşen tepe",y.ana_tepe,"var(--neg)","5 3",1.2]));if(y.tepecik)L.push(rk("tepe",["Tepecik","dipten sonraki ilk küçük tepe"+(y.tgec?" · geçildi":""),y.tepecik,"var(--neg)","1 3",1]));}
+ if(b){L.push(rk("kutu",["Kutu üstü (8 hafta)","",b.ust,"var(--kutu)","",1]));L.push(rk("kutu",["Kutu altı (8 hafta)","",b.alt,"var(--kutu)","",1]));}
+ var t=k.tb;if(t){L.push(rk("taban",["Kırılan tepe","🧱 tabanın tavanı = kırılan eski tepe (en yüksek fitil)",t.tv,"var(--tb)","6 3",1.3]));
+  L.push(rk("taban",["Taban üstü","🧱 taban bölgesi · "+tr(t.bt)+" – "+tr(t.bs)+" · "+t.n+" hafta",t.u,"var(--tb)","",1.5]));
+  L.push(rk("taban",["Taban altı","🧱 taban bölgesi · gövdelerin yoğunlaştığı bant",t.a,"var(--tb)","",1.5]));}
+ L=L.concat(atSeviye(k));
+ if(e&&e.kat>=4){L.push(rk("bilgi",["Ralli tepesi",tr(e.P_t)+" · "+sayi(e.kat,1)+" kat",e.P,"var(--kel)","4 3",0.9,0,s&&Math.abs(e.P/s.tepe-1)<0.03?1:0]));
+  L.push(rk("ucuz",["Ucuz bandı üstü","taban + rallinin %21,4'ü",e.ucuz_ust,"var(--kel)","4 3",1]));
+  L.push(rk("durak",["Kelepir bandı üstü","taban +%30",e.kel_ust,"var(--kel)","",1.2,0,1]));
+  L.push(rk("durak",["Ralli tabanı",tr(e.T_t),e.T,"var(--kel)","",1.6]));
+  L.push(rk("durak",["Kelepir bandı altı","tabanın %70'i",e.kel_alt,"var(--kel)","",1.2,0,1]));}
+ return L;}
+function grafik(k,o){o=o||{};var s=k.s||[],n=s.length;if(n<10)return "";var W=o.W?Math.max(280,Math.min(640,Math.round(o.W))):Math.max(300,Math.min(640,(window.innerWidth||640)-50)),Hh=W<480?240:260,ml=4,mr=W<480?92:118,mt=10,mb=20,pw=W-ml-mr,ph=Hh-mt-mb;
+ var v=s.filter(function(x){return x!=null&&x>0;});if(v.length<5)return "";var lo=Math.min.apply(null,v),hi=Math.max.apply(null,v);
+ var L=seviyeListesi(k).concat(egSeviye(k),o.ek||[]),ic=[],dis=[];L.forEach(function(r){if(r[7])return;if(r[2]>0&&r[2]>=lo/1.7&&r[2]<=hi*1.7)ic.push(r);else if(r[2]>0)dis.push(r);});
+ ic.forEach(function(r){lo=Math.min(lo,r[2]);hi=Math.max(hi,r[2]);});
+ var tc=EG_ACIK&&k.eg&&k.eg.tc&&k.eg.tc.a,ta=null;if(tc&&tc[1]>0&&tc[3]>0&&tc[1]>=lo/1.7&&tc[1]<=hi*1.7&&tc[3]>=lo/1.7&&tc[3]<=hi*1.7){ta=tc;lo=Math.min(lo,tc[1],tc[3]);hi=Math.max(hi,tc[1],tc[3]);}
+ var AT=[];atListe(k,"t").forEach(function(z){z.tip="t";AT.push(z);});atListe(k,"a").forEach(function(z){z.tip="a";AT.push(z);});AT=AT.filter(function(z){return z.a>=lo/1.7&&z.u<=hi*1.7;});AT.forEach(function(z){lo=Math.min(lo,z.a);hi=Math.max(hi,z.u);});
+ var a=Math.log(lo/1.03),b=Math.log(hi*1.03);function Y(p){return mt+ph*(1-(Math.log(p)-a)/(b-a));}function X(i){return ml+pw*i/(n-1);}
+ var g='<svg class="graf" viewBox="0 0 '+W+" "+Hh+'" role="img" width="100%" aria-label="Haftalık kapanış grafiği ve seviyeler">';
+ var e=k.kel;if(e&&e.kat>=4&&e.kel_ust>=lo&&e.kel_alt<=hi){var y1=Y(Math.min(e.kel_ust,hi*1.03)),y2=Y(Math.max(e.kel_alt,lo/1.03));g+='<rect x="'+ml+'" y="'+y1+'" width="'+pw+'" height="'+Math.max(1,y2-y1)+'" fill="var(--kel)" opacity=".12"/>';}
+ var da=EG_ACIK&&k.eg&&k.eg.da;if(da&&da.y>0&&da.u>=lo&&da.a<=hi){var y5=Y(Math.min(da.u,hi*1.03)),y6=Y(Math.max(da.a,lo/1.03));g+='<rect x="'+ml+'" y="'+y5+'" width="'+pw+'" height="'+Math.max(1,y6-y5)+'" fill="var(--eg)" opacity=".14"/>';}
+ var tb=k.tb;if(tb&&tb.u>=lo&&tb.a<=hi){var gx=new Date((k.g0||D.g0)+"T00:00:00").getTime(),i0=Math.max(0,Math.round((new Date(tb.bt+"T00:00:00").getTime()-gx)/(7*864e5))),y7=Y(Math.min(tb.u,hi*1.03)),y8=Y(Math.max(tb.a,lo/1.03));if(i0<n-1)g+='<rect x="'+X(i0)+'" y="'+y7+'" width="'+(X(n-1)-X(i0))+'" height="'+Math.max(1,y8-y7)+'" fill="var(--tb)" opacity=".2"/>';}
+ var gxa=new Date((k.g0||D.g0)+"T00:00:00").getTime(),atL=[],atE={};AT.forEach(function(z){var i0=Math.max(0,Math.min(n-2,Math.round((new Date(z.t+"T00:00:00").getTime()-gxa)/(7*864e5)))),y1=Y(z.u),y2=Y(z.a),c=z.tip==="t"?"var(--tal)":"var(--arz)",hw=z.tf==="h",x0=Math.min(X(i0),X(n-1)-10),w=X(n-1)-x0,hh=Math.max(1.5,y2-y1);
+  g+='<rect x="'+x0+'" y="'+y1+'" width="'+w+'" height="'+hh+'" fill="'+c+'" opacity="'+(hw?".24":".15")+'"/><rect x="'+x0+'" y="'+y1+'" width="'+w+'" height="'+hh+'" fill="none" stroke="'+c+'" stroke-width="'+(hw?1.1:0.9)+'"'+(hw?"":' stroke-dasharray="3 2"')+' opacity=".95"/>';
+  var ak=z.tip+z.tf;if(!atE[ak]){atE[ak]=1;atL.push([Y((z.a+z.u)/2),(z.tip==="t"?"Talep ":"Arz ")+(hw?"H":"G"),c,0,o.etk?o.etk("arztalep"):""]);}});
+ var sv=k.sv;if(sv&&sv.vah&&sv.val){var y3=Y(Math.min(sv.vah,hi*1.03)),y4=Y(Math.max(sv.val,lo/1.03));g+='<rect x="'+ml+'" y="'+y3+'" width="'+pw+'" height="'+Math.max(1,y4-y3)+'" fill="var(--kutu)" opacity=".07"/>';}
+ var g0=new Date((k.g0||D.g0)+"T00:00:00"),son=-1;for(var i=0;i<n;i++){var dt=new Date(g0.getTime()+i*7*864e5);var yl=dt.getFullYear();if(son>=0&&yl!==son){g+='<line x1="'+X(i)+'" x2="'+X(i)+'" y1="'+mt+'" y2="'+(mt+ph)+'" stroke="var(--line)"/><text x="'+(X(i)+3)+'" y="'+(Hh-6)+'">'+yl+"</text>";}son=yl;}
+ var et=[];ic.forEach(function(r){var y=Y(r[2]);g+='<line x1="'+ml+'" x2="'+(ml+pw)+'" y1="'+y+'" y2="'+y+'" stroke="'+r[3]+'" stroke-width="'+(r[5]||1)+'"'+(r[4]?' stroke-dasharray="'+r[4]+'"':"")+(r[5]?"":' opacity=".7"')+"/>";et.push([y,r[0],r[3],0,o.etk?o.etk(r[8]):""]);});
+ atL.forEach(function(q){et.push(q);});
+ if(ta){g+='<line x1="'+X(ta[0])+'" x2="'+X(ta[2])+'" y1="'+Y(ta[1])+'" y2="'+Y(ta[3])+'" stroke="var(--eg)" stroke-width="1.4" stroke-dasharray="8 3"/>';et.push([Y(ta[3]),(k.eg.tc.y>0?"↗":"↘")+" Trend ×"+k.eg.tc.n,"var(--eg)",0,o.etk?o.etk("trend"):""]);}
+ var p="",acik=false;for(i=0;i<n;i++){if(s[i]==null||!(s[i]>0)){acik=false;continue;}p+=(acik?"L":"M")+X(i).toFixed(1)+" "+Y(s[i]).toFixed(1)+" ";acik=true;}
+ g+='<path d="'+p+'" fill="none" stroke="var(--ink)" stroke-width="1.6"/>';
+ if(k.f>0){g+='<circle cx="'+X(n-1)+'" cy="'+Y(k.f)+'" r="3" fill="var(--accent)"/>';et.push([Y(k.f),"Fiyat "+sayi(k.f),"var(--accent)"]);}
+ et.sort(function(u,w){return u[0]-w[0];});var top=mt+4;et.forEach(function(q){q[3]=Math.max(q[0]+4,top);top=q[3]+13;});
+ var asl=mt+ph+6;for(i=et.length-1;i>=0;i--){if(et[i][3]>asl)et[i][3]=asl;asl=et[i][3]-13;}
+ et.forEach(function(q){g+='<text x="'+(ml+pw+4)+'" y="'+q[3]+'" style="fill:'+q[2]+'">'+esc((q[4]||"")+(q[1].length>(q[4]?14:16)?q[1].slice(0,q[4]?13:15)+"…":q[1]))+"</text>";});
+ g+="</svg>";if(dis.length)g+='<div class="bos" style="font-size:11.5px">Grafiğin dışında kalan: '+dis.map(function(r){return esc(r[0])+" "+sayi(r[2]);}).join(" · ")+"</div>";
+ return g+'<div class="bos" style="font-size:11.5px">Son 3 yıl, haftalık kapanış (log ölçek). '+(k.tb?'Sarı şerit = 🧱 taban bölgesi (tabanın başladığı haftadan bugüne). ':'')+'Yeşil şerit = kelepir bandı, mavi şerit = değer alanı.'+(AT.length?' Çerçeveli kutular = ⚖️ talep (turkuaz) / arz (kırmızı) bölgeleri, oluştuğu yerden bugüne (dolu çerçeve = haftalık, kesikli = günlük).':'')+' Son nokta = anlık fiyat. '+(o.not!=null?o.not:'Tüm seviyeler tabloda.')+(EG_ACIK&&k.eg?' Turuncu = 📚 eğitim katmanı (yaklaşık; rozetlere bak), turuncu şerit = dip arası takip bölgesi.':'')+'</div>';}
+function rozet(ad){var r=((D&&D.egr)||{})[ad];if(!r)return "";var z=RZ[r[0]]||RZ.o,h='<div class="rz"><b>'+(r[0]==="t"?"Ölçüm: ":"BIST'te ölçüldü: ")+z[0]+" "+z[1]+"</b> "+esc(r[1])+"</div>";
+ if(r[2]&&r[2].length){var u=RZ[r[2][0]]||RZ.o;h+='<div class="rz"><b>'+"ABD'de ölçüldü: "+u[0]+" "+u[1]+"</b> "+esc(r[2][1])+"</div>";}return h;}
+function rzKisa(ad){var r=((D&&D.egr)||{})[ad];if(!r)return "—";var z=RZ[r[0]]||RZ.o;return z[0]+" "+z[1];}
+function egYakin(e,yon,cok){var a=e&&(yon<0?e.sd:e.sr);if(!a||!a.length)return null;if(!cok)return a[0];for(var i=0;i<a.length;i++)if(a[i][1]>=3)return a[i];return null;}
+function egSeviye(k){var e=k.eg,f=k.f,L=[];if(!e||!EG_ACIK)return L;var C="var(--eg)";
+ [[-1,"Destek"],[1,"Direnç"]].forEach(function(q){var a=egYakin(e,q[0]),c=egYakin(e,q[0],1);if(a)L.push(rk("yatay",[q[1]+" ×"+a[1],"",a[0],C,"",1.1]));if(c&&c!==a)L.push(rk("yatay",[q[1]+" ×"+c[1],"",c[0],C,"",1.1]));});
+ var da=e.da&&e.da.y>0?e.da:null;function yakin(v){return da&&(Math.abs(v/da.u-1)<0.01||Math.abs(v/da.a-1)<0.01);}
+ if(e.dr){if(!yakin(e.dr.u))L.push(rk("durak",["Üst durak","",e.dr.u,C,"7 3",1]));if(e.dr.a&&!yakin(e.dr.a))L.push(rk("durak",["Alt durak","",e.dr.a,C,"7 3",1]));}
+ if(da){L.push(rk("dipara",["Yukarıdaki dip","",da.u,C,"",1]));L.push(rk("dipara",["Önceki (ana) dip","",da.a,C,"",1]));}
+ if(e.kr&&e.kr.s)e.kr.s.forEach(function(x){if(!yakin(x[0])&&!L.some(function(r){return Math.abs(r[2]/x[0]-1)<0.01;}))L.push(rk("kirinti",["Kırıntı","",x[0],C,"1 3",1]));});
+ if(e.kl)L.push(rk("kilit",["Kilit ≈","",e.kl.v,C,"2 2",1.2]));
+ if(e.tp&&e.tp.k==="zz"&&!e.tp.g)L.push(rk("tepe",["Ana tepe (son dip)","",e.tp.at,C,"5 3",1]));
+ return L;}
+function atListe(k,tip){var a=k.at||{},o=[];["h","g"].forEach(function(tf){(a[tip+tf]||[]).forEach(function(z){o.push({tf:tf,a:z[0],u:z[1],t:z[2],n:z[3],t1:z[4],y:z[5],yeni:z[6]});});});return o;}
+function atSeviye(k){var L=[],f=k.f;if(!f)return L;
+ atListe(k,"t").forEach(function(z){L.push(rk("arztalep",["⚖️ Talep "+(z.tf==="h"?"H":"G"),"üst kenar · bölge "+sayi(z.a)+" – "+sayi(z.u)+" · "+tr(z.t)+" · "+(z.n===0?"taze":z.n+" dokunuş"),z.u,"var(--tal)","",1,0,1]));});
+ atListe(k,"a").forEach(function(z){L.push(rk("arztalep",["⚖️ Arz "+(z.tf==="h"?"H":"G"),"alt kenar · bölge "+sayi(z.a)+" – "+sayi(z.u)+" · "+tr(z.t)+" · "+(z.n===0?"taze":z.n+" dokunuş"),z.a,"var(--arz)","",1,0,1]));});
+ return L;}
+"""
+SAYFA = SAYFA.replace("/*GRAFIK_JS*/", GRAFIK_JS.rstrip("\n"))

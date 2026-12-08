@@ -4,6 +4,7 @@ import json
 import os
 from html import escape
 import pandas as pd
+from harita_sayfa import GRAFIK_JS as HARITA_GRAFIK_JS   # 🎯 pencere '3 yıl · seviyeler': harita.html ile aynı grafik kodu
 from sinyal import BANT_NOT, D200_NOT   # 🧲 bant / SMA200 dönüşü araştırma metinleri (Telegram ile tek kaynak)
 DESTEK_AD = {"bant": ("🧲 bant", "🧲 Bant süpürme dönüşü (ikinci tür AL)"), "sma200": ("🧲 SMA200", "🧲 SMA200'den dönüş (ikinci tür AL)")}
 try:   # 🎁 🪤 🎢 💎 bilgi paketi metinleri (tek kaynak bilgi.NOT / bilgi.BASLIK)
@@ -447,7 +448,7 @@ def pano_uret(sonuclar, ornek=False, uyari=None, piyasa=None, yeni_arzlar=None, 
                  ("__KOTUGUN__", kotu_gun_html(kgk)), ("__KS__", json.dumps(birikim_serisi(), separators=(",", ":"))),
                  ("__MAKRO__", json.dumps(makro, ensure_ascii=False, separators=(",", ":"))),
                  ("__TAKVIM__", json.dumps(takvim, ensure_ascii=False, separators=(",", ":"))),
-                 ("__DATA__", json.dumps(veri, ensure_ascii=False))]:
+                 ("__HGRAFIK__", HARITA_GRAFIK_JS), ("__DATA__", json.dumps(veri, ensure_ascii=False))]:
         html = html.replace(a, b)
     return html
 
@@ -675,6 +676,7 @@ table.pf{min-width:900px}
 .leg{flex-wrap:wrap}.leg .lm::before{display:none}
 .tkson{font-size:12.8px;line-height:1.5;margin:2px 4px 6px}.kilc{display:block;font-size:11px;color:#8A2F26;white-space:normal;font-weight:600;text-align:left}.kkc{display:block;font-size:11px;color:#7A3E9D;white-space:normal;font-weight:600;text-align:left}.graralik{display:flex;gap:6px;margin:0 4px 6px}
 .grb{border:1px solid var(--line);background:#fff;border-radius:7px;padding:3px 10px;font-size:12px;cursor:pointer;color:var(--muted)}.grb.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.hgr{--kel:#1B8A52;--kutu:#2F6FD8;--mal:#D9822B;--kilit:#8B3FD8;--gri:#8C84A3;--eg:#B4530A;--tb:#A8740A;--tal:#0E9F76;--arz:#D1435B;--neg:#C2412F;--pos:#1B8A52;margin:0 2px}.hgr .graf{width:100%;height:auto;display:block}.hgr .graf text{font-size:11px;fill:var(--muted)}.hgr .bos{color:var(--muted)}.hvbilgi{font-size:13px;color:var(--muted);padding:18px 8px;text-align:center}.hvlej{margin-top:8px;font-size:12.3px;line-height:1.45}.hvlej .hvb{font-weight:700;font-size:12px;color:var(--muted);margin:2px 0 4px}.hvlej details{border-top:1px solid var(--line);padding:4px 0}.hvlej summary{cursor:pointer;overflow-wrap:anywhere}.hvlej details div{color:var(--muted);font-size:11.8px;margin:3px 0 2px 14px}.hvlej .nk{display:inline-block;width:9px;height:9px;border-radius:2px;margin-right:5px}.hvlej .poz{border-top:1px solid var(--line);padding:4px 0}.hvalt{font-size:12px;color:var(--muted);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line)}
 .tkgs{overflow-x:auto;margin:6px 0 2px}table.rk{min-width:0;font-size:12.5px}table.rk th,table.rk td{padding:6px 8px}.tkgs tbody tr{cursor:default}.tkgs tbody tr:hover,.tkgs tbody tr:hover td{background:none}
 .rkkutu .sar{margin-top:8px}.rkkutu table.rk{min-width:640px}#roket{border:1px solid var(--line);border-radius:7px;padding:4px 6px;font-size:13px;background:#fff}
 .uyum{font-weight:650;color:var(--accent)}
@@ -1281,10 +1283,55 @@ function grHover(e){
  b.hidden=false;b.style.left=Math.min(Math.max(xx/GR.W*100,2),70)+'%';
 }
 function grCik(){['grcizgi','grnokta'].forEach(function(id){var el=document.getElementById(id);if(el)el.setAttribute('visibility','hidden');});var b=document.getElementById('grbilgi');if(b)b.hidden=true;}
-function grAralikSec(k,a){  // 6 ay / 1 yıl düğmesi
- var d=DATA[k];if(!d)return;_grAralik=a;var el=document.getElementById('grkutu');if(el)el.innerHTML=grafik(d.spark,d.sd,a,d.tkg,{bs:d.bs,d2:d.d2});
- ['6a','1y'].forEach(function(x){var b=document.getElementById('gra'+x);if(b)b.className='grb'+(x===a?' on':'');});
+function grAralikSec(k,a){  // 6 ay / 1 yıl düğmesi (+ '3 yıl · seviyeler': hvGoster; seçim hatırlanmaz, pencere hep günlükle açılır)
+ var d=DATA[k];if(!d)return;
+ ['6a','1y','3y'].forEach(function(x){var b=document.getElementById('gra'+x);if(b)b.className='grb'+(x===a?' on':'');});
+ var gg=document.getElementById('grgunluk');if(gg)gg.hidden=(a==='3y');
+ if(a==='3y'){hvGoster(k);return;}
+ _grAralik=a;var el=document.getElementById('grkutu');if(el)el.innerHTML=grafik(d.spark,d.sd,a,d.tkg,{bs:d.bs,d2:d.d2});
 }
+// 🎯 '3 yıl · seviyeler': Tahtacı Haritası'nın haftalık grafiği. Kod harita sayfasıyla AYNI (harita_sayfa.GRAFIK_JS, pano.py bu kapsamın içine gömer;
+// kendi D / EG_ACIK'ı var, panonun grafik() vb. ile karışmaz). harita.json (~600 KB) panoyla gelmez: ilk basışta indirilir, sayfa açık kaldıkça bellekte.
+var HG=(function(){var D=null,EG_ACIK=true;try{EG_ACIK=localStorage.getItem("harita_eg")!=="0";}catch(e){}
+__HGRAFIK__
+return {kur:function(d){D=d;},eg:function(){return EG_ACIK;},grafik:grafik,seviyeListesi:seviyeListesi,egSeviye:egSeviye,rzBilgi:rzBilgi,RZ:RZ,sayi:sayi,esc:esc};})();
+var _hv=null,_hvYuk=null;
+function hvAl(){if(_hv)return Promise.resolve(_hv);if(_hvYuk)return _hvYuk;
+ function al(u){return fetch(u+'?v='+Date.now(),{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){if(!d||!d.h)throw 0;return d;});}
+ _hvYuk=al('harita.json').catch(function(){if(location.hostname.indexOf('boranzz.github.io')<0&&location.protocol!=='file:')return al('https://boranzz.github.io/Bist-signal/harita.json');throw 0;})
+  .then(function(d){_hv=d;HG.kur(d);_hvYuk=null;return d;},function(e){_hvYuk=null;throw e;});
+ return _hvYuk;}
+function hvGoster(k){var el=document.getElementById('grkutu');if(!el)return;_gr=null;
+ if(!_hv)el.innerHTML='<div class="hvbilgi">⏳ Haftalık seviyeler yükleniyor…</div>';
+ hvAl().then(function(D){var b=document.getElementById('gra3y');if(!b||b.getAttribute('data-k')!==k||b.className.indexOf(' on')<0)return;  // bu arada pencere/aralık değiştiyse çizme
+   el.innerHTML=hvHtml(k,D,el.clientWidth);})
+  .catch(function(){var b=document.getElementById('gra3y');if(!b||b.getAttribute('data-k')!==k)return;
+   el.innerHTML='<div class="hvbilgi">Harita verisi şu an okunamadı. Biraz sonra yeniden dene ya da <a href="harita.html#'+encodeURIComponent(k)+'">🎯 Haritada gör</a>.</div>';});}
+function hvPoz(k,d){var p=pfOku().filter(function(x){return x.kod===k;});if(!p.length||d.fiyat==null)return null;  // pozHtml ile aynı birleştirme
+ var ad=0,top=0;p.forEach(function(x){ad+=x.adet;top+=x.adet*x.maliyet;});if(!ad)return null;
+ return pozPlan(d,{adet:ad,maliyet:top/ad,uzun:p.some(function(x){return x.uzun;})});}
+var HV_AD={bilgi:'Referans',konum:'Orta nokta',deger:'Değer alanı',mal:'Maliyet vekili',kilit:'Kilit / kutu üst kenarı',tepe:'Ana tepe',kutu:'📦 Kutu',taban:'🧱 Taban bölgesi',
+ ucuz:'Ucuz bandı',durak:'Kelepir bandı · duraklar',arztalep:'⚖️ Arz-talep bölgeleri',yatay:'📚 Bariz destek/direnç',dipara:'📚 Dip arası bölgesi',kirinti:'📚 Ekmek kırıntısı',trend:'📚 Trend çizgisi'};
+function hvLejant(h,pl){var G={},sira=[],L=HG.seviyeListesi(h).concat(HG.egSeviye(h));
+ if(HG.eg()&&h.eg&&h.eg.tc)L.push([(h.eg.tc.y>0?'↗':'↘')+' Trend ×'+h.eg.tc.n,'',h.eg.tc.v,'var(--eg)',0,0,0,0,'trend']);
+ L.forEach(function(r){var a=r[8];if(!a||r[2]==null)return;if(!G[a]){G[a]={r:[],c:r[3]};sira.push(a);}G[a].r.push(r);});
+ var o={r:0,s:1,o:2,t:2,y:3,b:4};sira.sort(function(x,y){var a=HG.rzBilgi(x),b=HG.rzBilgi(y);return (o[a?a[0]:'o']||2)-(o[b?b[0]:'o']||2);});
+ var h2='<div class="hvlej"><div class="hvb">Seviyeler ve BIST\'te ölçüm sonucu (dokun: ayrıntı)</div>';
+ if(pl){h2+='<div class="poz">💼 <b>Senin pozisyonun:</b> maliyet '+HG.sayi(pl.m)+(pl.stop?' · <span style="color:#7A3E9D">📍 iz stop '+HG.sayi(pl.stop)+(pl.kilit?' 🔐':'')+'</span>':pl.karar?' · <span style="color:#7A3E9D">🧭 karar çizgisi '+HG.sayi(pl.karar)+'</span>':'')+
+   ' <span style="color:var(--muted)">(çıkış kuralı panonunki; haritadaki seviyeler bunu değiştirmez)</span></div>';}
+ sira.forEach(function(a){var z=HG.rzBilgi(a),q=z?(HG.RZ[z[0]]||HG.RZ.o):HG.RZ.o,ad=[];
+  G[a].r.forEach(function(r){var t=String(r[0]).replace(/^⚖️ /,'')+' '+HG.sayi(r[2]);if(ad.indexOf(t)<0)ad.push(t);});
+  h2+='<details><summary><span class="nk" style="background:'+G[a].c+'"></span><b>'+(HV_AD[a]||a)+'</b> · '+q[0]+' '+q[1]+' <span style="color:var(--muted)">— '+HG.esc(ad.join(' · '))+'</span></summary>'+
+   (z?'<div>'+(z[0]==='b'?'':'BIST\'te ölçüldü: ')+HG.esc(z[1])+'</div>'+(z[2]&&z[2].length?'<div>ABD\'de ölçüldü: '+(HG.RZ[z[2][0]]||HG.RZ.o)[0]+' '+HG.esc(z[2][1])+'</div>':''):'')+'</details>';});
+ return h2+'</div>';}
+function hvHtml(k,D,w){var h=D.h&&D.h[k];
+ if(!h)return '<div class="hvbilgi">Bu hisse Tahtacı Haritası\'nda yok. Harita, ana liste ve küçük hisselerden yeterli haftalık geçmişi olan '+((D.h&&Object.keys(D.h).length)||'~256')+' hisseyi kapsar.</div>';
+ var d=DATA[k],pl=hvPoz(k,d),ek=[];
+ if(pl){ek.push(['💼 Maliyet','',pl.m,'#16181D','8 3 2 3',1.4]);if(pl.stop)ek.push(['📍 İz stop'+(pl.kilit?' 🔐':''),'',pl.stop,'#7A3E9D','6 3',1.4]);else if(pl.karar)ek.push(['🧭 Karar çizgisi','',pl.karar,'#7A3E9D','6 3',1.4]);}
+ var g=HG.grafik(h,{W:w||600,ek:ek,not:'Etiketlerdeki renkli nokta = BIST\'teki ölçüm sonucu (aşağıda).',etk:function(a){var z=a&&HG.rzBilgi(a);return z?(HG.RZ[z[0]]||HG.RZ.o)[0]:'';}});
+ if(!g)return '<div class="hvbilgi">Bu hissenin haftalık geçmişi grafik için kısa.</div>';
+ return '<div class="hgr">'+g+hvLejant(h,pl)+(HG.eg()?'':'<div class="hvalt">📚 Eğitim çizgileri haritada kapalı (Tahtacı Haritası\'ndaki düğme); açınca burada da görünür.</div>')+
+  '<div class="hvalt">Harita verisi '+HG.esc(D.guncel||D.uretim||'?')+' · <b>Bilgi amaçlı, AL/SAT vermez</b> · ayrıntı <a href="harita.html#'+encodeURIComponent(k)+'">🎯 Haritada gör</a></div></div>';}
 // --- 🚀 v3 işlem geçmişi: d.tkg = sinyal.tk_gecmis → [sinyal (kırılım) günü, giriş (ertesi açılış), çıkış günü|null, çıkış|null]
 function tkGun(d,t){var tt=(d.spark||{}).t||[],i=tt.indexOf(t);return i<0?null:tt.length-1-i;}  // sinyal kaç işlem günü önce (rozetlerdeki tk.gun ile aynı); ~6 aydan eskiyse null
 function xuSon(){return (XU&&XU.c&&XU.c.length)?XU.c[XU.c.length-1]:null;}
@@ -1907,10 +1954,10 @@ function ac(k){
  (d.mn?'<div class="patlakkutu">'+mnMetin(d.mn)+' '+(BP_NOT.risk||'')+' <span class="sgun">İşaretler: son 120 günde 3+ art arda tavan · son 120 günde 60 günde 3 kat yükseliş · son 250 günde hisseye özel taban serisi (15 günde 4+ taban, piyasa çöküş günleri sayılmaz) · son 60 günde VBTS kararı · son 365 günde SPK tedbir kararı (KAP).</span></div>':'')+
  ((d.tahta&&d.tahta.seviye)?'<div class="patlakkutu">'+(thDalga(d.tahta)?'🎈 <b>Sert tavan-taban dalgalanması (düşüş sonrası):</b> '+d.tahta.neden.join('; ')+', ama 20 günde hâlâ '+pyz(d.tahta.yuk20)+'. Tahtacı şişirmesiyle aynı işaret (kısa sürede çok tavan / çok oynak fiyat); bu durumdaki hisselerin ~%15-19\'u sonraki 20 günde %25+ düştü (normalde %2). Yeni alım için AL mesajı gönderilmez.':d.tahta.seviye==='sisme'?'🎈 <b>Şişme riski (tahtacı uyarısı):</b> '+d.tahta.neden.join('; ')+'. 5 yıllık veride bu durumdaki hisselerin ~%15-19\'u sonraki 20 günde %25+ çakıldı (normalde %2). Yeni alım için AL mesajı gönderilmez; elindeyse iz stop\'u sıkı takip et.':'⚠️ <b>Dağıtım işareti:</b> '+d.tahta.neden[0]+'. Büyük satıcı (tahtacı) malı dağıtıyor olabilir; bu durumdakilerin ~%10\'u 20 günde %25+ düştü (normalde %2).')+' '+(BP_NOT.risk||'')+'</div>':'')+bpUyariHtml(d)+
  (d.bolunme?'<div class="arzkutu">✂️ <b>Bedelsiz/bölünme:</b> '+d.bolunme+' tarihinde fiyat tek günde sınırın ötesinde değişti; grafik ve göstergeler buna göre düzeltildi. Portföyündeyse maliyetini aracı kurumdaki yeni maliyetle güncelle.</div>':'')+
- '<div class="grafik">'+tkSonHtml(d)+((d.spark&&d.spark.w&&d.spark.w.length)?'<div class="graralik"><button id="gra6a" class="grb'+(_grAralik==='6a'?' on':'')+'" onclick="grAralikSec(\''+k+'\',\'6a\')">6 ay</button><button id="gra1y" class="grb'+(_grAralik==='1y'?' on':'')+'" onclick="grAralikSec(\''+k+'\',\'1y\')">1 yıl</button></div>':'')+
-   '<div id="grkutu">'+grafik(d.spark,d.sd,_grAralik,d.tkg,{bs:d.bs,d2:d.d2})+'</div><div class="leg"><span class="c1">Fiyat</span><span class="c2">SMA20</span><span class="c3">SMA50</span><span class="c4">SuperTrend</span>'+
+ '<div class="grafik">'+tkSonHtml(d)+'<div class="graralik">'+((d.spark&&d.spark.w&&d.spark.w.length)?'<button id="gra6a" class="grb'+(_grAralik==='6a'?' on':'')+'" onclick="grAralikSec(\''+k+'\',\'6a\')">6 ay</button><button id="gra1y" class="grb'+(_grAralik==='1y'?' on':'')+'" onclick="grAralikSec(\''+k+'\',\'1y\')">1 yıl</button>':'')+'<button id="gra3y" class="grb" data-k="'+k+'" onclick="grAralikSec(\''+k+'\',\'3y\')" title="Tahtacı Haritası\'nın haftalık grafiği: seviyeler ve BIST\'teki ölçüm sonuçları (bilgi, AL/SAT değil)">3 yıl · seviyeler</button></div>'+
+   '<div id="grkutu">'+grafik(d.spark,d.sd,_grAralik,d.tkg,{bs:d.bs,d2:d.d2})+'</div><div id="grgunluk"><div class="leg"><span class="c1">Fiyat</span><span class="c2">SMA20</span><span class="c3">SMA50</span><span class="c4">SuperTrend</span>'+
    (d.sd&&d.sd.destek?'<span class="c5">Destek</span>':'')+(d.sd&&d.sd.direnc?'<span class="c6">Direnç</span>':'')+
-   (d.bs&&(d.bs.son||d.bs.izle)?'<span class="lm" style="color:#0F766E">┄ 🧲 bant</span><span class="lm" style="color:#B4362E">┈ süpürme dibi</span>':'')+(d.d2&&d.d2.s2?'<span class="lm" style="color:#2F855A">╌ SMA200</span>':'')+'<span class="c7">İz stop</span><span class="lm" style="color:#1B7F4B">▲ AL (🚀)</span><span class="lm" style="color:#B4362E">▼ SAT (iz stop'+(KK?' / 🔐':'')+')</span></div>'+ekSatir(d)+'</div>'+
+   (d.bs&&(d.bs.son||d.bs.izle)?'<span class="lm" style="color:#0F766E">┄ 🧲 bant</span><span class="lm" style="color:#B4362E">┈ süpürme dibi</span>':'')+(d.d2&&d.d2.s2?'<span class="lm" style="color:#2F855A">╌ SMA200</span>':'')+'<span class="c7">İz stop</span><span class="lm" style="color:#1B7F4B">▲ AL (🚀)</span><span class="lm" style="color:#B4362E">▼ SAT (iz stop'+(KK?' / 🔐':'')+')</span></div>'+ekSatir(d)+'</div></div>'+
  nedenHtml(k,d)+makroHisseHtml(k)+
  zaman+vadeHtml(k,d)+
  pozHtml(k,d)+tkHtml(d)+tvHtml(d)+skHtml(d)+oaHtml(d)+bsHtml(d)+d2Html(d)+lotHtml(k,d)+tkGecmisHtml(d)+gucHtml(d)+uvHtml(d)+
