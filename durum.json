@@ -9,7 +9,8 @@
     "CELHA",
     "ENERY",
     "HKTM",
-    "QUICK"
+    "QUICK",
+    "TOASO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -634,9 +635,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1708100,
+  "kap_son": 1708104,
   "tk_gonderilen": {
-    "tarih": "2026-12-07",
+    "tarih": "2026-12-08",
     "kodlar": []
   },
   "mom_ay": {
@@ -658,22 +659,18 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2026-12-07",
+    "tarih": "2026-12-08",
     "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2026-12-07",
+    "tarih": "2026-12-08",
     "kodlar": []
   },
   "oa_tarih": "2026-12-07",
   "gunici": {
-    "tarih": "2026-12-07",
-    "g": [
-      "033b703363828744",
-      "33270a06d24ddade",
-      "f90d0f1407374742"
-    ]
+    "tarih": "2026-12-08",
+    "g": []
   },
-  "sabah_tarih": "2026-12-07",
-  "makro_sabah": "2026-12-07"
+  "sabah_tarih": "2026-12-08",
+  "makro_sabah": "2026-12-08"
 }
