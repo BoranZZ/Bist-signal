@@ -1,16 +1,14 @@
 {
   "al": [
     "AHGAZ",
-    "ARFYE",
-    "BLUME",
     "BRSAN",
     "CELHA",
     "CITAS",
     "ENERY",
+    "ENTRA",
     "FZLGY",
     "HKTM",
     "MOBTL",
-    "QUICK",
     "VEYAS"
   ],
   "son": {
@@ -636,9 +634,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1709554,
+  "kap_son": 1709600,
   "tk_gonderilen": {
-    "tarih": "2026-12-09",
+    "tarih": "2026-12-10",
     "kodlar": []
   },
   "mom_ay": {
@@ -660,23 +658,18 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2026-12-09",
+    "tarih": "2026-12-10",
     "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2026-12-09",
+    "tarih": "2026-12-10",
     "kodlar": []
   },
   "oa_tarih": "2026-12-09",
   "gunici": {
-    "tarih": "2026-12-09",
-    "g": [
-      "56055938fdab7a44",
-      "6cd4d81c91f4de0f",
-      "a70f558876ca8c02",
-      "f06c2a0459459eaf"
-    ]
+    "tarih": "2026-12-10",
+    "g": []
   },
-  "sabah_tarih": "2026-12-09",
-  "makro_sabah": "2026-12-09"
+  "sabah_tarih": "2026-12-10",
+  "makro_sabah": "2026-12-10"
 }
