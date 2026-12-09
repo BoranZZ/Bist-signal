@@ -10,7 +10,8 @@
     "FZLGY",
     "HKTM",
     "IZMDC",
-    "MOBTL"
+    "MOBTL",
+    "VEYAS"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -670,6 +671,9 @@
   "gunici": {
     "tarih": "2026-12-09",
     "g": [
+      "56055938fdab7a44",
+      "6cd4d81c91f4de0f",
+      "a70f558876ca8c02",
       "f06c2a0459459eaf"
     ]
   },
