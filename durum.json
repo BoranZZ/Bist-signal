@@ -10,7 +10,8 @@
     "FZLGY",
     "HKTM",
     "MOBTL",
-    "SSAAT"
+    "SSAAT",
+    "TOASO"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -635,7 +636,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1709064,
+  "kap_son": 1709177,
   "tk_gonderilen": {
     "tarih": "2026-12-09",
     "kodlar": []
