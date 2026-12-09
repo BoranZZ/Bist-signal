@@ -1,14 +1,11 @@
 {
   "al": [
     "AHGAZ",
-    "AKFIS",
+    "ARFYE",
     "BAHKM",
-    "CCOLA",
     "CELHA",
-    "CITAS",
     "ENERY",
     "FZLGY",
-    "GZNMI",
     "HKTM",
     "MOBTL",
     "SSAAT"
@@ -670,7 +667,9 @@
   "oa_tarih": "2026-12-08",
   "gunici": {
     "tarih": "2026-12-09",
-    "g": []
+    "g": [
+      "f06c2a0459459eaf"
+    ]
   },
   "sabah_tarih": "2026-12-09",
   "makro_sabah": "2026-12-09"
