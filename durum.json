@@ -4,7 +4,6 @@
     "AKFIS",
     "BAHKM",
     "CCOLA",
-    "CELHA",
     "CITAS",
     "ENERY",
     "GZNMI",
@@ -636,9 +635,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1708974,
+  "kap_son": 1708982,
   "tk_gonderilen": {
-    "tarih": "2026-12-08",
+    "tarih": "2026-12-09",
     "kodlar": []
   },
   "mom_ay": {
@@ -660,23 +659,18 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2026-12-08",
+    "tarih": "2026-12-09",
     "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2026-12-08",
+    "tarih": "2026-12-09",
     "kodlar": []
   },
   "oa_tarih": "2026-12-08",
   "gunici": {
-    "tarih": "2026-12-08",
-    "g": [
-      "35d569bc666f9edb",
-      "4f869f4e6faadde9",
-      "be68327ef5335aed",
-      "f06c2a0459459eaf"
-    ]
+    "tarih": "2026-12-09",
+    "g": []
   },
-  "sabah_tarih": "2026-12-08",
-  "makro_sabah": "2026-12-08"
+  "sabah_tarih": "2026-12-09",
+  "makro_sabah": "2026-12-09"
 }
