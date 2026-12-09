@@ -9,7 +9,8 @@
     "FZLGY",
     "HKTM",
     "IZMDC",
-    "MOBTL"
+    "MOBTL",
+    "VEYAS"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -634,7 +635,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1709328,
+  "kap_son": 1709342,
   "tk_gonderilen": {
     "tarih": "2026-12-09",
     "kodlar": []
