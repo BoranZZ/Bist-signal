@@ -10,6 +10,7 @@
     "FZLGY",
     "HKTM",
     "MOBTL",
+    "ONCSM",
     "SSAAT",
     "VEYAS"
   ],
@@ -135,7 +136,7 @@
     "FRIGO": "AL",
     "FRMPL": "SAT",
     "FROTO": "SAT",
-    "FZLGY": "SAT",
+    "FZLGY": "AL",
     "GARAN": "SAT",
     "GENIL": "SAT",
     "GENKM": "SAT",
@@ -195,7 +196,7 @@
     "KGYO": "SAT",
     "KLKIM": "SAT",
     "KLRHO": "SAT",
-    "KLSER": "AL",
+    "KLSER": "SAT",
     "KLYPV": "SAT",
     "KMPUR": "SAT",
     "KOCMT": "SAT",
@@ -242,7 +243,7 @@
     "ODAS": "SAT",
     "ODINE": "SAT",
     "OFSYM": "SAT",
-    "ONCSM": "SAT",
+    "ONCSM": "AL",
     "ONRYT": "SAT",
     "ORGE": "SAT",
     "ORZAX": "SAT",
@@ -256,7 +257,7 @@
     "PATEK": "SAT",
     "PCILT": "SAT",
     "PEKGY": "SAT",
-    "PENTA": "AL",
+    "PENTA": "SAT",
     "PETKM": "SAT",
     "PGSUS": "AL",
     "PKART": "SAT",
@@ -288,7 +289,7 @@
     "SNGYO": "SAT",
     "SOHOE": "SAT",
     "SOKM": "SAT",
-    "SSAAT": "SAT",
+    "SSAAT": "AL",
     "SUNTK": "SAT",
     "SURGY": "SAT",
     "SVGYO": "SAT",
@@ -356,7 +357,33 @@
   "hafta_tarih": "2026-12-04",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "FZLGY": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-09"
+    },
+    "KLSER": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-09"
+    },
+    "ONCSM": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-09"
+    },
+    "PENTA": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-09"
+    },
+    "SSAAT": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-09"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -636,7 +663,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1709347,
+  "kap_son": 1709450,
   "tk_gonderilen": {
     "tarih": "2026-12-09",
     "kodlar": []
