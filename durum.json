@@ -8,6 +8,7 @@
     "FZLGY",
     "HKTM",
     "MOBTL",
+    "MPARK",
     "PGSUS",
     "THYAO",
     "VEYAS"
@@ -242,7 +243,7 @@
     "ODAS": "SAT",
     "ODINE": "SAT",
     "OFSYM": "SAT",
-    "ONCSM": "AL",
+    "ONCSM": "SAT",
     "ONRYT": "SAT",
     "ORGE": "SAT",
     "ORZAX": "SAT",
@@ -352,32 +353,11 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-09",
+  "ozet_tarih": "2026-12-10",
   "hafta_tarih": "2026-12-04",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "BAHKM": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-10"
-    },
-    "GZNMI": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-10"
-    },
-    "MPARK": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-10"
-    },
-    "ONCSM": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-10"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -600,7 +580,7 @@
     "RGYAS": "SAT",
     "RTALB": "SAT",
     "RUBNS": "SAT",
-    "RYGYO": "AL",
+    "RYGYO": "SAT",
     "RYSAS": "SAT",
     "SAFKR": "SAT",
     "SAHOL": "SAT",
@@ -657,7 +637,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1710129,
+  "kap_son": 1710139,
   "tk_gonderilen": {
     "tarih": "2026-12-10",
     "kodlar": []
