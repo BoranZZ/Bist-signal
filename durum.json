@@ -8,7 +8,6 @@
     "FZLGY",
     "HKTM",
     "MOBTL",
-    "MPARK",
     "PGSUS",
     "THYAO",
     "VEYAS"
@@ -637,9 +636,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1710152,
+  "kap_son": 1710200,
   "tk_gonderilen": {
-    "tarih": "2026-12-10",
+    "tarih": "2026-12-11",
     "kodlar": []
   },
   "mom_ay": {
@@ -661,22 +660,18 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2026-12-10",
+    "tarih": "2026-12-11",
     "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2026-12-10",
+    "tarih": "2026-12-11",
     "kodlar": []
   },
   "oa_tarih": "2026-12-10",
   "gunici": {
-    "tarih": "2026-12-10",
-    "g": [
-      "3783dd695c4e89a5",
-      "630bcd8ade127a1b",
-      "f06c2a0459459eaf"
-    ]
+    "tarih": "2026-12-11",
+    "g": []
   },
-  "sabah_tarih": "2026-12-10",
-  "makro_sabah": "2026-12-10"
+  "sabah_tarih": "2026-12-11",
+  "makro_sabah": "2026-12-11"
 }
