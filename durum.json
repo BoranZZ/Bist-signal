@@ -3,13 +3,14 @@
     "AHGAZ",
     "ARFYE",
     "BLUME",
-    "CCOLA",
+    "BRSAN",
     "CELHA",
     "ENERY",
+    "ENTRA",
     "FZLGY",
     "HKTM",
     "MOBTL",
-    "ONCSM",
+    "MPARK",
     "PGSUS",
     "THYAO",
     "VEYAS"
@@ -234,7 +235,7 @@
     "MOBTL": "AL",
     "MOGAN": "SAT",
     "MOPAS": "SAT",
-    "MPARK": "SAT",
+    "MPARK": "AL",
     "MRGYO": "SAT",
     "MRSHL": "SAT",
     "NETCD": "SAT",
@@ -367,6 +368,11 @@
     "GZNMI": {
       "sinyal": "SAT",
       "onceki": "AL",
+      "tarih": "2026-12-10"
+    },
+    "MPARK": {
+      "sinyal": "AL",
+      "onceki": "SAT",
       "tarih": "2026-12-10"
     },
     "ONCSM": {
