@@ -1,7 +1,6 @@
 {
   "al": [
     "AHGAZ",
-    "AKENR",
     "ARFYE",
     "BLUME",
     "CELHA",
@@ -9,8 +8,9 @@
     "ENERY",
     "FZLGY",
     "HKTM",
+    "IZMDC",
     "MOBTL",
-    "MPARK",
+    "THYAO",
     "VEYAS"
   ],
   "son": {
@@ -670,7 +670,9 @@
   "oa_tarih": "2026-12-09",
   "gunici": {
     "tarih": "2026-12-10",
-    "g": []
+    "g": [
+      "f06c2a0459459eaf"
+    ]
   },
   "sabah_tarih": "2026-12-10",
   "makro_sabah": "2026-12-10"
