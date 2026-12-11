@@ -6,11 +6,10 @@
     "EGEGY",
     "ENERY",
     "FZLGY",
-    "HKTM",
     "MOBTL",
     "MPARK",
-    "QUICK",
-    "TOASO"
+    "TOASO",
+    "VEYAS"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -636,7 +635,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1710583,
+  "kap_son": 1710605,
   "tk_gonderilen": {
     "tarih": "2026-12-11",
     "kodlar": []
