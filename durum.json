@@ -3,7 +3,6 @@
     "AHGAZ",
     "EGEGY",
     "ENERY",
-    "ENTRA",
     "FZLGY",
     "HKTM",
     "MOBTL",
@@ -635,7 +634,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1710516,
+  "kap_son": 1710532,
   "tk_gonderilen": {
     "tarih": "2026-12-11",
     "kodlar": []
