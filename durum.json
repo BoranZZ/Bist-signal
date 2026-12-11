@@ -5,6 +5,7 @@
     "CELHA",
     "EGEGY",
     "ENERY",
+    "ENTRA",
     "FZLGY",
     "HKTM",
     "MOBTL",
@@ -647,7 +648,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1710653,
+  "kap_son": 1710667,
   "tk_gonderilen": {
     "tarih": "2026-12-11",
     "kodlar": []
