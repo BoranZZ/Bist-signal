@@ -7,10 +7,11 @@
     "ENTRA",
     "FZLGY",
     "HKTM",
+    "ONCSM",
     "PGSUS",
-    "RTALB",
     "THYAO",
-    "TOASO"
+    "TOASO",
+    "VEYAS"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -636,7 +637,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1710228,
+  "kap_son": 1710269,
   "tk_gonderilen": {
     "tarih": "2026-12-11",
     "kodlar": []
