@@ -13,7 +13,6 @@
     "ONCSM",
     "PGSUS",
     "RTALB",
-    "THYAO",
     "TOASO",
     "VEYAS"
   ],
@@ -677,6 +676,7 @@
     "tarih": "2026-12-11",
     "g": [
       "4e452145f1ffc615",
+      "69931622ddfb4f96",
       "93fd65dad6ffa38f",
       "b4068ec780b40fa4",
       "d8aa44ed1aedbe58"
