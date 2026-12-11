@@ -6,8 +6,10 @@
     "EGEGY",
     "ENERY",
     "FZLGY",
+    "HKTM",
     "MOBTL",
     "MPARK",
+    "ONCSM",
     "TOASO",
     "VEYAS"
   ],
@@ -241,7 +243,7 @@
     "ODAS": "SAT",
     "ODINE": "SAT",
     "OFSYM": "SAT",
-    "ONCSM": "SAT",
+    "ONCSM": "AL",
     "ONRYT": "SAT",
     "ORGE": "SAT",
     "ORZAX": "SAT",
@@ -261,7 +263,7 @@
     "PKART": "SAT",
     "PRZMA": "SAT",
     "PSGYO": "SAT",
-    "QUAGR": "AL",
+    "QUAGR": "SAT",
     "QUICK": "AL",
     "RALYH": "SAT",
     "REEDR": "SAT",
@@ -355,7 +357,18 @@
   "hafta_tarih": "2026-12-04",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "ONCSM": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-11"
+    },
+    "QUAGR": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-11"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
