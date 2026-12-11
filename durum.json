@@ -5,11 +5,10 @@
     "CELHA",
     "EGEGY",
     "ENERY",
-    "ENTRA",
     "FZLGY",
     "HKTM",
     "MOBTL",
-    "MPARK",
+    "TAVHL",
     "TOASO",
     "VEYAS"
   ],
@@ -243,7 +242,7 @@
     "ODAS": "SAT",
     "ODINE": "SAT",
     "OFSYM": "SAT",
-    "ONCSM": "AL",
+    "ONCSM": "SAT",
     "ONRYT": "SAT",
     "ORGE": "SAT",
     "ORZAX": "SAT",
@@ -263,7 +262,7 @@
     "PKART": "SAT",
     "PRZMA": "SAT",
     "PSGYO": "SAT",
-    "QUAGR": "SAT",
+    "QUAGR": "AL",
     "QUICK": "AL",
     "RALYH": "SAT",
     "REEDR": "SAT",
@@ -353,22 +352,11 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-10",
-  "hafta_tarih": "2026-12-04",
+  "ozet_tarih": "2026-12-11",
+  "hafta_tarih": "2026-12-11",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "ONCSM": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-11"
-    },
-    "QUAGR": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-11"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -501,8 +489,8 @@
     "HKTM": "SAT",
     "HLGYO": "SAT",
     "HOROZ": "SAT",
-    "HRKET": "SAT",
-    "HUNER": "SAT",
+    "HRKET": "AL",
+    "HUNER": "AL",
     "HURGZ": "SAT",
     "ICUGS": "SAT",
     "IEYHO": "SAT",
@@ -648,7 +636,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1710667,
+  "kap_son": 1710678,
   "tk_gonderilen": {
     "tarih": "2026-12-11",
     "kodlar": []
