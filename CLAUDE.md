@@ -1239,7 +1239,7 @@ portföyde rastgele eklemeden iyi değil → sayfada YOK; 🌱 simgesi panoda SM
   varlık/30 dk kısma, calistir hatası; eski t1/t3/t6/t7/t8 aynı; t2 main'de de bozuk: `spring_param` kaldırılmıştı). Playwright 1280/390 + koyu tema: JS hatası yok, taşma yok.
 - **🔎 Rozet denetimi (2026-11-28, dal `altin-harita`; SADECE METİN):** "aynı hisse + aynı yıl" kıyası kriz haftalarına yığılan olayları şişiriyordu; aynı hafta benzer koşu+derinlik
   kıyasıyla (`Documents/Bist-arastirma/2026-11-28/denetim/RAPOR.md`) `EGITIM_ROZET` durak s/s, tepe s/**y**(ABD), kutu r/r, dipara r/r, supurme r/r; sayfada kelepir 🟡, ucuz ▼, 📏 kıyas notu. `SURUM` 5.
-  **Açık soru (kilit):** 🔴 "kilit üstünde haftalık kapanışta al rastgeleden iyi değil" metni yeni kıyasla çelişiyor (taban içi kilit üstü benzer hisselerden 52 haftada +15 ▲ BIST 25 y, +34 ▲ 10 y, +5 ▲ ABD; medyan farkı eksi) — dokunulmadı, ayrı inceleme bekliyor.
+  **Açık soru (kilit):** 🔴 "kilit üstünde haftalık kapanışta al rastgeleden iyi değil" metni yeni kıyasla çelişiyor (taban içi kilit üstü benzer hisselerden 52 haftada +15 ▲ BIST 25 y, +34 ▲ 10 y, +5 ▲ ABD; medyan farkı eksi). **11.12.2026 incelendi, metin KALIYOR** (`Documents/Bist-arastirma/2026-12-11/teyit/`): trend eşitlenince üstünlük kayboluyor (p 0,44 / 0,19), İşlem Odası'na eklemek 2022-26'da v3'ü kötüleştiriyor → AL/robot YAPILMAZ.
 - **⚖️ Arz-talep bölgeleri (2026-11-28, dal `altin-harita`; SADECE BİLGİ — AL/SAT, Telegram, İşlem Odası, backtest DEĞİŞMEZ):** kullanıcı "arz talep çizgileri ve
   bölgesi" istedi. Kural = 28.11 SMC testinin ana ayarı (`Documents/Bist-arastirma/2026-11-28/smc/RAPOR.md`, `smc_ortak.atr14/bars/itkiler/bolge`, 'taban' + 'a3'):
   itki = 1-3 mumda kapanış ≥ 3 ATR14 yukarı; talep bölgesi = itkiden hemen önceki 2-8 mumluk dar taban (≤ 2 ATR, en uzunu), yükseklik ≤ %25, itki bölge üstüne
@@ -1253,3 +1253,9 @@ portföyde rastgele eklemeden iyi değil → sayfada YOK; 🌱 simgesi panoda SM
   Doğrulama (`Documents/Bist-arastirma/2026-11-28/altin-harita/testler/t10_arztalep.py` 25/25): smc_ortak ile 60 hissede bölge/ilk dokunuş/dokunuş sayısı 0 fark, altın
   G 3.396,1–3.452,5 (25.11 ilk dokunuş) = smc b1; arz = aynalanmış serinin talebi; kenar durumları. Süre: 256 hisse 10 yıl ~1,2 sn (vektörel), gerçek yenilemede hesap
   7,1 → 7,3 sn; harita.json 534 → 552 KB (+%3,2, gzip +5 KB). Rapor `Documents/Bist-arastirma/2026-11-28/arztalep/RAPOR.md`.
+
+## 🔎 Rozet denetimi (2026-12-11, dal `rozet-durustluk`; SADECE METİN — hesap, AL/SAT, Telegram AL, İşlem Odası DEĞİŞMEZ)
+Araştırma `Documents/Bist-arastirma/2026-12-11/` (PLAN kilitli 16 test; kıyas = aynı gün benzer başka hisse, plasebo ile doğrulandı). Doğrulanan
+(çakılma/zarar riski): 🎢 🎈 ⚠️ dağıtım ⚠️ MANIP2 🪤 tavanlı 🚀. 🟡: en pahalı %20. Getiri iddiası kanıtlanamayan: 📊 güçlü/zayıf/dipte, RS ≥ 80, 🧾, 🎁, 🪤 bedelli,
+🪤 ucuz ama dikkat, 💎 (sektörüne göre üstün, benzer düşmüş hisseye göre değil). Plan dışı ekler: ▼ özel düşüş, taban serisi, kilitli taban doğrulandı; destekten tepki
+benzerlerinden biraz kötü; 🌱 UV, dirence yaklaşıyor, 🚩 fark yok. Metinler `bilgi.NOT/BASLIK`, `pano.BT_NOT` (JS ile aynı), RS/🧾 satırı ve sözlükte düzeltildi.

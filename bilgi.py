@@ -18,9 +18,10 @@ NOT = {
     "bz": ("Bedelsiz hisseye para getirmez (pay sayısı artar, fiyat aynı oranda bölünür) ama 'bedava hisse' heyecanı yaratır. Geçmişte "
            f"(2018-26, 357 onay) hisse onaydan sonraki 20 işlem gününde <b>%63 oranında BIST 100'ün gerisinde kaldı</b> (aynı hisselerin "
            f"diğer günlerinde %54); ortalama {OKK} −3,7 puan, 20 gün içinde %10+ düşüş görme %45 (diğer günlerde %31). 9 yılın 9'unda aynı "
-           "yön. Hacimle 'mal boşaltma' izi yok: heves fiyatlanıp sönüyor. SAT sinyali değil; yeni alım düşünüyorsan acele etme."),
+           "yön. Hacimle 'mal boşaltma' izi yok. 11.12.2026 denetimi: aynı gün sıradan hisselerden kötü, ama benzer koşmuş hisselerle kıyasta fark kanıtlanamadı. SAT sinyali değil; yeni alım düşünüyorsan acele etme."),
     "bd": (f"Geçmişte (2017-25) son 12 ayda bedelli/tahsisli artırım yapan hisseler sonraki 12 ayda sektörlerinin ortalama hissesini {OKK} "
            "<b>%42 oranında geçti</b> (diğerlerinde %51); 9 yılın 9'unda daha düşük. Yeni pay satışı mevcut ortakların payını sulandırır. "
+           "11.12.2026 denetimi: aynı gün benzer hisselerle kıyasta yön aynı ama fark kesin değil. "
            "Bilgi; SAT sinyali değil."),
     "ko": (f"{OKK} 2017-26'da bu durumdaki hisselerin ~%11'i (ana liste) / %15'i (küçükler) sonraki 20 günde %25+ çakıldı (normalde %2 / "
            "%4; benzer ama daha az koşmuş hisselerde %5); yarıdan fazlası 60 günde endeksin gerisinde kaldı. Ama ~%13'ü %50+ daha yükseldi "
@@ -29,19 +30,19 @@ NOT = {
            "(diğerlerinde %23). Ortalama yine artı (+%8, diğerleri +%21), yani AL iptal değil; tavanlı hisse çok sallanır, iz stop'a erken "
            "takılabilir. Daha küçük pozisyon düşün. Filtre değil: bu AL'leri atlamak testte toplam kârı düşürdü."),
     "uc_e": (f"Geçmişte (2017-25) böyle ucuz hisselerin 12 ayda {OKY} <b>%60'ı sektörünün ortalama hissesini geçti</b> (rastgele %50), "
-             "%55'i BIST 100'ü geçti (aynı sektörden rastgele hissede %49). 2022-26'da daha zayıf (%57; endeksi geçen %46). 3 ayda fark "
+             "%55'i BIST 100'ü geçti (aynı sektörden rastgele hissede %49). 2022-26'da daha zayıf (%57; endeksi geçen %46). 11.12.2026 denetimi: sektörüne göre üstünlük sürüyor; ama aynı gün benzer düşmüş hisselerle kıyaslayınca 2022-26'da fark yok. 3 ayda fark "
              "küçük, son 1 yılda kısa vadede fark yoktu. Ucuz olmak 'yükselir' demek değil: ~10'da 4'ü yine sektörünün gerisinde kaldı. "
              "🚀 AL'lerde ucuz/pahalı ayrımı sonucu değiştirmedi."),
     "uc_t": (f"Geçmişte böyle 'ucuz ama işaretli' hisselerin 12 ayda {OKK} yalnız %47'si endeksi geçti (aynı sektörden rastgele hissede "
-             "%53); 2022-26'da %33."),
-    "uc_p": f"Geçmişte en pahalı %20'lik dilimdeki hisselerin 12 ayda {OKK} %44'ü sektörünü geçti (rastgele %50). Bilgi, SAT sinyali değil.",
+             "%53); 2022-26'da %33. 11.12.2026 denetimi (aynı gün benzer hisseler): bu fark doğrulanmadı; işareti uyarı olarak oku, 'düşer' diye değil."),
+    "uc_p": f"Geçmişte en pahalı %20'lik dilimdeki hisselerin 12 ayda {OKK} %44'ü sektörünü geçti (rastgele %50); 11.12.2026 denetiminde aynı yönde çıktı. Bilgi, SAT sinyali değil.",
     "uc_b": "Bankalarda ve sigorta/aracı kurumlarda bu ucuzluk ölçüsü geçmişte işe yaramadı; rozet verilmez.",
     "uc_dip": ("Kaynak: İş Yatırım mali tabloları (son 4 çeyrek ana ortaklık net kârı; ana ortaklık özkaynağı); piyasa değeri = son fiyat × "
                "ödenmiş sermaye (bilanço sonrası bedelsiz/bölünme hesaba katılır). Enflasyon muhasebesi (2023 sonrası) yüzünden eski "
                "yıllarla kıyaslanmaz; bankalar enflasyon muhasebesi uygulamaz."),
     "dz": (f"Geçmişte bu durumda (ana liste, dipteki hissede zayıf bilanço tepkisi) hisse sonraki 20 günde {OKY} <b>%70 oranında endeksi "
-           "geçti</b> (aynı 2 günlük düşüşü haber olmadan yapanlarda %38). Panikle satmak çoğu zaman hataydı; 60 günde fark kayboluyor. "
-           "Az örnek (ana listede 63), kesin değil; iz stop kuralı aynen geçerli."),
+           "geçti</b> (aynı 2 günlük düşüşü haber olmadan yapanlarda %38). 60 günde fark kayboluyor. "
+           "Az örnek (ana listede 63; 11.12.2026 denetiminde kıyaslanabilen 37): yön olumlu, kanıt yetersiz; iz stop kuralı aynen geçerli."),
     "tz": (f"{OKK} Geçmişte bu tip sıçramaların ~%54'ü 15 gün içinde %5+ geri verdi — trend çizgisi kırılmayan benzer sıçramalarda da oran "
            "aynı (tipik bir günde %46). Yani tuzak olan şey düşüşteki hissede tek günlük sert sıçramanın kendisi; çizgi kırılımı tek başına "
            "AL sebebi değil."),
@@ -57,13 +58,13 @@ NOT = {
 }
 # Tablo rozetlerinin title'ı (düz metin)
 BASLIK = {
-    "bz": "Geçmişte SPK bedelsiz onayından sonraki 20 işlem gününde hisselerin %63'ü endeksin gerisinde kaldı (diğer günlerde %54); ort. −3,7 puan. Uyarı, SAT sinyali değil",
+    "bz": "Geçmişte SPK bedelsiz onayından sonraki 20 işlem gününde hisselerin %63'ü endeksin gerisinde kaldı (diğer günlerde %54); benzer koşmuş hisselerden farkı kanıtlanmadı. Uyarı, SAT sinyali değil",
     "bd": "Son 12 ayda bedelli/tahsisli sermaye artırımı: geçmişte bu hisseler 12 ayda sektörünü %42 oranında geçti (diğerleri %51; 9 yılın 9'unda daha düşük). Bilgi",
     "ko": "120 günde 2 katın üstü + 60 günlük oynaklık %4+: geçmişte 20 günde %25+ çakılma ~%14 (benzer günlerde %5); ama ~%13'ü %50+ daha yükseldi. Risk notu, SAT değil",
     "tv": "🚀 AL'den önceki 20 günde 2+ tavan: geçmişte bu AL'lerin %45'i zararla kapandı (diğerleri %29); ortalama yine artı. Not, filtre değil",
     "uc_e": "Sektörüne ve kârlılığına göre ucuz: geçmişte 12 ayda %60'ı sektörünü geçti (rastgele %50). Bilgi, AL sinyali değil",
     "sk": "SMA200 altında, oynaklığı daralmış hisse dar bandını yukarı kırdı (v3'ten önceki aşama olabilir). Aynı gün benzer durumdaki hisselerden farkı yok (eski '+12 puan' şişirici kıyastı), isabet %42-49; 2022-26'da BIST 100'ü geçmedi. Bilgi, AL değil",
-    "uc_t": "Ucuz görünüyor ama tuzak işareti var (manipülasyon / şişme / bedelli artırım): geçmişte yalnız %47'si endeksi geçti. Bilgi",
+    "uc_t": "Ucuz görünüyor ama tuzak işareti var (manipülasyon / şişme / bedelli artırım): geçmişte %47'si endeksi geçti; benzer hisselerden farkı kanıtlanmadı. Bilgi",
 }
 TV_TG = "🪤 🔴▼ Son 20 günde {n} tavan: bu tür AL'lerin %45'i zararla bitti (normal %29). AL iptal değil; küçük pozisyon."
 
