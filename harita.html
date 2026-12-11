@@ -91,7 +91,7 @@ o parçaları gösterir: büyük tepe ve dip, kutu, değer alanı, kelepir band�
 <div class="listeler" id="listeler"></div>
 <div class="suz"><input id="ara" type="search" placeholder="Hisse ara (ör. THYAO)" autocomplete="off" autocapitalize="characters">
 <select id="suzgec">
-<option value="one">Öne çıkanlar</option><option value="hepsi">Tüm hisseler</option>
+<option value="one">Öne çıkanlar</option><option value="hepsi">Tüm hisseler</option><option value="pf">💼 Portföyüm</option><option value="fav">⭐ Favorilerim</option>
 <option value="kelepir">🟡 Kelepir bandı</option><option value="ucuz">Ucuz bandı</option><option value="kutu">📦 Kutu alt bölgesi</option>
 <option value="dusus">Büyük düşüş sonrası</option><option value="ucuzyari">Tepe-dip aralığının alt yarısı</option>
 <option value="pahaliyari">Tepe-dip aralığının üst yarısı</option><option value="tdestek">📚 Çok temaslı desteğe yakın</option><option value="supurme">📚 Son dip süpürmesi</option><option value="dipara">📚 Dip arası takip bölgesinde</option><option value="taze_talep">⚖️ Taze talep bölgesinde</option><option value="ana">Ana liste (BIST 100 + ek)</option><option value="kucuk">Küçük hisseler</option>
@@ -358,16 +358,23 @@ function listeler(){var L=D.liste||{},h="";
  kutu("⚖️ Taze talep bölgesinde","Fiyat, kuralın çizdiği bir talep bölgesinin içinde ve bölgeye ilk kez dokunuyor (taze ya da ilk dokunuş son 10 işlem gününde). H = haftalık, G = günlük bölge. BIST ölçümü: "+rzKisa("arztalep")+" (benzer düşmüş hisselerden iyi değil). AL/SAT değil.",L.taze_talep,function(k){var o="";["h","g"].some(function(tf){return ((H[k].at||{})["t"+tf]||[]).some(function(z){if(z[0]<=H[k].f&&H[k].f<=z[1]&&(z[3]===0||z[6])){o=(tf==="h"?"H":"G")+" · "+(z[3]===0?"taze":"1. dokunuş");return true;}return false;});});return o;});
  kutu("📚 Son dip süpürmesi","Eğitim katmanı: son ~4 haftada (20 işlem günü) 3+ temaslı desteğin altında kapanıp 5 gün içinde geri alanlar. BIST ölçümü: "+rzKisa("supurme")+". AL/SAT değil.",L.supurme,function(k){var h=H[k].eg.sp.h;return h===0?"bugün":h+" gün önce";});
  document.getElementById("listeler").innerHTML=h;}
+// 💼 Portföyüm / ⭐ Favorilerim: panonun bu cihazdaki kayıtları (aynı site → aynı localStorage) yalnız OKUNUR; hiçbir yere gönderilmez, sayfa verisine yazılmaz.
+function benim(s){var a=[],g={};try{a=JSON.parse(localStorage.getItem(s==="pf"?"portfoyum_v1":"favoriler_v1"))||[];}catch(e){}if(!Array.isArray(a))a=[];
+ return a.map(function(x){return String((s==="pf"?(x||{}).kod:x)||"").toUpperCase();}).filter(function(k){if(!k||g[k])return false;g[k]=1;return true;}).sort();}
+function benimNot(s){var a=benim(s),y=a.filter(function(k){return !H[k];}),ad=s==="pf"?"portföy":"favori";
+ if(!a.length)return '<div class="kart bos">Bu cihazda kayıtlı '+ad+' hissen yok. <a href="index.html">Panoda</a> ekleyince (ya da panoyu bu cihazda bir kez açıp eşitleyince) burada görünür.</div>';
+ return y.length?'<div class="kart bos">Haritada olmayan '+ad+" hisselerin: "+y.map(esc).join(", ")+" (geçmişi kısa ya da analiz dışı).</div>":"";}
 function suz(){var q=document.getElementById("ara").value.trim().toUpperCase(),s=document.getElementById("suzgec").value,L=D.liste||{};
  if(q)return KODLAR.filter(function(k){return k.indexOf(q)===0;}).concat(KODLAR.filter(function(k){return k.indexOf(q)>0;}));
  if(s==="one"){var g={},o=[];(L.kelepir||[]).concat(L.kutu||[],L.ucuz||[]).forEach(function(k){if(!g[k]){g[k]=1;o.push(k);}});return o;}
  if(s==="hepsi")return KODLAR;
+ if(s==="pf"||s==="fav")return benim(s).filter(function(k){return H[k];});
  if(s==="kelepir"||s==="ucuz"||s==="kutu")return L[s]||[];
  if(s==="dusus")return L.dusus||[];
  if(s==="tdestek"||s==="supurme"||s==="dipara"||s==="taze_talep")return L[s]||[];
  if(s==="ana"||s==="kucuk")return KODLAR.filter(function(k){return H[k].g===s;});
  return KODLAR.filter(function(k){var c=(H[k].d||{}).konum;return c!=null&&(s==="ucuzyari"?c<0.5:c>=0.5);}).sort(function(a,b){return (H[a].d.konum-H[b].d.konum)*(s==="ucuzyari"?1:-1);});}
-function ciz(){var L=suz(),h=L.slice(0,GOSTER).map(kart).join("");if(!L.length)h='<div class="kart bos">Eşleşen hisse yok.</div>';
+function ciz(){var L=suz(),h=L.slice(0,GOSTER).map(kart).join("");var sv=document.getElementById("suzgec").value,bn=(sv==="pf"||sv==="fav")&&!document.getElementById("ara").value.trim()?benimNot(sv):"";if(!L.length)h=bn||'<div class="kart bos">Eşleşen hisse yok.</div>';else h=bn+h;
  if(L.length>GOSTER)h+='<button class="dahafazla" onclick="GOSTER+=20;ciz()">Daha fazla göster ('+(L.length-GOSTER)+" kaldı)</button>";
  document.getElementById("kartlar").innerHTML=h;document.getElementById("say").textContent=L.length+" hisse";}
 function sec(kod){document.getElementById("ara").value=kod;GOSTER=20;ciz();try{history.replaceState(null,"","#"+kod);}catch(e){}
@@ -386,5 +393,6 @@ document.getElementById("ara").addEventListener("input",function(){GOSTER=20;ciz
 function egDugme(){var b=document.getElementById("egbtn");b.textContent="📚 Eğitim çizgileri: "+(EG_ACIK?"açık":"kapalı");b.setAttribute("aria-pressed",EG_ACIK?"true":"false");}
 egDugme();document.getElementById("egbtn").addEventListener("click",function(){EG_ACIK=!EG_ACIK;try{localStorage.setItem("harita_eg",EG_ACIK?"1":"0");}catch(e){}egDugme();if(D){ciz();try{emCiz();}catch(e){}}});
 document.getElementById("suzgec").addEventListener("change",function(){document.getElementById("ara").value="";GOSTER=20;ciz();});
+window.addEventListener("storage",function(e){if(D&&(e.key==="portfoyum_v1"||e.key==="favoriler_v1")&&/^(pf|fav)$/.test(document.getElementById("suzgec").value))ciz();});
 al("harita.json").then(basla).catch(function(){if(location.hostname.indexOf("boranzz.github.io")<0&&location.protocol!=="file:")al(ANA_URL).then(basla).catch(hata);else hata();});
 </script></body></html>
