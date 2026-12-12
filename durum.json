@@ -636,9 +636,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1710694,
+  "kap_son": 1710727,
   "tk_gonderilen": {
-    "tarih": "2026-12-11",
+    "tarih": "2026-12-12",
     "kodlar": []
   },
   "mom_ay": {
@@ -660,25 +660,17 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2026-12-11",
+    "tarih": "2026-12-12",
     "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2026-12-11",
+    "tarih": "2026-12-12",
     "kodlar": []
   },
   "oa_tarih": "2026-12-11",
   "gunici": {
-    "tarih": "2026-12-11",
-    "g": [
-      "4e452145f1ffc615",
-      "69931622ddfb4f96",
-      "93f427189eed1798",
-      "93fd65dad6ffa38f",
-      "b4068ec780b40fa4",
-      "d26062bb53c412c3",
-      "d8aa44ed1aedbe58"
-    ]
+    "tarih": "2026-12-12",
+    "g": []
   },
   "sabah_tarih": "2026-12-11",
   "makro_sabah": "2026-12-11"
