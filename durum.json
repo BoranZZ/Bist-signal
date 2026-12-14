@@ -7,7 +7,6 @@
     "CELHA",
     "EGEGY",
     "ENERY",
-    "ENTRA",
     "FZLGY",
     "HKTM",
     "ONCSM",
@@ -136,7 +135,7 @@
     "FENER": "SAT",
     "FONET": "SAT",
     "FORTE": "SAT",
-    "FRIGO": "SAT",
+    "FRIGO": "AL",
     "FRMPL": "SAT",
     "FROTO": "SAT",
     "FZLGY": "AL",
@@ -357,27 +356,11 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-11",
+  "ozet_tarih": "2026-12-14",
   "hafta_tarih": "2026-12-11",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "BTCIM": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-14"
-    },
-    "FRIGO": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-14"
-    },
-    "ONCSM": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-14"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -420,7 +403,7 @@
     "BERA": "SAT",
     "BIGEN": "SAT",
     "BIGTK": "SAT",
-    "BIMAS": "SAT",
+    "BIMAS": "AL",
     "BINHO": "SAT",
     "BIOEN": "SAT",
     "BJKAS": "SAT",
@@ -657,7 +640,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1711323,
+  "kap_son": 1711331,
   "tk_gonderilen": {
     "tarih": "2026-12-14",
     "kodlar": []
