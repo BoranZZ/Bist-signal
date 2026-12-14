@@ -4,9 +4,9 @@
     "BRSAN",
     "BTCIM",
     "CCOLA",
-    "CELHA",
     "EGEGY",
     "ENERY",
+    "ENTRA",
     "FZLGY",
     "HKTM",
     "ONCSM",
@@ -80,7 +80,7 @@
     "BRSAN": "AL",
     "BRYAT": "SAT",
     "BSOKE": "SAT",
-    "BTCIM": "SAT",
+    "BTCIM": "AL",
     "BUCIM": "SAT",
     "BULGS": "SAT",
     "BURCE": "SAT",
@@ -246,7 +246,7 @@
     "ODAS": "SAT",
     "ODINE": "SAT",
     "OFSYM": "SAT",
-    "ONCSM": "SAT",
+    "ONCSM": "AL",
     "ONRYT": "SAT",
     "ORGE": "SAT",
     "ORZAX": "SAT",
@@ -360,7 +360,18 @@
   "hafta_tarih": "2026-12-11",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "BTCIM": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-14"
+    },
+    "ONCSM": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-14"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
