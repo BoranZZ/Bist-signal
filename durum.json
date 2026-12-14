@@ -1,8 +1,10 @@
 {
   "al": [
     "AHGAZ",
+    "BRSAN",
     "EGEGY",
     "ENERY",
+    "ENTRA",
     "FZLGY",
     "HKTM",
     "ONCSM",
@@ -637,7 +639,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1710942,
+  "kap_son": 1710970,
   "tk_gonderilen": {
     "tarih": "2026-12-14",
     "kodlar": []
