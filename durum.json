@@ -7,7 +7,6 @@
     "CELHA",
     "EGEGY",
     "ENERY",
-    "ENTRA",
     "FZLGY",
     "HKTM",
     "ONCSM",
@@ -135,7 +134,7 @@
     "FENER": "SAT",
     "FONET": "SAT",
     "FORTE": "SAT",
-    "FRIGO": "AL",
+    "FRIGO": "SAT",
     "FRMPL": "SAT",
     "FROTO": "SAT",
     "FZLGY": "AL",
@@ -364,6 +363,11 @@
     "BTCIM": {
       "sinyal": "AL",
       "onceki": "SAT",
+      "tarih": "2026-12-14"
+    },
+    "FRIGO": {
+      "sinyal": "SAT",
+      "onceki": "AL",
       "tarih": "2026-12-14"
     },
     "ONCSM": {
