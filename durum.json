@@ -7,9 +7,7 @@
     "CELHA",
     "EGEGY",
     "ENERY",
-    "ENTRA",
     "HKTM",
-    "ORZAX",
     "PGSUS",
     "THYAO",
     "TOASO"
@@ -638,7 +636,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1711827,
+  "kap_son": 1711845,
   "tk_gonderilen": {
     "tarih": "2026-12-15",
     "kodlar": []
