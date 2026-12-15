@@ -6,7 +6,9 @@
     "BTCIM",
     "EGEGY",
     "ENERY",
+    "ENTRA",
     "HKTM",
+    "ORZAX",
     "PGSUS",
     "TAVHL",
     "THYAO",
@@ -25,7 +27,7 @@
     "AKBNK": "SAT",
     "AKCNS": "SAT",
     "AKENR": "AL",
-    "AKFIS": "AL",
+    "AKFIS": "SAT",
     "AKFYE": "SAT",
     "AKGRT": "SAT",
     "AKHAN": "SAT",
@@ -131,7 +133,7 @@
     "FENER": "SAT",
     "FONET": "SAT",
     "FORTE": "SAT",
-    "FRIGO": "AL",
+    "FRIGO": "SAT",
     "FRMPL": "SAT",
     "FROTO": "SAT",
     "FZLGY": "AL",
@@ -245,7 +247,7 @@
     "ONCSM": "AL",
     "ONRYT": "SAT",
     "ORGE": "SAT",
-    "ORZAX": "SAT",
+    "ORZAX": "AL",
     "OTKAR": "SAT",
     "OYAKC": "SAT",
     "OZATD": "SAT",
@@ -262,7 +264,7 @@
     "PKART": "SAT",
     "PRZMA": "SAT",
     "PSGYO": "SAT",
-    "QUAGR": "AL",
+    "QUAGR": "SAT",
     "QUICK": "AL",
     "RALYH": "SAT",
     "REEDR": "SAT",
@@ -356,7 +358,28 @@
   "hafta_tarih": "2026-12-11",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "AKFIS": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-15"
+    },
+    "FRIGO": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-15"
+    },
+    "ORZAX": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-15"
+    },
+    "QUAGR": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-15"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
