@@ -6,6 +6,7 @@
     "BTCIM",
     "EGEGY",
     "ENERY",
+    "ENTRA",
     "HKTM",
     "ORZAX",
     "PGSUS",
@@ -659,7 +660,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1711949,
+  "kap_son": 1711956,
   "tk_gonderilen": {
     "tarih": "2026-12-15",
     "kodlar": []
