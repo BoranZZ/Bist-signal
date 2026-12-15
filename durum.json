@@ -6,7 +6,6 @@
     "BTCIM",
     "EGEGY",
     "ENERY",
-    "ENTRA",
     "HKTM",
     "ORZAX",
     "PGSUS",
@@ -693,7 +692,10 @@
   "oa_tarih": "2026-12-15",
   "gunici": {
     "tarih": "2026-12-15",
-    "g": []
+    "g": [
+      "0089db80dd7a1f86",
+      "35008dd96b862f78"
+    ]
   },
   "sabah_tarih": "2026-12-15",
   "makro_sabah": "2026-12-15"
