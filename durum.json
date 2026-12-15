@@ -6,7 +6,9 @@
     "BTCIM",
     "EGEGY",
     "ENERY",
+    "ENTRA",
     "HKTM",
+    "ORZAX",
     "PGSUS",
     "QUICK",
     "THYAO",
@@ -352,32 +354,11 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-14",
+  "ozet_tarih": "2026-12-15",
   "hafta_tarih": "2026-12-11",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "AKFIS": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-15"
-    },
-    "FRIGO": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-15"
-    },
-    "ORZAX": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-15"
-    },
-    "QUAGR": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-15"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -657,7 +638,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1711988,
+  "kap_son": 1711994,
   "tk_gonderilen": {
     "tarih": "2026-12-15",
     "kodlar": []
