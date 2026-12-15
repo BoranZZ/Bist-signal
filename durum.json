@@ -4,11 +4,14 @@
     "BLUME",
     "BRSAN",
     "BTCIM",
+    "CITAS",
     "EGEGY",
     "ENERY",
+    "ENTRA",
     "HKTM",
     "ORZAX",
     "PGSUS",
+    "QUICK",
     "TAVHL",
     "THYAO",
     "TOASO"
@@ -658,7 +661,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1711845,
+  "kap_son": 1711943,
   "tk_gonderilen": {
     "tarih": "2026-12-15",
     "kodlar": []
