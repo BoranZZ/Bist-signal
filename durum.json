@@ -1,10 +1,8 @@
 {
   "al": [
     "AHGAZ",
-    "AKENR",
     "ARFYE",
     "BRSAN",
-    "BTCIM",
     "EGEGY",
     "ENERY",
     "HKTM",
@@ -673,6 +671,8 @@
   "gunici": {
     "tarih": "2026-12-16",
     "g": [
+      "033b703363828744",
+      "33270a06d24ddade",
       "35d569bc666f9edb",
       "4f869f4e6faadde9",
       "6f646098e80b8cf6",
@@ -682,6 +682,7 @@
       "afbb0487c5364c1f",
       "be68327ef5335aed",
       "f27608234f903c18",
+      "f90d0f1407374742",
       "ff241257896f953f"
     ]
   },
