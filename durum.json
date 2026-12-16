@@ -6,12 +6,13 @@
     "BTCIM",
     "EGEGY",
     "ENERY",
+    "ENTRA",
     "HKTM",
     "HRKET",
+    "IZMDC",
     "PGSUS",
     "QUICK",
     "SANFM",
-    "TAVHL",
     "THYAO",
     "TOASO"
   ],
@@ -673,7 +674,9 @@
   "oa_tarih": "2026-12-15",
   "gunici": {
     "tarih": "2026-12-16",
-    "g": []
+    "g": [
+      "9c11d0588090da27"
+    ]
   },
   "sabah_tarih": "2026-12-16",
   "makro_sabah": "2026-12-16"
