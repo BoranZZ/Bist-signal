@@ -6,8 +6,9 @@
     "EGEGY",
     "ENERY",
     "HKTM",
+    "IZENR",
+    "IZMDC",
     "PGSUS",
-    "QUICK",
     "SANFM",
     "THYAO",
     "TOASO"
@@ -671,7 +672,10 @@
   "gunici": {
     "tarih": "2026-12-16",
     "g": [
-      "9c11d0588090da27"
+      "6f646098e80b8cf6",
+      "9c11d0588090da27",
+      "afbb0487c5364c1f",
+      "ff241257896f953f"
     ]
   },
   "sabah_tarih": "2026-12-16",
