@@ -241,7 +241,7 @@
     "ODAS": "SAT",
     "ODINE": "SAT",
     "OFSYM": "SAT",
-    "ONCSM": "AL",
+    "ONCSM": "SAT",
     "ONRYT": "SAT",
     "ORGE": "SAT",
     "ORZAX": "AL",
@@ -369,6 +369,11 @@
     "IZMDC": {
       "sinyal": "AL",
       "onceki": "SAT",
+      "tarih": "2026-12-16"
+    },
+    "ONCSM": {
+      "sinyal": "SAT",
+      "onceki": "AL",
       "tarih": "2026-12-16"
     },
     "SANFM": {
@@ -656,7 +661,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1712602,
+  "kap_son": 1712641,
   "tk_gonderilen": {
     "tarih": "2026-12-16",
     "kodlar": []
