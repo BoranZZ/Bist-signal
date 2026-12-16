@@ -7,6 +7,7 @@
     "EGEGY",
     "ENERY",
     "HKTM",
+    "IZMDC",
     "PGSUS",
     "SANFM",
     "THYAO",
@@ -182,7 +183,7 @@
     "ISVEA": "SAT",
     "IZENR": "SAT",
     "IZFAS": "SAT",
-    "IZMDC": "SAT",
+    "IZMDC": "AL",
     "KAREL": "SAT",
     "KARSN": "SAT",
     "KARTN": "SAT",
@@ -365,6 +366,11 @@
     "FZLGY": {
       "sinyal": "SAT",
       "onceki": "AL",
+      "tarih": "2026-12-16"
+    },
+    "IZMDC": {
+      "sinyal": "AL",
+      "onceki": "SAT",
       "tarih": "2026-12-16"
     },
     "SANFM": {
@@ -652,7 +658,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1712500,
+  "kap_son": 1712589,
   "tk_gonderilen": {
     "tarih": "2026-12-16",
     "kodlar": []
