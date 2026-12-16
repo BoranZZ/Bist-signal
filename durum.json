@@ -3,7 +3,6 @@
     "AHGAZ",
     "ARFYE",
     "BRSAN",
-    "BTCIM",
     "EGEGY",
     "ENERY",
     "HKTM",
@@ -658,7 +657,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1712589,
+  "kap_son": 1712602,
   "tk_gonderilen": {
     "tarih": "2026-12-16",
     "kodlar": []
@@ -702,6 +701,7 @@
       "9c11d0588090da27",
       "ad53fb26d5b7066c",
       "afbb0487c5364c1f",
+      "b11f4dd6e11c2e2f",
       "be68327ef5335aed",
       "f27608234f903c18",
       "f90d0f1407374742",
