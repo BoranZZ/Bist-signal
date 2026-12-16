@@ -167,8 +167,8 @@
       "stop": 271.8,
       "tepe": 339.75,
       "durum": "açık",
-      "guncel": 328.5,
-      "anlik": 4.6,
+      "guncel": 327.75,
+      "anlik": 4.4,
       "sinyal_tarih": "2026-11-27",
       "kural": "sma200",
       "kar_kilit": [
@@ -184,8 +184,8 @@
       "stop": 564.8,
       "tepe": 706.0,
       "durum": "açık",
-      "guncel": 682.0,
-      "anlik": -1.9,
+      "guncel": 682.5,
+      "anlik": -1.8,
       "sinyal_tarih": "2026-12-01",
       "kural": "bant",
       "kar_kilit": [
