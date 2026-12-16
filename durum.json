@@ -6,6 +6,7 @@
     "EGEGY",
     "ENERY",
     "HKTM",
+    "IZMDC",
     "PGSUS",
     "SANFM",
     "THYAO",
@@ -241,7 +242,7 @@
     "ODAS": "SAT",
     "ODINE": "SAT",
     "OFSYM": "SAT",
-    "ONCSM": "SAT",
+    "ONCSM": "AL",
     "ONRYT": "SAT",
     "ORGE": "SAT",
     "ORZAX": "AL",
@@ -351,37 +352,11 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-15",
+  "ozet_tarih": "2026-12-16",
   "hafta_tarih": "2026-12-11",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "ALARK": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-16"
-    },
-    "FZLGY": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-16"
-    },
-    "IZMDC": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-16"
-    },
-    "ONCSM": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-16"
-    },
-    "SANFM": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-16"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -661,7 +636,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1712682,
+  "kap_son": 1712696,
   "tk_gonderilen": {
     "tarih": "2026-12-16",
     "kodlar": []
