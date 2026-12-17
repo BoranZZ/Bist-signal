@@ -7,7 +7,6 @@
     "CCOLA",
     "EGEGY",
     "ENERY",
-    "IZMDC",
     "PGSUS",
     "SANFM",
     "THYAO",
@@ -231,7 +230,7 @@
     "MEYSU": "SAT",
     "MGROS": "SAT",
     "MIATK": "SAT",
-    "MOBTL": "AL",
+    "MOBTL": "SAT",
     "MOGAN": "SAT",
     "MOPAS": "SAT",
     "MPARK": "AL",
@@ -365,6 +364,11 @@
       "tarih": "2026-12-17"
     },
     "ARFYE": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-17"
+    },
+    "MOBTL": {
       "sinyal": "SAT",
       "onceki": "AL",
       "tarih": "2026-12-17"
