@@ -2,7 +2,6 @@
   "al": [
     "AHGAZ",
     "ALARK",
-    "BLUME",
     "BRSAN",
     "BTCIM",
     "CCOLA",
@@ -13,7 +12,8 @@
     "PGSUS",
     "SANFM",
     "THYAO",
-    "TOASO"
+    "TOASO",
+    "VEYAS"
   ],
   "son": {
     "A1CAP": "SAT",
