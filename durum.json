@@ -6,7 +6,6 @@
     "EGEGY",
     "ENERY",
     "HKTM",
-    "IZMDC",
     "PGSUS",
     "SANFM",
     "THYAO",
@@ -636,9 +635,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1712827,
+  "kap_son": 1712844,
   "tk_gonderilen": {
-    "tarih": "2026-12-16",
+    "tarih": "2026-12-17",
     "kodlar": []
   },
   "mom_ay": {
@@ -660,33 +659,18 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2026-12-16",
+    "tarih": "2026-12-17",
     "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2026-12-16",
+    "tarih": "2026-12-17",
     "kodlar": []
   },
   "oa_tarih": "2026-12-16",
   "gunici": {
-    "tarih": "2026-12-16",
-    "g": [
-      "033b703363828744",
-      "33270a06d24ddade",
-      "35d569bc666f9edb",
-      "4f869f4e6faadde9",
-      "6f646098e80b8cf6",
-      "8c44df14c5dfad25",
-      "9c11d0588090da27",
-      "ad53fb26d5b7066c",
-      "afbb0487c5364c1f",
-      "b11f4dd6e11c2e2f",
-      "be68327ef5335aed",
-      "f27608234f903c18",
-      "f90d0f1407374742",
-      "ff241257896f953f"
-    ]
+    "tarih": "2026-12-17",
+    "g": []
   },
-  "sabah_tarih": "2026-12-16",
-  "makro_sabah": "2026-12-16"
+  "sabah_tarih": "2026-12-17",
+  "makro_sabah": "2026-12-17"
 }
