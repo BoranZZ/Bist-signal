@@ -4,13 +4,13 @@
     "ALARK",
     "BLUME",
     "BRSAN",
+    "BTCIM",
     "CCOLA",
     "EGEGY",
     "ENERY",
     "ENTRA",
     "HKTM",
     "IZMDC",
-    "LILAK",
     "PGSUS",
     "SANFM",
     "THYAO",
@@ -641,7 +641,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1713124,
+  "kap_son": 1713154,
   "tk_gonderilen": {
     "tarih": "2026-12-17",
     "kodlar": []
