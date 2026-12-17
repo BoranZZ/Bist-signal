@@ -9,11 +9,11 @@
     "ENTRA",
     "HDFGS",
     "HKTM",
-    "IZMDC",
     "PGSUS",
     "SANFM",
     "THYAO",
-    "TOASO"
+    "TOASO",
+    "ULUSE"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -673,7 +673,11 @@
   "oa_tarih": "2026-12-16",
   "gunici": {
     "tarih": "2026-12-17",
-    "g": []
+    "g": [
+      "5d74315f901473cf",
+      "7bf38f8f891bd842",
+      "e0abdc08f3e4a7db"
+    ]
   },
   "sabah_tarih": "2026-12-17",
   "makro_sabah": "2026-12-17"
