@@ -1,8 +1,8 @@
 {
   "al": [
     "AHGAZ",
+    "BALSU",
     "BRSAN",
-    "BTCIM",
     "CCOLA",
     "CELHA",
     "EGEGY",
@@ -12,8 +12,7 @@
     "PGSUS",
     "SANFM",
     "THYAO",
-    "TOASO",
-    "ULUSE"
+    "TOASO"
   ],
   "son": {
     "A1CAP": "SAT",
