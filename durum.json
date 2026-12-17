@@ -7,8 +7,8 @@
     "CCOLA",
     "EGEGY",
     "ENERY",
+    "ENTRA",
     "HKTM",
-    "IZMDC",
     "PGSUS",
     "SANFM",
     "THYAO",
@@ -665,7 +665,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1713305,
+  "kap_son": 1713350,
   "tk_gonderilen": {
     "tarih": "2026-12-17",
     "kodlar": []
