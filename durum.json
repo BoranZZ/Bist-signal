@@ -246,7 +246,7 @@
     "ODAS": "SAT",
     "ODINE": "SAT",
     "OFSYM": "SAT",
-    "ONCSM": "AL",
+    "ONCSM": "SAT",
     "ONRYT": "SAT",
     "ORGE": "SAT",
     "ORZAX": "AL",
@@ -367,6 +367,11 @@
       "tarih": "2026-12-17"
     },
     "ARFYE": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-17"
+    },
+    "ONCSM": {
       "sinyal": "SAT",
       "onceki": "AL",
       "tarih": "2026-12-17"
