@@ -2,13 +2,12 @@
   "al": [
     "AHGAZ",
     "ALARK",
+    "BALSU",
     "BLUME",
     "BRSAN",
-    "BTCIM",
     "CCOLA",
     "EGEGY",
     "ENERY",
-    "ENTRA",
     "HKTM",
     "IZMDC",
     "PGSUS",
@@ -641,7 +640,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1713154,
+  "kap_son": 1713197,
   "tk_gonderilen": {
     "tarih": "2026-12-17",
     "kodlar": []
