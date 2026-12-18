@@ -2,7 +2,7 @@
   "al": [
     "ALARK",
     "BRSAN",
-    "CCOLA",
+    "BTCIM",
     "ENTRA",
     "HRKET",
     "PGSUS",
@@ -87,7 +87,7 @@
     "CEMZY": "SAT",
     "CGCAM": "SAT",
     "CIMSA": "SAT",
-    "CITAS": "AL",
+    "CITAS": "SAT",
     "CRDFA": "SAT",
     "CRFSA": "SAT",
     "CVKMD": "SAT",
@@ -357,6 +357,11 @@
   "alarm_tetik": [],
   "on_sinyal": {
     "AKENR": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-18"
+    },
+    "CITAS": {
       "sinyal": "SAT",
       "onceki": "AL",
       "tarih": "2026-12-18"
@@ -666,7 +671,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1713836,
+  "kap_son": 1713844,
   "tk_gonderilen": {
     "tarih": "2026-12-18",
     "kodlar": []
