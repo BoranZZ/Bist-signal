@@ -2,7 +2,6 @@
   "al": [
     "ALARK",
     "BRSAN",
-    "BTCIM",
     "DMRGD",
     "ENTRA",
     "HRKET",
@@ -117,7 +116,7 @@
     "EMKEL": "SAT",
     "EMPAE": "SAT",
     "ENDAE": "SAT",
-    "ENERY": "AL",
+    "ENERY": "SAT",
     "ENJSA": "SAT",
     "ENKAI": "SAT",
     "ENPRA": "SAT",
@@ -366,6 +365,11 @@
     "DMRGD": {
       "sinyal": "AL",
       "onceki": "SAT",
+      "tarih": "2026-12-18"
+    },
+    "ENERY": {
+      "sinyal": "SAT",
+      "onceki": "AL",
       "tarih": "2026-12-18"
     },
     "HRKET": {
@@ -663,7 +667,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1713773,
+  "kap_son": 1713795,
   "tk_gonderilen": {
     "tarih": "2026-12-18",
     "kodlar": []
