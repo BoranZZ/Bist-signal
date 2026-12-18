@@ -8,6 +8,8 @@
     "EGEGY",
     "ENERY",
     "ENTRA",
+    "HKTM",
+    "IZMDC",
     "PGSUS",
     "SANFM",
     "THYAO",
@@ -638,9 +640,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1713414,
+  "kap_son": 1713452,
   "tk_gonderilen": {
-    "tarih": "2026-12-17",
+    "tarih": "2026-12-18",
     "kodlar": []
   },
   "mom_ay": {
@@ -662,22 +664,18 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2026-12-17",
+    "tarih": "2026-12-18",
     "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2026-12-17",
+    "tarih": "2026-12-18",
     "kodlar": []
   },
   "oa_tarih": "2026-12-17",
   "gunici": {
-    "tarih": "2026-12-17",
-    "g": [
-      "5d74315f901473cf",
-      "7bf38f8f891bd842",
-      "e0abdc08f3e4a7db"
-    ]
+    "tarih": "2026-12-18",
+    "g": []
   },
-  "sabah_tarih": "2026-12-17",
-  "makro_sabah": "2026-12-17"
+  "sabah_tarih": "2026-12-18",
+  "makro_sabah": "2026-12-18"
 }
