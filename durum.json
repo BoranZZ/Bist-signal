@@ -2,7 +2,8 @@
   "al": [
     "ALARK",
     "BRSAN",
-    "CELHA",
+    "BTCIM",
+    "CCOLA",
     "ENTRA",
     "HRKET",
     "MPARK",
@@ -88,7 +89,7 @@
     "CEMZY": "SAT",
     "CGCAM": "SAT",
     "CIMSA": "SAT",
-    "CITAS": "SAT",
+    "CITAS": "AL",
     "CRDFA": "SAT",
     "CRFSA": "SAT",
     "CVKMD": "SAT",
@@ -97,7 +98,7 @@
     "DAPGM": "SAT",
     "DCTTR": "SAT",
     "DITAS": "SAT",
-    "DMRGD": "AL",
+    "DMRGD": "SAT",
     "DOAS": "SAT",
     "DOHOL": "SAT",
     "DSTKF": "SAT",
@@ -210,7 +211,7 @@
     "KUYAS": "SAT",
     "KZBGY": "SAT",
     "LIDER": "SAT",
-    "LILAK": "AL",
+    "LILAK": "SAT",
     "LINK": "SAT",
     "LMKDC": "SAT",
     "LOGO": "SAT",
@@ -352,47 +353,11 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-17",
-  "hafta_tarih": "2026-12-11",
+  "ozet_tarih": "2026-12-18",
+  "hafta_tarih": "2026-12-18",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "AKENR": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-18"
-    },
-    "CITAS": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-18"
-    },
-    "DMRGD": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-18"
-    },
-    "ENERY": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-18"
-    },
-    "HRKET": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-18"
-    },
-    "LILAK": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-18"
-    },
-    "MOBTL": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-18"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -672,7 +637,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1713859,
+  "kap_son": 1713871,
   "tk_gonderilen": {
     "tarih": "2026-12-18",
     "kodlar": []
