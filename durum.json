@@ -2,9 +2,10 @@
   "al": [
     "ALARK",
     "BRSAN",
-    "BTCIM",
+    "CELHA",
     "ENTRA",
     "HRKET",
+    "MPARK",
     "PGSUS",
     "SANFM",
     "THYAO",
@@ -671,7 +672,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1713844,
+  "kap_son": 1713859,
   "tk_gonderilen": {
     "tarih": "2026-12-18",
     "kodlar": []
