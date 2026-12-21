@@ -5,10 +5,12 @@
     "EGEGY",
     "ENTRA",
     "HRKET",
+    "MPARK",
     "NETGL",
     "PGSUS",
     "RTALB",
     "SANFM",
+    "SARAE",
     "THYAO",
     "TOASO"
   ],
@@ -636,7 +638,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1714237,
+  "kap_son": 1714368,
   "tk_gonderilen": {
     "tarih": "2026-12-21",
     "kodlar": []
