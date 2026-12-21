@@ -90,8 +90,8 @@
       "giris_fiyat": 44.34,
       "stop": 39.34,
       "durum": "açık",
-      "guncel": 46.46,
-      "anlik": 4.8,
+      "guncel": 46.64,
+      "anlik": 5.2,
       "tepe": 49.18
     },
     {
@@ -156,15 +156,15 @@
       "giris_fiyat": 429.0,
       "stop": 343.2,
       "durum": "açık",
-      "guncel": 397.0,
-      "anlik": -7.5,
+      "guncel": 397.75,
+      "anlik": -7.3,
       "tepe": 429.0
     },
     {
       "kod": "THYAO",
       "giris_tarih": "2026-11-27",
       "giris_fiyat": 314.0,
-      "stop": 274.6,
+      "stop": 329.7,
       "tepe": 343.25,
       "durum": "açık",
       "guncel": 339.5,
@@ -175,7 +175,8 @@
         0.08,
         0.05
       ],
-      "piyasa": "zayıf"
+      "piyasa": "zayıf",
+      "kk": "2026-12-21"
     },
     {
       "kod": "BRSAN",
@@ -184,9 +185,26 @@
       "stop": 564.8,
       "tepe": 706.0,
       "durum": "açık",
-      "guncel": 697.0,
-      "anlik": 0.3,
+      "guncel": 695.5,
+      "anlik": 0.1,
       "sinyal_tarih": "2026-12-01",
+      "kural": "bant",
+      "kar_kilit": [
+        0.08,
+        0.05
+      ],
+      "piyasa": "zayıf"
+    },
+    {
+      "kod": "PCILT",
+      "giris_tarih": "2026-12-21",
+      "giris_fiyat": 28.96,
+      "stop": 23.17,
+      "tepe": 28.96,
+      "durum": "açık",
+      "guncel": 28.96,
+      "anlik": 0.0,
+      "sinyal_tarih": "2026-12-21",
       "kural": "bant",
       "kar_kilit": [
         0.08,
