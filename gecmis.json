@@ -90,8 +90,8 @@
       "giris_fiyat": 44.34,
       "stop": 39.34,
       "durum": "açık",
-      "guncel": 46.38,
-      "anlik": 4.6,
+      "guncel": 46.46,
+      "anlik": 4.8,
       "tepe": 49.18
     },
     {
@@ -156,7 +156,7 @@
       "giris_fiyat": 429.0,
       "stop": 343.2,
       "durum": "açık",
-      "guncel": 397.0,
+      "guncel": 396.75,
       "anlik": -7.5,
       "tepe": 429.0
     },
@@ -167,8 +167,8 @@
       "stop": 274.6,
       "tepe": 343.25,
       "durum": "açık",
-      "guncel": 340.0,
-      "anlik": 8.3,
+      "guncel": 339.75,
+      "anlik": 8.2,
       "sinyal_tarih": "2026-11-27",
       "kural": "sma200",
       "kar_kilit": [
@@ -184,7 +184,7 @@
       "stop": 564.8,
       "tepe": 706.0,
       "durum": "açık",
-      "guncel": 692.0,
+      "guncel": 692.5,
       "anlik": -0.4,
       "sinyal_tarih": "2026-12-01",
       "kural": "bant",
