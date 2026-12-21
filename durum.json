@@ -138,7 +138,7 @@
     "FRMPL": "SAT",
     "FROTO": "SAT",
     "FZLGY": "SAT",
-    "GARAN": "SAT",
+    "GARAN": "AL",
     "GENIL": "SAT",
     "GENKM": "SAT",
     "GEREL": "SAT",
@@ -185,7 +185,7 @@
     "ISVEA": "SAT",
     "IZENR": "SAT",
     "IZFAS": "SAT",
-    "IZMDC": "AL",
+    "IZMDC": "SAT",
     "KAREL": "SAT",
     "KARSN": "SAT",
     "KARTN": "SAT",
@@ -239,7 +239,7 @@
     "MRGYO": "SAT",
     "MRSHL": "SAT",
     "NETCD": "SAT",
-    "NETGL": "NÖTR",
+    "NETGL": "AL",
     "NTHOL": "SAT",
     "OBAMS": "SAT",
     "ODAS": "SAT",
@@ -270,7 +270,7 @@
     "RALYH": "SAT",
     "REEDR": "SAT",
     "RGYAS": "SAT",
-    "RTALB": "SAT",
+    "RTALB": "AL",
     "RUBNS": "SAT",
     "RYGYO": "SAT",
     "RYSAS": "SAT",
@@ -359,7 +359,28 @@
   "hafta_tarih": "2026-12-18",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "GARAN": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-21"
+    },
+    "IZMDC": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-21"
+    },
+    "NETGL": {
+      "sinyal": "AL",
+      "onceki": "NÖTR",
+      "tarih": "2026-12-21"
+    },
+    "RTALB": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-21"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -639,7 +660,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1714413,
+  "kap_son": 1714462,
   "tk_gonderilen": {
     "tarih": "2026-12-21",
     "kodlar": []
