@@ -90,8 +90,8 @@
       "giris_fiyat": 44.34,
       "stop": 39.34,
       "durum": "açık",
-      "guncel": 44.5,
-      "anlik": 0.4,
+      "guncel": 45.48,
+      "anlik": 2.6,
       "tepe": 49.18
     },
     {
@@ -156,19 +156,19 @@
       "giris_fiyat": 429.0,
       "stop": 343.2,
       "durum": "açık",
-      "guncel": 395.75,
-      "anlik": -7.8,
+      "guncel": 397.25,
+      "anlik": -7.4,
       "tepe": 429.0
     },
     {
       "kod": "THYAO",
       "giris_tarih": "2026-11-27",
       "giris_fiyat": 314.0,
-      "stop": 272.0,
-      "tepe": 340.0,
+      "stop": 274.6,
+      "tepe": 343.25,
       "durum": "açık",
-      "guncel": 340.0,
-      "anlik": 8.3,
+      "guncel": 343.25,
+      "anlik": 9.3,
       "sinyal_tarih": "2026-11-27",
       "kural": "sma200",
       "kar_kilit": [
@@ -184,8 +184,8 @@
       "stop": 564.8,
       "tepe": 706.0,
       "durum": "açık",
-      "guncel": 698.5,
-      "anlik": 0.5,
+      "guncel": 696.5,
+      "anlik": 0.2,
       "sinyal_tarih": "2026-12-01",
       "kural": "bant",
       "kar_kilit": [

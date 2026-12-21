@@ -3,15 +3,15 @@
     "ALARK",
     "BRSAN",
     "CCOLA",
-    "DMRGD",
     "ENTRA",
+    "GARAN",
     "HKTM",
     "HRKET",
-    "MPARK",
     "NETGL",
     "PGSUS",
     "RTALB",
     "SANFM",
+    "TAVHL",
     "THYAO",
     "TOASO"
   ],
@@ -673,7 +673,10 @@
   "oa_tarih": "2026-12-18",
   "gunici": {
     "tarih": "2026-12-21",
-    "g": []
+    "g": [
+      "914008dadfee8410",
+      "d20438c38736bee7"
+    ]
   },
   "sabah_tarih": "2026-12-21",
   "makro_sabah": "2026-12-21"
