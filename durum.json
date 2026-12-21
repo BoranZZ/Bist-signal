@@ -6,6 +6,7 @@
     "ENTRA",
     "GARAN",
     "HRKET",
+    "METEN",
     "MPARK",
     "NETGL",
     "PGSUS",
@@ -226,7 +227,7 @@
     "MCARD": "SAT",
     "MEGMT": "SAT",
     "MERCN": "SAT",
-    "METEN": "SAT",
+    "METEN": "AL",
     "METRO": "SAT",
     "MEYSU": "SAT",
     "MGROS": "SAT",
@@ -367,6 +368,11 @@
     "IZMDC": {
       "sinyal": "SAT",
       "onceki": "AL",
+      "tarih": "2026-12-21"
+    },
+    "METEN": {
+      "sinyal": "AL",
+      "onceki": "SAT",
       "tarih": "2026-12-21"
     },
     "NETGL": {
