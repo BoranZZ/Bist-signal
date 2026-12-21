@@ -7,6 +7,7 @@
     "GARAN",
     "HRKET",
     "METEN",
+    "MOBTL",
     "MPARK",
     "NETGL",
     "PGSUS",
@@ -232,7 +233,7 @@
     "MEYSU": "SAT",
     "MGROS": "SAT",
     "MIATK": "SAT",
-    "MOBTL": "SAT",
+    "MOBTL": "AL",
     "MOGAN": "SAT",
     "MOPAS": "SAT",
     "MPARK": "AL",
@@ -371,6 +372,11 @@
       "tarih": "2026-12-21"
     },
     "METEN": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-21"
+    },
+    "MOBTL": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-21"
@@ -665,7 +671,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1714490,
+  "kap_son": 1714536,
   "tk_gonderilen": {
     "tarih": "2026-12-21",
     "kodlar": []
