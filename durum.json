@@ -4,6 +4,8 @@
     "BRSAN",
     "EGEGY",
     "ENTRA",
+    "GARAN",
+    "HKTM",
     "HRKET",
     "MPARK",
     "NETGL",
@@ -637,7 +639,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1714375,
+  "kap_son": 1714406,
   "tk_gonderilen": {
     "tarih": "2026-12-21",
     "kodlar": []
@@ -668,7 +670,7 @@
     "tarih": "2026-12-21",
     "kodlar": []
   },
-  "oa_tarih": "2026-12-18",
+  "oa_tarih": "2026-12-21",
   "gunici": {
     "tarih": "2026-12-21",
     "g": [
