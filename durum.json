@@ -231,7 +231,7 @@
     "MEYSU": "SAT",
     "MGROS": "SAT",
     "MIATK": "SAT",
-    "MOBTL": "SAT",
+    "MOBTL": "AL",
     "MOGAN": "SAT",
     "MOPAS": "SAT",
     "MPARK": "AL",
@@ -354,37 +354,11 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-21",
+  "ozet_tarih": "2026-12-22",
   "hafta_tarih": "2026-12-18",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "BIMAS": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-22"
-    },
-    "BLUME": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-22"
-    },
-    "BTCIM": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-22"
-    },
-    "CITAS": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-22"
-    },
-    "MOBTL": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-22"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -446,7 +420,7 @@
     "BVSAN": "SAT",
     "CANTE": "SAT",
     "CATES": "SAT",
-    "CCOLA": "AL",
+    "CCOLA": "SAT",
     "CELHA": "AL",
     "CEMZY": "SAT",
     "CGCAM": "SAT",
@@ -518,7 +492,7 @@
     "HLGYO": "SAT",
     "HOROZ": "SAT",
     "HRKET": "AL",
-    "HUNER": "AL",
+    "HUNER": "SAT",
     "HURGZ": "SAT",
     "ICUGS": "SAT",
     "IEYHO": "SAT",
@@ -664,7 +638,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1715338,
+  "kap_son": 1715351,
   "tk_gonderilen": {
     "tarih": "2026-12-22",
     "kodlar": []
@@ -693,7 +667,9 @@
   },
   "d2_gonderilen": {
     "tarih": "2026-12-22",
-    "kodlar": []
+    "kodlar": [
+      "AKFIS"
+    ]
   },
   "oa_tarih": "2026-12-22",
   "gunici": {

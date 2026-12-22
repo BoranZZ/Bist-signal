@@ -90,8 +90,8 @@
       "giris_fiyat": 44.34,
       "stop": 39.34,
       "durum": "açık",
-      "guncel": 47.8,
-      "anlik": 7.8,
+      "guncel": 48.0,
+      "anlik": 8.3,
       "tepe": 49.18
     },
     {
@@ -156,8 +156,8 @@
       "giris_fiyat": 429.0,
       "stop": 343.2,
       "durum": "açık",
-      "guncel": 392.0,
-      "anlik": -8.6,
+      "guncel": 391.5,
+      "anlik": -8.7,
       "tepe": 429.0
     },
     {
@@ -185,7 +185,7 @@
       "stop": 564.8,
       "tepe": 706.0,
       "durum": "açık",
-      "guncel": 682.0,
+      "guncel": 681.5,
       "anlik": -1.9,
       "sinyal_tarih": "2026-12-01",
       "kural": "bant",
@@ -202,10 +202,27 @@
       "stop": 23.17,
       "tepe": 28.96,
       "durum": "açık",
-      "guncel": 28.22,
-      "anlik": -2.6,
+      "guncel": 28.36,
+      "anlik": -2.1,
       "sinyal_tarih": "2026-12-21",
       "kural": "bant",
+      "kar_kilit": [
+        0.08,
+        0.05
+      ],
+      "piyasa": "zayıf"
+    },
+    {
+      "kod": "AKFIS",
+      "giris_tarih": "2026-12-22",
+      "giris_fiyat": 14.5,
+      "stop": 11.6,
+      "tepe": 14.5,
+      "durum": "açık",
+      "guncel": 14.5,
+      "anlik": 0.0,
+      "sinyal_tarih": "2026-12-22",
+      "kural": "sma200",
       "kar_kilit": [
         0.08,
         0.05
