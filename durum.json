@@ -65,12 +65,12 @@
     "BETAE": "SAT",
     "BIGEN": "SAT",
     "BIGTK": "SAT",
-    "BIMAS": "SAT",
+    "BIMAS": "AL",
     "BINHO": "SAT",
     "BIOEN": "SAT",
     "BJKAS": "SAT",
     "BKRGY": "SAT",
-    "BLUME": "AL",
+    "BLUME": "SAT",
     "BMSTL": "SAT",
     "BOBET": "SAT",
     "BORLS": "SAT",
@@ -78,7 +78,7 @@
     "BRSAN": "AL",
     "BRYAT": "SAT",
     "BSOKE": "SAT",
-    "BTCIM": "AL",
+    "BTCIM": "SAT",
     "BUCIM": "SAT",
     "BULGS": "SAT",
     "BURCE": "SAT",
@@ -90,7 +90,7 @@
     "CEMZY": "SAT",
     "CGCAM": "SAT",
     "CIMSA": "SAT",
-    "CITAS": "AL",
+    "CITAS": "SAT",
     "CRDFA": "SAT",
     "CRFSA": "SAT",
     "CVKMD": "SAT",
@@ -358,7 +358,28 @@
   "hafta_tarih": "2026-12-18",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "BIMAS": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-22"
+    },
+    "BLUME": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-22"
+    },
+    "BTCIM": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-22"
+    },
+    "CITAS": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-22"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
