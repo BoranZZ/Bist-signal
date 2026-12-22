@@ -3,8 +3,12 @@
     "ALARK",
     "BRSAN",
     "EGEGY",
+    "ENTRA",
+    "GARAN",
     "HRKET",
+    "METEN",
     "MOBTL",
+    "MPARK",
     "NETGL",
     "PGSUS",
     "RTALB",
@@ -636,9 +640,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1714577,
+  "kap_son": 1714617,
   "tk_gonderilen": {
-    "tarih": "2026-12-21",
+    "tarih": "2026-12-22",
     "kodlar": []
   },
   "mom_ay": {
@@ -660,23 +664,18 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2026-12-21",
-    "kodlar": [
-      "PCILT"
-    ]
+    "tarih": "2026-12-22",
+    "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2026-12-21",
+    "tarih": "2026-12-22",
     "kodlar": []
   },
   "oa_tarih": "2026-12-21",
   "gunici": {
-    "tarih": "2026-12-21",
-    "g": [
-      "914008dadfee8410",
-      "d20438c38736bee7"
-    ]
+    "tarih": "2026-12-22",
+    "g": []
   },
-  "sabah_tarih": "2026-12-21",
-  "makro_sabah": "2026-12-21"
+  "sabah_tarih": "2026-12-22",
+  "makro_sabah": "2026-12-22"
 }
