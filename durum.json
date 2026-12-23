@@ -2,6 +2,8 @@
   "al": [
     "ASELS",
     "BIMAS",
+    "BRSAN",
+    "EFOR",
     "ENTRA",
     "NETGL",
     "PGSUS",
@@ -103,7 +105,7 @@
     "ECOGR": "SAT",
     "ECZYT": "SAT",
     "EDATA": "SAT",
-    "EFOR": "SAT",
+    "EFOR": "AL",
     "EGEEN": "SAT",
     "EGEGY": "AL",
     "EGEPO": "SAT",
@@ -356,6 +358,11 @@
   "alarm_tetik": [],
   "on_sinyal": {
     "ASELS": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-23"
+    },
+    "EFOR": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-23"
@@ -645,7 +652,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1716094,
+  "kap_son": 1716111,
   "tk_gonderilen": {
     "tarih": "2026-12-23",
     "kodlar": []
