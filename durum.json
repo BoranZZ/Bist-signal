@@ -227,7 +227,7 @@
     "MEYSU": "SAT",
     "MGROS": "SAT",
     "MIATK": "SAT",
-    "MOBTL": "AL",
+    "MOBTL": "SAT",
     "MOGAN": "SAT",
     "MOPAS": "SAT",
     "MPARK": "AL",
@@ -358,6 +358,11 @@
     "ASELS": {
       "sinyal": "AL",
       "onceki": "SAT",
+      "tarih": "2026-12-23"
+    },
+    "MOBTL": {
+      "sinyal": "SAT",
+      "onceki": "AL",
       "tarih": "2026-12-23"
     }
   },
@@ -640,7 +645,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1715991,
+  "kap_son": 1716045,
   "tk_gonderilen": {
     "tarih": "2026-12-23",
     "kodlar": []
