@@ -6,6 +6,7 @@
     "BIMAS",
     "BRSAN",
     "ENTRA",
+    "GARAN",
     "NETGL",
     "PGSUS",
     "RTALB",
@@ -637,7 +638,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1715785,
+  "kap_son": 1715805,
   "tk_gonderilen": {
     "tarih": "2026-12-23",
     "kodlar": []
