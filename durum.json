@@ -11,7 +11,8 @@
     "RTALB",
     "SANFM",
     "THYAO",
-    "TOASO"
+    "TOASO",
+    "TTRAK"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -637,7 +638,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1715810,
+  "kap_son": 1715828,
   "tk_gonderilen": {
     "tarih": "2026-12-23",
     "kodlar": []
