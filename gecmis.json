@@ -167,7 +167,7 @@
       "stop": 329.7,
       "tepe": 343.25,
       "durum": "açık",
-      "guncel": 339.25,
+      "guncel": 339.0,
       "anlik": 8.0,
       "sinyal_tarih": "2026-11-27",
       "kural": "sma200",
