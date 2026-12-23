@@ -2,8 +2,6 @@
   "al": [
     "ASELS",
     "BIMAS",
-    "BRSAN",
-    "EFOR",
     "ENTRA",
     "NETGL",
     "PGSUS",
@@ -652,7 +650,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1716111,
+  "kap_son": 1716153,
   "tk_gonderilen": {
     "tarih": "2026-12-23",
     "kodlar": []
