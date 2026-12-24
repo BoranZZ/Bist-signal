@@ -6,7 +6,6 @@
     "EGEGY",
     "ENERY",
     "ENTRA",
-    "HATSN",
     "NETGL",
     "PGSUS",
     "RTALB",
@@ -674,6 +673,8 @@
   "gunici": {
     "tarih": "2026-12-24",
     "g": [
+      "d9718d5f25ed3d0a",
+      "dfab9aada29c7bf3",
       "f06c2a0459459eaf"
     ]
   },
