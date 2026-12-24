@@ -1,15 +1,18 @@
 {
   "al": [
+    "ALARK",
     "ASELS",
     "BIMAS",
-    "EFOR",
+    "BRSAN",
     "ENTRA",
+    "GARAN",
     "NETGL",
     "PGSUS",
     "RTALB",
-    "SANFM",
     "THYAO",
-    "TOASO"
+    "TOASO",
+    "TTRAK",
+    "VEYAS"
   ],
   "son": {
     "A1CAP": "SAT",
@@ -635,7 +638,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1716290,
+  "kap_son": 1716328,
   "tk_gonderilen": {
     "tarih": "2026-12-24",
     "kodlar": []
