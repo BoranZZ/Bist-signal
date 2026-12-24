@@ -2,6 +2,7 @@
   "al": [
     "ASELS",
     "BIMAS",
+    "EFOR",
     "ENTRA",
     "NETGL",
     "PGSUS",
@@ -634,9 +635,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1716251,
+  "kap_son": 1716275,
   "tk_gonderilen": {
-    "tarih": "2026-12-23",
+    "tarih": "2026-12-24",
     "kodlar": []
   },
   "mom_ay": {
@@ -658,20 +659,18 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2026-12-23",
+    "tarih": "2026-12-24",
     "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2026-12-23",
+    "tarih": "2026-12-24",
     "kodlar": []
   },
   "oa_tarih": "2026-12-23",
   "gunici": {
-    "tarih": "2026-12-23",
-    "g": [
-      "f06c2a0459459eaf"
-    ]
+    "tarih": "2026-12-24",
+    "g": []
   },
-  "sabah_tarih": "2026-12-23",
-  "makro_sabah": "2026-12-23"
+  "sabah_tarih": "2026-12-24",
+  "makro_sabah": "2026-12-24"
 }
