@@ -6,7 +6,6 @@
     "EGEGY",
     "ENERY",
     "ENTRA",
-    "MOBTL",
     "MPARK",
     "NETGL",
     "PGSUS",
@@ -640,7 +639,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1716562,
+  "kap_son": 1716565,
   "tk_gonderilen": {
     "tarih": "2026-12-24",
     "kodlar": []
