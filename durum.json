@@ -3,7 +3,6 @@
     "AKSUE",
     "ASELS",
     "BIMAS",
-    "EFOR",
     "EGEGY",
     "ENERY",
     "ENTRA",
@@ -139,7 +138,7 @@
     "FRMPL": "SAT",
     "FROTO": "SAT",
     "FZLGY": "SAT",
-    "GARAN": "SAT",
+    "GARAN": "AL",
     "GENIL": "SAT",
     "GENKM": "SAT",
     "GEREL": "SAT",
@@ -366,12 +365,12 @@
       "onceki": "SAT",
       "tarih": "2026-12-24"
     },
-    "EFOR": {
+    "ENERY": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-24"
     },
-    "ENERY": {
+    "GARAN": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-24"
