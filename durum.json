@@ -6,6 +6,7 @@
     "BRSAN",
     "ENTRA",
     "GARAN",
+    "MPARK",
     "NETGL",
     "PGSUS",
     "RTALB",
@@ -672,7 +673,9 @@
   "oa_tarih": "2026-12-23",
   "gunici": {
     "tarih": "2026-12-24",
-    "g": []
+    "g": [
+      "f06c2a0459459eaf"
+    ]
   },
   "sabah_tarih": "2026-12-24",
   "makro_sabah": "2026-12-24"
