@@ -11,6 +11,7 @@
     "PGSUS",
     "QUICK",
     "RTALB",
+    "TGSAS",
     "THYAO",
     "TOASO",
     "TTRAK",
@@ -233,7 +234,7 @@
     "MEYSU": "SAT",
     "MGROS": "SAT",
     "MIATK": "SAT",
-    "MOBTL": "AL",
+    "MOBTL": "SAT",
     "MOGAN": "SAT",
     "MOPAS": "SAT",
     "MPARK": "AL",
@@ -304,7 +305,7 @@
     "TCKRC": "SAT",
     "TEHOL": "SAT",
     "TERA": "SAT",
-    "TGSAS": "SAT",
+    "TGSAS": "AL",
     "THYAO": "AL",
     "TKFEN": "SAT",
     "TKNKA": "SAT",
@@ -376,7 +377,17 @@
       "onceki": "SAT",
       "tarih": "2026-12-24"
     },
+    "MOBTL": {
+      "sinyal": "SAT",
+      "onceki": "AL",
+      "tarih": "2026-12-24"
+    },
     "QUICK": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-24"
+    },
+    "TGSAS": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-24"
