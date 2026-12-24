@@ -7,7 +7,6 @@
     "EGEGY",
     "ENERY",
     "ENTRA",
-    "GARAN",
     "NETGL",
     "PGSUS",
     "QUICK",
@@ -36,7 +35,7 @@
     "AKHAN": "SAT",
     "AKSA": "SAT",
     "AKSEN": "SAT",
-    "AKSUE": "SAT",
+    "AKSUE": "AL",
     "ALARK": "AL",
     "ALBRK": "SAT",
     "ALBTN": "SAT",
@@ -110,7 +109,7 @@
     "ECOGR": "SAT",
     "ECZYT": "SAT",
     "EDATA": "SAT",
-    "EFOR": "SAT",
+    "EFOR": "AL",
     "EGEEN": "SAT",
     "EGEGY": "AL",
     "EGEPO": "SAT",
@@ -121,7 +120,7 @@
     "EMKEL": "SAT",
     "EMPAE": "SAT",
     "ENDAE": "SAT",
-    "ENERY": "SAT",
+    "ENERY": "AL",
     "ENJSA": "SAT",
     "ENKAI": "SAT",
     "ENPRA": "SAT",
@@ -268,7 +267,7 @@
     "PRZMA": "SAT",
     "PSGYO": "SAT",
     "QUAGR": "SAT",
-    "QUICK": "SAT",
+    "QUICK": "AL",
     "RALYH": "SAT",
     "REEDR": "SAT",
     "RGYAS": "SAT",
@@ -320,7 +319,7 @@
     "TSKB": "SAT",
     "TSPOR": "SAT",
     "TTKOM": "SAT",
-    "TTRAK": "SAT",
+    "TTRAK": "AL",
     "TUKAS": "SAT",
     "TUPRS": "SAT",
     "TUREX": "SAT",
@@ -361,7 +360,33 @@
   "hafta_tarih": "2026-12-18",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "AKSUE": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-24"
+    },
+    "EFOR": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-24"
+    },
+    "ENERY": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-24"
+    },
+    "QUICK": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-24"
+    },
+    "TTRAK": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-24"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -641,7 +666,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1716771,
+  "kap_son": 1716809,
   "tk_gonderilen": {
     "tarih": "2026-12-24",
     "kodlar": []
