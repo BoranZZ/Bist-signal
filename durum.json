@@ -91,7 +91,7 @@
     "BVSAN": "SAT",
     "CANTE": "SAT",
     "CATES": "SAT",
-    "CCOLA": "AL",
+    "CCOLA": "SAT",
     "CELHA": "AL",
     "CEMZY": "SAT",
     "CGCAM": "SAT",
@@ -368,6 +368,11 @@
     "ALTNY": {
       "sinyal": "AL",
       "onceki": "SAT",
+      "tarih": "2026-12-25"
+    },
+    "CCOLA": {
+      "sinyal": "SAT",
+      "onceki": "AL",
       "tarih": "2026-12-25"
     },
     "DMRGD": {
