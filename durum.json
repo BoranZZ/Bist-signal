@@ -15,6 +15,7 @@
     "PGSUS",
     "QUICK",
     "RTALB",
+    "SANFM",
     "THYAO",
     "TOASO",
     "ULUUN",
@@ -670,7 +671,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1717426,
+  "kap_son": 1717443,
   "tk_gonderilen": {
     "tarih": "2026-12-25",
     "kodlar": []
