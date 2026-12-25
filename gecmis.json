@@ -88,11 +88,11 @@
       "kod": "AHGAZ",
       "giris_tarih": "2026-09-25",
       "giris_fiyat": 44.34,
-      "stop": 39.65,
+      "stop": 39.66,
       "durum": "açık",
-      "guncel": 49.54,
-      "anlik": 11.7,
-      "tepe": 49.56
+      "guncel": 49.58,
+      "anlik": 11.8,
+      "tepe": 49.58
     },
     {
       "kod": "ENERY",
@@ -156,8 +156,8 @@
       "giris_fiyat": 429.0,
       "stop": 343.2,
       "durum": "açık",
-      "guncel": 392.75,
-      "anlik": -8.4,
+      "guncel": 393.75,
+      "anlik": -8.2,
       "tepe": 429.0
     },
     {
@@ -167,8 +167,8 @@
       "stop": 329.7,
       "tepe": 344.25,
       "durum": "açık",
-      "guncel": 337.75,
-      "anlik": 7.6,
+      "guncel": 338.25,
+      "anlik": 7.7,
       "sinyal_tarih": "2026-11-27",
       "kural": "sma200",
       "kar_kilit": [
@@ -185,8 +185,8 @@
       "stop": 564.8,
       "tepe": 706.0,
       "durum": "açık",
-      "guncel": 667.0,
-      "anlik": -4.0,
+      "guncel": 668.5,
+      "anlik": -3.8,
       "sinyal_tarih": "2026-12-01",
       "kural": "bant",
       "kar_kilit": [
@@ -202,8 +202,8 @@
       "stop": 23.17,
       "tepe": 28.96,
       "durum": "açık",
-      "guncel": 26.8,
-      "anlik": -7.5,
+      "guncel": 26.86,
+      "anlik": -7.3,
       "sinyal_tarih": "2026-12-21",
       "kural": "bant",
       "kar_kilit": [
@@ -219,8 +219,8 @@
       "stop": 11.66,
       "tepe": 14.57,
       "durum": "açık",
-      "guncel": 14.1,
-      "anlik": -2.8,
+      "guncel": 13.97,
+      "anlik": -3.7,
       "sinyal_tarih": "2026-12-22",
       "kural": "sma200",
       "kar_kilit": [
@@ -236,8 +236,8 @@
       "stop": 10.7,
       "tepe": 13.38,
       "durum": "açık",
-      "guncel": 13.29,
-      "anlik": 2.4,
+      "guncel": 13.32,
+      "anlik": 2.6,
       "sinyal_tarih": "2026-12-24",
       "kural": "bant",
       "kar_kilit": [
@@ -253,8 +253,8 @@
       "stop": 144.4,
       "tepe": 180.5,
       "durum": "açık",
-      "guncel": 177.0,
-      "anlik": -1.9,
+      "guncel": 177.4,
+      "anlik": -1.7,
       "sinyal_tarih": "2026-12-24",
       "kural": "sma200",
       "kar_kilit": [
