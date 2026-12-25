@@ -7,14 +7,12 @@
     "EGEGY",
     "ENERY",
     "ENTRA",
-    "GARAN",
     "NETGL",
     "PGSUS",
     "QUICK",
     "RTALB",
     "THYAO",
     "TOASO",
-    "ULUUN",
     "VEYAS"
   ],
   "son": {
@@ -641,7 +639,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1717070,
+  "kap_son": 1717137,
   "tk_gonderilen": {
     "tarih": "2026-12-25",
     "kodlar": []
