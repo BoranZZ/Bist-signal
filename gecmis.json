@@ -88,11 +88,11 @@
       "kod": "AHGAZ",
       "giris_tarih": "2026-09-25",
       "giris_fiyat": 44.34,
-      "stop": 39.52,
+      "stop": 39.6,
       "durum": "açık",
-      "guncel": 49.4,
-      "anlik": 11.4,
-      "tepe": 49.4
+      "guncel": 49.5,
+      "anlik": 11.6,
+      "tepe": 49.5
     },
     {
       "kod": "ENERY",
@@ -156,8 +156,8 @@
       "giris_fiyat": 429.0,
       "stop": 343.2,
       "durum": "açık",
-      "guncel": 394.75,
-      "anlik": -8.0,
+      "guncel": 394.25,
+      "anlik": -8.1,
       "tepe": 429.0
     },
     {
@@ -167,8 +167,8 @@
       "stop": 329.7,
       "tepe": 344.25,
       "durum": "açık",
-      "guncel": 340.5,
-      "anlik": 8.4,
+      "guncel": 340.75,
+      "anlik": 8.5,
       "sinyal_tarih": "2026-11-27",
       "kural": "sma200",
       "kar_kilit": [
@@ -185,8 +185,8 @@
       "stop": 564.8,
       "tepe": 706.0,
       "durum": "açık",
-      "guncel": 671.5,
-      "anlik": -3.4,
+      "guncel": 672.0,
+      "anlik": -3.3,
       "sinyal_tarih": "2026-12-01",
       "kural": "bant",
       "kar_kilit": [
@@ -219,8 +219,8 @@
       "stop": 11.66,
       "tepe": 14.57,
       "durum": "açık",
-      "guncel": 14.14,
-      "anlik": -2.5,
+      "guncel": 14.22,
+      "anlik": -1.9,
       "sinyal_tarih": "2026-12-22",
       "kural": "sma200",
       "kar_kilit": [
@@ -236,8 +236,8 @@
       "stop": 10.55,
       "tepe": 13.19,
       "durum": "açık",
-      "guncel": 13.19,
-      "anlik": 1.6,
+      "guncel": 13.11,
+      "anlik": 1.0,
       "sinyal_tarih": "2026-12-24",
       "kural": "bant",
       "kar_kilit": [
@@ -253,8 +253,8 @@
       "stop": 144.4,
       "tepe": 180.5,
       "durum": "açık",
-      "guncel": 179.3,
-      "anlik": -0.7,
+      "guncel": 179.4,
+      "anlik": -0.6,
       "sinyal_tarih": "2026-12-24",
       "kural": "sma200",
       "kar_kilit": [
