@@ -2,6 +2,7 @@
   "al": [
     "AKSUE",
     "ALARK",
+    "ALTNY",
     "ASELS",
     "BIMAS",
     "BRSAN",
@@ -14,7 +15,6 @@
     "PGSUS",
     "QUICK",
     "RTALB",
-    "SANFM",
     "THYAO",
     "TOASO",
     "ULUUN",
@@ -47,7 +47,7 @@
     "ALFAS": "SAT",
     "ALGYO": "SAT",
     "ALKLC": "SAT",
-    "ALTNY": "SAT",
+    "ALTNY": "AL",
     "ALVES": "SAT",
     "ANELE": "SAT",
     "ANHYT": "SAT",
@@ -365,6 +365,11 @@
   "karar_kirilim_g": [],
   "alarm_tetik": [],
   "on_sinyal": {
+    "ALTNY": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-25"
+    },
     "DMRGD": {
       "sinyal": "AL",
       "onceki": "SAT",
@@ -660,7 +665,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1717405,
+  "kap_son": 1717426,
   "tk_gonderilen": {
     "tarih": "2026-12-25",
     "kodlar": []
