@@ -6,7 +6,6 @@
     "ASELS",
     "BIMAS",
     "BRSAN",
-    "CELHA",
     "DMRGD",
     "EGEGY",
     "ENERY",
@@ -646,9 +645,9 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1717512,
+  "kap_son": 1717550,
   "tk_gonderilen": {
-    "tarih": "2026-12-25",
+    "tarih": "2026-12-28",
     "kodlar": []
   },
   "mom_ay": {
@@ -670,20 +669,18 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2026-12-25",
+    "tarih": "2026-12-28",
     "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2026-12-25",
+    "tarih": "2026-12-28",
     "kodlar": []
   },
   "oa_tarih": "2026-12-25",
   "gunici": {
-    "tarih": "2026-12-25",
-    "g": [
-      "f06c2a0459459eaf"
-    ]
+    "tarih": "2026-12-28",
+    "g": []
   },
-  "sabah_tarih": "2026-12-25",
-  "makro_sabah": "2026-12-25"
+  "sabah_tarih": "2026-12-28",
+  "makro_sabah": "2026-12-28"
 }
