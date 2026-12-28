@@ -9,6 +9,7 @@
     "EFOR",
     "ENERY",
     "ENTRA",
+    "KCAER",
     "NETGL",
     "QUICK",
     "RTALB",
@@ -639,7 +640,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1717640,
+  "kap_son": 1717695,
   "tk_gonderilen": {
     "tarih": "2026-12-28",
     "kodlar": []
