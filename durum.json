@@ -1,16 +1,17 @@
 {
   "al": [
+    "ALARK",
     "ASELS",
     "BIMAS",
     "BRSAN",
     "DMRGD",
     "DOHOL",
-    "EDATA",
     "EFOR",
     "ENERY",
     "KCAER",
     "MPARK",
     "NETGL",
+    "ONCSM",
     "QUICK",
     "RTALB",
     "TOASO",
@@ -246,7 +247,7 @@
     "ODAS": "SAT",
     "ODINE": "SAT",
     "OFSYM": "SAT",
-    "ONCSM": "SAT",
+    "ONCSM": "AL",
     "ONRYT": "SAT",
     "ORGE": "SAT",
     "ORZAX": "AL",
@@ -384,6 +385,11 @@
     "MOBTL": {
       "sinyal": "SAT",
       "onceki": "AL",
+      "tarih": "2026-12-28"
+    },
+    "ONCSM": {
+      "sinyal": "AL",
+      "onceki": "SAT",
       "tarih": "2026-12-28"
     },
     "TAVHL": {
@@ -671,7 +677,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1718141,
+  "kap_son": 1718167,
   "tk_gonderilen": {
     "tarih": "2026-12-28",
     "kodlar": []
