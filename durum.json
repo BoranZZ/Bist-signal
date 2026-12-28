@@ -2,11 +2,12 @@
   "al": [
     "ASELS",
     "BIMAS",
+    "BRSAN",
     "DMRGD",
     "DOHOL",
+    "EDATA",
     "EFOR",
     "ENERY",
-    "ENTRA",
     "KCAER",
     "MPARK",
     "NETGL",
@@ -107,7 +108,7 @@
     "ECILC": "SAT",
     "ECOGR": "SAT",
     "ECZYT": "SAT",
-    "EDATA": "SAT",
+    "EDATA": "AL",
     "EFOR": "AL",
     "EGEEN": "SAT",
     "EGEGY": "AL",
@@ -361,6 +362,11 @@
   "alarm_tetik": [],
   "on_sinyal": {
     "DOHOL": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-28"
+    },
+    "EDATA": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-28"
