@@ -1,7 +1,5 @@
 {
   "al": [
-    "AHGAZ",
-    "ALARK",
     "ASELS",
     "BIMAS",
     "BRSAN",
@@ -109,7 +107,7 @@
     "ECILC": "SAT",
     "ECOGR": "SAT",
     "ECZYT": "SAT",
-    "EDATA": "AL",
+    "EDATA": "SAT",
     "EFOR": "AL",
     "EGEEN": "SAT",
     "EGEGY": "AL",
@@ -247,7 +245,7 @@
     "ODAS": "SAT",
     "ODINE": "SAT",
     "OFSYM": "SAT",
-    "ONCSM": "AL",
+    "ONCSM": "SAT",
     "ONRYT": "SAT",
     "ORGE": "SAT",
     "ORZAX": "AL",
@@ -357,47 +355,11 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-25",
+  "ozet_tarih": "2026-12-28",
   "hafta_tarih": "2026-12-25",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "DOHOL": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-28"
-    },
-    "EDATA": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-28"
-    },
-    "HRKET": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-28"
-    },
-    "KCAER": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-28"
-    },
-    "MOBTL": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-28"
-    },
-    "ONCSM": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-28"
-    },
-    "TAVHL": {
-      "sinyal": "SAT",
-      "onceki": "AL",
-      "tarih": "2026-12-28"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -677,7 +639,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1718224,
+  "kap_son": 1718227,
   "tk_gonderilen": {
     "tarih": "2026-12-28",
     "kodlar": []
