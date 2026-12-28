@@ -1,7 +1,6 @@
 {
   "al": [
     "AHGAZ",
-    "ALARK",
     "ASELS",
     "BIMAS",
     "BRSAN",
@@ -12,6 +11,7 @@
     "KCAER",
     "MPARK",
     "NETGL",
+    "ONCSM",
     "QUICK",
     "RTALB",
     "TOASO",
@@ -641,7 +641,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1717976,
+  "kap_son": 1718064,
   "tk_gonderilen": {
     "tarih": "2026-12-28",
     "kodlar": []
