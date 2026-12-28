@@ -1,19 +1,20 @@
 {
   "al": [
-    "ALARK",
     "ASELS",
     "BIMAS",
     "BLUME",
-    "BRSAN",
     "CELHA",
     "DMRGD",
     "DOHOL",
     "EFOR",
     "ENERY",
     "ENTRA",
+    "KCAER",
+    "MPARK",
     "NETGL",
     "QUICK",
     "RTALB",
+    "SANFM",
     "TOASO",
     "VEYAS"
   ],
@@ -675,7 +676,9 @@
   "oa_tarih": "2026-12-25",
   "gunici": {
     "tarih": "2026-12-28",
-    "g": []
+    "g": [
+      "f06c2a0459459eaf"
+    ]
   },
   "sabah_tarih": "2026-12-28",
   "makro_sabah": "2026-12-28"
