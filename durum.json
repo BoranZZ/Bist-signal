@@ -13,6 +13,7 @@
     "MPARK",
     "NETGL",
     "PGSUS",
+    "QUICK",
     "RTALB",
     "SANFM",
     "THYAO",
@@ -644,7 +645,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1717562,
+  "kap_son": 1717566,
   "tk_gonderilen": {
     "tarih": "2026-12-28",
     "kodlar": []
