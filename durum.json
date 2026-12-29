@@ -1,6 +1,8 @@
 {
   "al": [
     "AHGAZ",
+    "ALARK",
+    "ARFYE",
     "ASELS",
     "BIMAS",
     "BRSAN",
@@ -8,6 +10,7 @@
     "DOHOL",
     "EFOR",
     "ENERY",
+    "EREGL",
     "MPARK",
     "NETGL",
     "QUICK",
@@ -673,7 +676,9 @@
   "oa_tarih": "2026-12-28",
   "gunici": {
     "tarih": "2026-12-29",
-    "g": []
+    "g": [
+      "f06c2a0459459eaf"
+    ]
   },
   "sabah_tarih": "2026-12-29",
   "makro_sabah": "2026-12-29"
