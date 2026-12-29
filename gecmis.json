@@ -90,8 +90,8 @@
       "giris_fiyat": 44.34,
       "stop": 40.64,
       "durum": "açık",
-      "guncel": 50.8,
-      "anlik": 14.6,
+      "guncel": 50.75,
+      "anlik": 14.5,
       "tepe": 50.8
     },
     {
@@ -156,8 +156,8 @@
       "giris_fiyat": 429.0,
       "stop": 343.2,
       "durum": "açık",
-      "guncel": 393.25,
-      "anlik": -8.3,
+      "guncel": 394.5,
+      "anlik": -8.0,
       "tepe": 429.0
     },
     {
@@ -182,11 +182,11 @@
       "kod": "BRSAN",
       "giris_tarih": "2026-12-01",
       "giris_fiyat": 695.0,
-      "stop": 564.8,
-      "tepe": 706.0,
+      "stop": 565.2,
+      "tepe": 706.5,
       "durum": "açık",
-      "guncel": 697.0,
-      "anlik": 0.3,
+      "guncel": 706.5,
+      "anlik": 1.7,
       "sinyal_tarih": "2026-12-01",
       "kural": "bant",
       "kar_kilit": [
@@ -202,8 +202,8 @@
       "stop": 23.17,
       "tepe": 28.96,
       "durum": "açık",
-      "guncel": 26.3,
-      "anlik": -9.2,
+      "guncel": 26.36,
+      "anlik": -9.0,
       "sinyal_tarih": "2026-12-21",
       "kural": "bant",
       "kar_kilit": [
@@ -236,7 +236,7 @@
       "stop": 11.02,
       "tepe": 13.77,
       "durum": "açık",
-      "guncel": 13.7,
+      "guncel": 13.69,
       "anlik": 5.5,
       "sinyal_tarih": "2026-12-24",
       "kural": "bant",
@@ -253,8 +253,8 @@
       "stop": 144.4,
       "tepe": 180.5,
       "durum": "açık",
-      "guncel": 172.2,
-      "anlik": -4.6,
+      "guncel": 174.6,
+      "anlik": -3.3,
       "sinyal_tarih": "2026-12-24",
       "kural": "sma200",
       "kar_kilit": [
