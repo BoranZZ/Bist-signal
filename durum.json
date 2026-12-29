@@ -8,11 +8,11 @@
     "DOHOL",
     "EFOR",
     "ENERY",
+    "MPARK",
     "NETGL",
     "PGSUS",
     "QUICK",
     "RTALB",
-    "THYAO",
     "TOASO",
     "VEYAS"
   ],
@@ -640,7 +640,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1718428,
+  "kap_son": 1718429,
   "tk_gonderilen": {
     "tarih": "2026-12-29",
     "kodlar": []
