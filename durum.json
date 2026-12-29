@@ -6,12 +6,14 @@
     "BIMAS",
     "BLUME",
     "BRSAN",
+    "CELHA",
     "DMRGD",
     "DOHOL",
     "EDATA",
     "EFOR",
     "ENERY",
     "ENTRA",
+    "ISDMR",
     "NETGL",
     "PGSUS",
     "QUICK",
@@ -183,7 +185,7 @@
     "INFO": "SAT",
     "INTET": "SAT",
     "ISCTR": "SAT",
-    "ISDMR": "SAT",
+    "ISDMR": "AL",
     "ISGSY": "SAT",
     "ISGYO": "SAT",
     "ISKPL": "SAT",
@@ -377,6 +379,11 @@
       "tarih": "2026-12-29"
     },
     "EDATA": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-29"
+    },
+    "ISDMR": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-29"
