@@ -15,6 +15,7 @@
     "PGSUS",
     "QUICK",
     "RTALB",
+    "THYAO",
     "TOASO",
     "TTRAK",
     "VEYAS"
@@ -643,7 +644,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1718672,
+  "kap_son": 1718727,
   "tk_gonderilen": {
     "tarih": "2026-12-29",
     "kodlar": []
@@ -679,6 +680,8 @@
     "tarih": "2026-12-29",
     "g": [
       "1456eaace736bf7d",
+      "1af06f108cf63da5",
+      "20a377aa472999e8",
       "24337ab56ce6a551",
       "2e7fc2f195421a8a",
       "3f53c2fd6c8d1a81",
