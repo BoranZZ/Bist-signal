@@ -8,7 +8,6 @@
     "BRSAN",
     "DMRGD",
     "DOHOL",
-    "EDATA",
     "EFOR",
     "ENERY",
     "ENTRA",
@@ -671,7 +670,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1718890,
+  "kap_son": 1718920,
   "tk_gonderilen": {
     "tarih": "2026-12-29",
     "kodlar": [
