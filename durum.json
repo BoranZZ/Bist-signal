@@ -3,10 +3,10 @@
     "AAGYO",
     "AHGAZ",
     "AKSUE",
+    "ALARK",
     "ASELS",
     "BIMAS",
     "BLUME",
-    "BRSAN",
     "CELHA",
     "DMRGD",
     "DOHOL",
@@ -15,6 +15,7 @@
     "ENERY",
     "GARAN",
     "ISCTR",
+    "KLSER",
     "METEN",
     "NETGL",
     "ORZAX",
@@ -206,7 +207,7 @@
     "KGYO": "SAT",
     "KLKIM": "SAT",
     "KLRHO": "SAT",
-    "KLSER": "SAT",
+    "KLSER": "AL",
     "KLYPV": "SAT",
     "KMPUR": "SAT",
     "KOCMT": "SAT",
@@ -385,6 +386,11 @@
       "tarih": "2026-12-30"
     },
     "ISCTR": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-30"
+    },
+    "KLSER": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-30"
@@ -684,7 +690,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719557,
+  "kap_son": 1719594,
   "tk_gonderilen": {
     "tarih": "2026-12-30",
     "kodlar": [
