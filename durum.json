@@ -21,6 +21,7 @@
     "PGSUS",
     "QUICK",
     "RTALB",
+    "RYGYO",
     "TOASO",
     "TTRAK",
     "VEYAS"
@@ -282,7 +283,7 @@
     "RGYAS": "SAT",
     "RTALB": "AL",
     "RUBNS": "SAT",
-    "RYGYO": "SAT",
+    "RYGYO": "AL",
     "RYSAS": "SAT",
     "SAFKR": "SAT",
     "SAHOL": "SAT",
@@ -649,7 +650,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719695,
+  "kap_son": 1719701,
   "tk_gonderilen": {
     "tarih": "2026-12-30",
     "kodlar": [
