@@ -3,7 +3,6 @@
     "AAGYO",
     "AHGAZ",
     "AKSUE",
-    "ALARK",
     "ASELS",
     "BIMAS",
     "BLUME",
@@ -23,6 +22,7 @@
     "QUICK",
     "RTALB",
     "TOASO",
+    "TTRAK",
     "VEYAS"
   ],
   "son": {
@@ -101,7 +101,7 @@
     "CEMZY": "SAT",
     "CGCAM": "SAT",
     "CIMSA": "SAT",
-    "CITAS": "AL",
+    "CITAS": "SAT",
     "CRDFA": "SAT",
     "CRFSA": "SAT",
     "CVKMD": "SAT",
@@ -121,7 +121,7 @@
     "EFOR": "AL",
     "EGEEN": "SAT",
     "EGEGY": "AL",
-    "EGEPO": "AL",
+    "EGEPO": "SAT",
     "EGGUB": "SAT",
     "EKDMR": "SAT",
     "EKGYO": "SAT",
@@ -224,7 +224,7 @@
     "KZBGY": "SAT",
     "LIDER": "SAT",
     "LILAK": "SAT",
-    "LINK": "AL",
+    "LINK": "SAT",
     "LMKDC": "SAT",
     "LOGO": "SAT",
     "LXGYO": "SAT",
@@ -282,7 +282,7 @@
     "RGYAS": "SAT",
     "RTALB": "AL",
     "RUBNS": "SAT",
-    "RYGYO": "AL",
+    "RYGYO": "SAT",
     "RYSAS": "SAT",
     "SAFKR": "SAT",
     "SAHOL": "SAT",
@@ -365,57 +365,11 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-29",
+  "ozet_tarih": "2026-12-30",
   "hafta_tarih": "2026-12-25",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "AAGYO": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    },
-    "CITAS": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    },
-    "EGEPO": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    },
-    "ISCTR": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    },
-    "KLSER": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    },
-    "LINK": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    },
-    "METEN": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    },
-    "PCILT": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    },
-    "RYGYO": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2026-12-30"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -507,7 +461,7 @@
     "EMKEL": "SAT",
     "ENDAE": "SAT",
     "ENERY": "AL",
-    "ENJSA": "SAT",
+    "ENJSA": "AL",
     "ENKAI": "SAT",
     "ENSRI": "SAT",
     "ENTRA": "SAT",
@@ -695,7 +649,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719658,
+  "kap_son": 1719695,
   "tk_gonderilen": {
     "tarih": "2026-12-30",
     "kodlar": [
