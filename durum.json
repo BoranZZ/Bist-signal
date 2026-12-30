@@ -4,6 +4,7 @@
     "AHGAZ",
     "AKSUE",
     "ALARK",
+    "ARFYE",
     "ASELS",
     "BIMAS",
     "BLUME",
@@ -11,17 +12,17 @@
     "DMRGD",
     "DOHOL",
     "EFOR",
-    "EGEPO",
     "ENERY",
-    "GARAN",
     "ISCTR",
     "KLSER",
+    "LINK",
     "METEN",
     "NETGL",
     "ORZAX",
     "PGSUS",
     "QUICK",
     "RTALB",
+    "RYGYO",
     "TOASO",
     "VEYAS"
   ],
@@ -224,7 +225,7 @@
     "KZBGY": "SAT",
     "LIDER": "SAT",
     "LILAK": "SAT",
-    "LINK": "SAT",
+    "LINK": "AL",
     "LMKDC": "SAT",
     "LOGO": "SAT",
     "LXGYO": "SAT",
@@ -391,6 +392,11 @@
       "tarih": "2026-12-30"
     },
     "KLSER": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-30"
+    },
+    "LINK": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-30"
