@@ -14,7 +14,6 @@
     "EFOR",
     "EGEPO",
     "ENERY",
-    "ENTRA",
     "ISCTR",
     "KLSER",
     "METEN",
@@ -23,6 +22,7 @@
     "PGSUS",
     "QUICK",
     "RTALB",
+    "RYGYO",
     "TOASO",
     "ULUUN",
     "VEYAS"
@@ -682,7 +682,7 @@
     "tarih": "2026-12-30",
     "kodlar": []
   },
-  "oa_tarih": "2026-12-29",
+  "oa_tarih": "2026-12-30",
   "gunici": {
     "tarih": "2026-12-30",
     "g": []
