@@ -16,8 +16,8 @@
     "ENKAI",
     "ENTRA",
     "GARAN",
-    "ICUGS",
     "ISCTR",
+    "KLSER",
     "METEN",
     "NETGL",
     "ORZAX",
@@ -653,7 +653,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719202,
+  "kap_son": 1719248,
   "tk_gonderilen": {
     "tarih": "2026-12-30",
     "kodlar": []
