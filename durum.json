@@ -3,6 +3,7 @@
     "AAGYO",
     "AHGAZ",
     "AKSUE",
+    "ALARK",
     "ANHYT",
     "ARFYE",
     "ASELS",
@@ -15,10 +16,10 @@
     "EFOR",
     "EGEPO",
     "ENERY",
-    "ENKAI",
     "ENTRA",
     "GLYHO",
     "ISCTR",
+    "ISDMR",
     "NETGL",
     "ORZAX",
     "PGSUS",
@@ -653,7 +654,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719082,
+  "kap_son": 1719151,
   "tk_gonderilen": {
     "tarih": "2026-12-30",
     "kodlar": []
