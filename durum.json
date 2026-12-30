@@ -14,7 +14,6 @@
     "EFOR",
     "EGEPO",
     "ENERY",
-    "ENTRA",
     "ISCTR",
     "KLSER",
     "METEN",
@@ -652,7 +651,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719444,
+  "kap_son": 1719449,
   "tk_gonderilen": {
     "tarih": "2026-12-30",
     "kodlar": []
