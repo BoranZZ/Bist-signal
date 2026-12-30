@@ -15,7 +15,6 @@
     "GARAN",
     "ISCTR",
     "KLSER",
-    "LINK",
     "METEN",
     "NETGL",
     "ORZAX",
@@ -696,7 +695,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719619,
+  "kap_son": 1719658,
   "tk_gonderilen": {
     "tarih": "2026-12-30",
     "kodlar": [
