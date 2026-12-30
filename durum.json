@@ -15,7 +15,6 @@
     "EGEPO",
     "ENERY",
     "ENTRA",
-    "GARAN",
     "ISCTR",
     "KLSER",
     "METEN",
@@ -653,7 +652,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719352,
+  "kap_son": 1719444,
   "tk_gonderilen": {
     "tarih": "2026-12-30",
     "kodlar": []
