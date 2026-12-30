@@ -11,8 +11,8 @@
     "DMRGD",
     "DOHOL",
     "EFOR",
+    "EGEPO",
     "ENERY",
-    "ENTRA",
     "GARAN",
     "ISCTR",
     "ISDMR",
@@ -652,7 +652,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719337,
+  "kap_son": 1719352,
   "tk_gonderilen": {
     "tarih": "2026-12-30",
     "kodlar": []
