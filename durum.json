@@ -3,8 +3,6 @@
     "AAGYO",
     "AHGAZ",
     "AKSUE",
-    "ALARK",
-    "ARFYE",
     "ASELS",
     "BIMAS",
     "BLUME",
@@ -21,6 +19,7 @@
     "METEN",
     "NETGL",
     "ORZAX",
+    "PCILT",
     "PGSUS",
     "QUICK",
     "RTALB",
@@ -269,7 +268,7 @@
     "PAPIL": "SAT",
     "PASEU": "SAT",
     "PATEK": "SAT",
-    "PCILT": "SAT",
+    "PCILT": "AL",
     "PEKGY": "SAT",
     "PENTA": "SAT",
     "PETKM": "SAT",
@@ -393,6 +392,11 @@
       "tarih": "2026-12-30"
     },
     "METEN": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-30"
+    },
+    "PCILT": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-30"
