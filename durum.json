@@ -13,7 +13,11 @@
     "DOHOL",
     "EFOR",
     "ENERY",
+    "ENKAI",
+    "GARAN",
+    "ICUGS",
     "ISCTR",
+    "KLSER",
     "METEN",
     "NETGL",
     "ORZAX",
@@ -649,7 +653,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719248,
+  "kap_son": 1719257,
   "tk_gonderilen": {
     "tarih": "2026-12-30",
     "kodlar": []
