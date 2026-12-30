@@ -8,13 +8,10 @@
     "BIMAS",
     "BLUME",
     "BRSAN",
-    "CELHA",
     "DMRGD",
     "DOHOL",
     "EFOR",
     "ENERY",
-    "ENTRA",
-    "GARAN",
     "ISCTR",
     "ISDMR",
     "KLSER",
@@ -24,7 +21,6 @@
     "PGSUS",
     "QUICK",
     "RTALB",
-    "RYGYO",
     "TOASO",
     "TTRAK",
     "ULUUN",
@@ -654,7 +650,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719297,
+  "kap_son": 1719310,
   "tk_gonderilen": {
     "tarih": "2026-12-30",
     "kodlar": []
