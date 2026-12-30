@@ -7,13 +7,13 @@
     "ASELS",
     "BIMAS",
     "BLUME",
-    "BRSAN",
     "CELHA",
     "DMRGD",
     "DOHOL",
     "EFOR",
     "EGEPO",
     "ENERY",
+    "ENTRA",
     "ISCTR",
     "KLSER",
     "METEN",
@@ -651,7 +651,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719468,
+  "kap_son": 1719515,
   "tk_gonderilen": {
     "tarih": "2026-12-30",
     "kodlar": []
