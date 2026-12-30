@@ -4,18 +4,19 @@
     "AHGAZ",
     "AKSUE",
     "ALARK",
-    "ARFYE",
     "ASELS",
     "BIMAS",
     "BLUME",
+    "BRSAN",
     "CELHA",
+    "CITAS",
     "DMRGD",
     "DOHOL",
     "EFOR",
     "EGEPO",
     "ENERY",
+    "GARAN",
     "ISCTR",
-    "KLSER",
     "METEN",
     "NETGL",
     "ORZAX",
@@ -24,11 +25,12 @@
     "RTALB",
     "RYGYO",
     "TOASO",
+    "TTRAK",
     "VEYAS"
   ],
   "son": {
     "A1CAP": "SAT",
-    "AAGYO": "SAT",
+    "AAGYO": "AL",
     "ADEL": "SAT",
     "ADESE": "SAT",
     "AEFES": "SAT",
@@ -102,7 +104,7 @@
     "CEMZY": "SAT",
     "CGCAM": "SAT",
     "CIMSA": "SAT",
-    "CITAS": "SAT",
+    "CITAS": "AL",
     "CRDFA": "SAT",
     "CRFSA": "SAT",
     "CVKMD": "SAT",
@@ -122,7 +124,7 @@
     "EFOR": "AL",
     "EGEEN": "SAT",
     "EGEGY": "AL",
-    "EGEPO": "SAT",
+    "EGEPO": "AL",
     "EGGUB": "SAT",
     "EKDMR": "SAT",
     "EKGYO": "SAT",
@@ -187,7 +189,7 @@
     "INDES": "SAT",
     "INFO": "SAT",
     "INTET": "SAT",
-    "ISCTR": "SAT",
+    "ISCTR": "AL",
     "ISDMR": "SAT",
     "ISGSY": "SAT",
     "ISGYO": "SAT",
@@ -238,7 +240,7 @@
     "MCARD": "SAT",
     "MEGMT": "SAT",
     "MERCN": "SAT",
-    "METEN": "SAT",
+    "METEN": "AL",
     "METRO": "SAT",
     "MEYSU": "SAT",
     "MGROS": "SAT",
@@ -283,7 +285,7 @@
     "RGYAS": "SAT",
     "RTALB": "AL",
     "RUBNS": "SAT",
-    "RYGYO": "SAT",
+    "RYGYO": "AL",
     "RYSAS": "SAT",
     "SAFKR": "SAT",
     "SAHOL": "SAT",
@@ -370,7 +372,38 @@
   "hafta_tarih": "2026-12-25",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "AAGYO": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-30"
+    },
+    "CITAS": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-30"
+    },
+    "EGEPO": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-30"
+    },
+    "ISCTR": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-30"
+    },
+    "METEN": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-30"
+    },
+    "RYGYO": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-30"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -653,7 +686,9 @@
   "kap_son": 1719518,
   "tk_gonderilen": {
     "tarih": "2026-12-30",
-    "kodlar": []
+    "kodlar": [
+      "THYAO"
+    ]
   },
   "mom_ay": {
     "ay": "2026-12",
