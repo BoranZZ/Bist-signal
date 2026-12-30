@@ -4,7 +4,6 @@
     "AHGAZ",
     "AKSUE",
     "ALARK",
-    "ARFYE",
     "ASELS",
     "BIMAS",
     "BLUME",
@@ -13,16 +12,17 @@
     "DOHOL",
     "EFOR",
     "ENERY",
+    "GARAN",
     "ISCTR",
     "KLSER",
     "LINK",
     "METEN",
     "NETGL",
     "ORZAX",
+    "PCILT",
     "PGSUS",
     "QUICK",
     "RTALB",
-    "RYGYO",
     "TOASO",
     "VEYAS"
   ],
@@ -696,7 +696,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719594,
+  "kap_son": 1719619,
   "tk_gonderilen": {
     "tarih": "2026-12-30",
     "kodlar": [
