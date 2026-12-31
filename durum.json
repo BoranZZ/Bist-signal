@@ -25,6 +25,7 @@
     "PGSUS",
     "QUICK",
     "RTALB",
+    "SANFM",
     "TOASO",
     "TTRAK",
     "TUPRS",
@@ -685,7 +686,7 @@
     "tarih": "2026-12-31",
     "kodlar": []
   },
-  "oa_tarih": "2026-12-30",
+  "oa_tarih": "2026-12-31",
   "gunici": {
     "tarih": "2026-12-31",
     "g": [
