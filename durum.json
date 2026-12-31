@@ -14,7 +14,6 @@
     "EFOR",
     "ENERY",
     "HATSN",
-    "ISCTR",
     "KLSER",
     "LILAK",
     "METEN",
@@ -657,7 +656,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1720436,
+  "kap_son": 1720451,
   "tk_gonderilen": {
     "tarih": "2026-12-31",
     "kodlar": [
