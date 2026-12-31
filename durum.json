@@ -1,6 +1,7 @@
 {
   "al": [
     "AHGAZ",
+    "AKENR",
     "AKSUE",
     "ALARK",
     "ALTNY",
@@ -12,7 +13,6 @@
     "DMRGD",
     "DOHOL",
     "EFOR",
-    "EGEPO",
     "ENERY",
     "GLYHO",
     "HATSN",
@@ -44,7 +44,7 @@
     "AHGAZ": "AL",
     "AKBNK": "SAT",
     "AKCNS": "SAT",
-    "AKENR": "SAT",
+    "AKENR": "AL",
     "AKFIS": "SAT",
     "AKFYE": "SAT",
     "AKGRT": "SAT",
@@ -62,7 +62,7 @@
     "ALTNY": "AL",
     "ALVES": "SAT",
     "ANELE": "SAT",
-    "ANHYT": "SAT",
+    "ANHYT": "AL",
     "ANSGR": "SAT",
     "ARCLK": "SAT",
     "ARDYZ": "SAT",
@@ -162,7 +162,7 @@
     "GESAN": "SAT",
     "GIPTA": "SAT",
     "GLRMK": "SAT",
-    "GLYHO": "SAT",
+    "GLYHO": "AL",
     "GMTAS": "SAT",
     "GOKNR": "SAT",
     "GOLDA": "SAT",
@@ -176,7 +176,7 @@
     "GWIND": "SAT",
     "GZNMI": "SAT",
     "HALKB": "SAT",
-    "HATSN": "SAT",
+    "HATSN": "AL",
     "HDFGS": "SAT",
     "HEDEF": "SAT",
     "HEKTS": "SAT",
@@ -230,7 +230,7 @@
     "KUYAS": "SAT",
     "KZBGY": "SAT",
     "LIDER": "SAT",
-    "LILAK": "SAT",
+    "LILAK": "AL",
     "LINK": "SAT",
     "LMKDC": "SAT",
     "LOGO": "SAT",
@@ -294,7 +294,7 @@
     "SAFKR": "SAT",
     "SAHOL": "SAT",
     "SANFM": "AL",
-    "SARAE": "SAT",
+    "SARAE": "AL",
     "SARKY": "SAT",
     "SASA": "SAT",
     "SAYAS": "SAT",
@@ -337,7 +337,7 @@
     "TTKOM": "SAT",
     "TTRAK": "AL",
     "TUKAS": "SAT",
-    "TUPRS": "SAT",
+    "TUPRS": "AL",
     "TUREX": "SAT",
     "TURSG": "SAT",
     "UCAYM": "SAT",
@@ -376,7 +376,43 @@
   "hafta_tarih": "2026-12-25",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "AKENR": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-31"
+    },
+    "ANHYT": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-31"
+    },
+    "GLYHO": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-31"
+    },
+    "HATSN": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-31"
+    },
+    "LILAK": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-31"
+    },
+    "SARAE": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-31"
+    },
+    "TUPRS": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-31"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -656,7 +692,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1720216,
+  "kap_son": 1720306,
   "tk_gonderilen": {
     "tarih": "2026-12-31",
     "kodlar": []
