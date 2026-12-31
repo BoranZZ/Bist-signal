@@ -156,8 +156,8 @@
       "giris_fiyat": 429.0,
       "stop": 343.2,
       "durum": "açık",
-      "guncel": 416.0,
-      "anlik": -3.0,
+      "guncel": 414.5,
+      "anlik": -3.4,
       "tepe": 429.0
     },
     {
@@ -167,8 +167,8 @@
       "stop": 329.7,
       "tepe": 344.5,
       "durum": "açık",
-      "guncel": 343.25,
-      "anlik": 9.3,
+      "guncel": 342.25,
+      "anlik": 9.0,
       "sinyal_tarih": "2026-11-27",
       "kural": "sma200",
       "kar_kilit": [
@@ -185,8 +185,8 @@
       "stop": 583.2,
       "tepe": 729.0,
       "durum": "açık",
-      "guncel": 664.5,
-      "anlik": -4.4,
+      "guncel": 658.5,
+      "anlik": -5.3,
       "sinyal_tarih": "2026-12-01",
       "kural": "bant",
       "kar_kilit": [
@@ -202,8 +202,8 @@
       "stop": 23.17,
       "tepe": 28.96,
       "durum": "açık",
-      "guncel": 27.48,
-      "anlik": -5.1,
+      "guncel": 27.66,
+      "anlik": -4.5,
       "sinyal_tarih": "2026-12-21",
       "kural": "bant",
       "kar_kilit": [
@@ -219,8 +219,8 @@
       "stop": 11.7,
       "tepe": 14.62,
       "durum": "açık",
-      "guncel": 14.06,
-      "anlik": -3.0,
+      "guncel": 14.13,
+      "anlik": -2.6,
       "sinyal_tarih": "2026-12-22",
       "kural": "sma200",
       "kar_kilit": [
@@ -236,8 +236,8 @@
       "stop": 11.17,
       "tepe": 13.96,
       "durum": "açık",
-      "guncel": 13.84,
-      "anlik": 6.6,
+      "guncel": 13.8,
+      "anlik": 6.3,
       "sinyal_tarih": "2026-12-24",
       "kural": "bant",
       "kar_kilit": [
@@ -253,8 +253,8 @@
       "stop": 144.4,
       "tepe": 180.5,
       "durum": "açık",
-      "guncel": 176.0,
-      "anlik": -2.5,
+      "guncel": 175.7,
+      "anlik": -2.7,
       "sinyal_tarih": "2026-12-24",
       "kural": "sma200",
       "kar_kilit": [
@@ -270,8 +270,8 @@
       "stop": 300.0,
       "tepe": 375.0,
       "durum": "açık",
-      "guncel": 373.25,
-      "anlik": 3.1,
+      "guncel": 371.25,
+      "anlik": 2.6,
       "sinyal_tarih": "2026-12-29",
       "kural": "v3",
       "kar_kilit": [
@@ -288,8 +288,8 @@
       "stop": 275.6,
       "tepe": 344.5,
       "durum": "açık",
-      "guncel": 343.25,
-      "anlik": 0.1,
+      "guncel": 342.25,
+      "anlik": -0.2,
       "sinyal_tarih": "2026-12-30",
       "kural": "v3",
       "kar_kilit": [
