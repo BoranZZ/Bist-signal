@@ -1,17 +1,19 @@
 {
   "al": [
     "AHGAZ",
+    "AKSUE",
     "ALTNY",
     "ASELS",
     "BIMAS",
     "BLUME",
     "CELHA",
+    "CITAS",
     "DMRGD",
     "DOHOL",
     "EFOR",
     "ENERY",
     "ISCTR",
-    "ISDMR",
+    "KLSER",
     "LILAK",
     "METEN",
     "NETGL",
@@ -647,7 +649,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719837,
+  "kap_son": 1719864,
   "tk_gonderilen": {
     "tarih": "2026-12-31",
     "kodlar": []
