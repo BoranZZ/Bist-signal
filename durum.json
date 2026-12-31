@@ -3,6 +3,7 @@
     "AAGYO",
     "AHGAZ",
     "AKSUE",
+    "ALARK",
     "ASELS",
     "BIMAS",
     "BLUME",
@@ -21,9 +22,7 @@
     "PGSUS",
     "QUICK",
     "RTALB",
-    "RYGYO",
     "TOASO",
-    "TTRAK",
     "VEYAS"
   ],
   "son": {
@@ -650,12 +649,10 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719803,
+  "kap_son": 1719813,
   "tk_gonderilen": {
-    "tarih": "2026-12-30",
-    "kodlar": [
-      "THYAO"
-    ]
+    "tarih": "2026-12-31",
+    "kodlar": []
   },
   "mom_ay": {
     "ay": "2026-12",
@@ -676,18 +673,18 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2026-12-30",
+    "tarih": "2026-12-31",
     "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2026-12-30",
+    "tarih": "2026-12-31",
     "kodlar": []
   },
   "oa_tarih": "2026-12-30",
   "gunici": {
-    "tarih": "2026-12-30",
+    "tarih": "2026-12-31",
     "g": []
   },
-  "sabah_tarih": "2026-12-30",
-  "makro_sabah": "2026-12-30"
+  "sabah_tarih": "2026-12-31",
+  "makro_sabah": "2026-12-31"
 }
