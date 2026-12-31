@@ -17,6 +17,7 @@
     "HATSN",
     "ICUGS",
     "ISCTR",
+    "ISGYO",
     "KAYSE",
     "KLSER",
     "LILAK",
@@ -656,7 +657,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719930,
+  "kap_son": 1719997,
   "tk_gonderilen": {
     "tarih": "2026-12-31",
     "kodlar": []
