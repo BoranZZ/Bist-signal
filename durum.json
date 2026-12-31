@@ -12,6 +12,7 @@
     "CITAS",
     "DMRGD",
     "DOHOL",
+    "EDATA",
     "EFOR",
     "ENERY",
     "ENTRA",
@@ -28,12 +29,10 @@
     "PGSUS",
     "QUICK",
     "RTALB",
-    "SANFM",
     "SARAE",
     "TOASO",
     "TTRAK",
     "TUPRS",
-    "ULUUN",
     "VEYAS"
   ],
   "son": {
