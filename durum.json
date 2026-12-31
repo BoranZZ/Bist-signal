@@ -1,6 +1,7 @@
 {
   "al": [
     "AHGAZ",
+    "AKENR",
     "AKSUE",
     "ALARK",
     "ALTNY",
@@ -9,6 +10,7 @@
     "ASELS",
     "BIMAS",
     "BLUME",
+    "CELHA",
     "DMRGD",
     "DOHOL",
     "EFOR",
@@ -25,7 +27,6 @@
     "PGSUS",
     "QUICK",
     "RTALB",
-    "SANFM",
     "TOASO",
     "TTRAK",
     "TUPRS",
@@ -655,7 +656,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1720188,
+  "kap_son": 1720216,
   "tk_gonderilen": {
     "tarih": "2026-12-31",
     "kodlar": []
