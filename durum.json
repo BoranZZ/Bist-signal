@@ -15,9 +15,7 @@
     "EFOR",
     "EGEPO",
     "ENERY",
-    "GLYHO",
     "HATSN",
-    "ICUGS",
     "ISCTR",
     "ISGYO",
     "KAYSE",
@@ -660,7 +658,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1720082,
+  "kap_son": 1720103,
   "tk_gonderilen": {
     "tarih": "2026-12-31",
     "kodlar": []
