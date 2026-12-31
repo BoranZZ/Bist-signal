@@ -17,7 +17,6 @@
     "HATSN",
     "ISCTR",
     "ISDMR",
-    "ISGYO",
     "KLSER",
     "LILAK",
     "METEN",
@@ -28,7 +27,6 @@
     "RTALB",
     "SANFM",
     "SARAE",
-    "THYAO",
     "TOASO",
     "TTRAK",
     "TUPRS",
@@ -709,7 +707,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1720336,
+  "kap_son": 1720349,
   "tk_gonderilen": {
     "tarih": "2026-12-31",
     "kodlar": [
