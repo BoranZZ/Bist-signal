@@ -15,8 +15,9 @@
     "ENERY",
     "GLYHO",
     "HATSN",
+    "ICUGS",
     "ISCTR",
-    "ISGYO",
+    "ISDMR",
     "KLSER",
     "LILAK",
     "METEN",
@@ -689,7 +690,10 @@
   "oa_tarih": "2026-12-30",
   "gunici": {
     "tarih": "2026-12-31",
-    "g": []
+    "g": [
+      "4ce13d7caa621e2f",
+      "fa044606f945334e"
+    ]
   },
   "sabah_tarih": "2026-12-31",
   "makro_sabah": "2026-12-31"
