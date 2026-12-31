@@ -9,11 +9,11 @@
     "BIMAS",
     "BLUME",
     "CELHA",
-    "CITAS",
     "DMRGD",
     "DOHOL",
     "EFOR",
     "ENERY",
+    "ENTRA",
     "HATSN",
     "ICUGS",
     "ISCTR",
@@ -22,20 +22,16 @@
     "KLSER",
     "LILAK",
     "METEN",
-    "MPARK",
     "NETGL",
     "ORZAX",
     "PCILT",
-    "PGSUS",
     "QUICK",
     "RTALB",
     "SANFM",
     "SARAE",
-    "THYAO",
     "TOASO",
     "TTRAK",
     "TUPRS",
-    "ULUUN",
     "VEYAS"
   ],
   "son": {
@@ -662,7 +658,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719876,
+  "kap_son": 1719930,
   "tk_gonderilen": {
     "tarih": "2026-12-31",
     "kodlar": []
