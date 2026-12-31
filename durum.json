@@ -1,7 +1,6 @@
 {
   "al": [
     "AHGAZ",
-    "AKENR",
     "AKSUE",
     "ALARK",
     "ALTNY",
@@ -9,7 +8,6 @@
     "ASELS",
     "BIMAS",
     "BLUME",
-    "CELHA",
     "DMRGD",
     "DOHOL",
     "EFOR",
@@ -17,15 +15,16 @@
     "GLYHO",
     "HATSN",
     "ISCTR",
+    "ISDMR",
     "KLSER",
     "LILAK",
     "METEN",
-    "NETGL",
     "ORZAX",
     "PCILT",
     "PGSUS",
     "QUICK",
     "RTALB",
+    "SANFM",
     "SARAE",
     "TOASO",
     "TTRAK",
@@ -194,7 +193,7 @@
     "INFO": "SAT",
     "INTET": "SAT",
     "ISCTR": "AL",
-    "ISDMR": "SAT",
+    "ISDMR": "AL",
     "ISGSY": "SAT",
     "ISGYO": "SAT",
     "ISKPL": "SAT",
@@ -393,6 +392,11 @@
       "tarih": "2026-12-31"
     },
     "HATSN": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-31"
+    },
+    "ISDMR": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-31"
@@ -692,10 +696,12 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1720306,
+  "kap_son": 1720318,
   "tk_gonderilen": {
     "tarih": "2026-12-31",
-    "kodlar": []
+    "kodlar": [
+      "CELHA"
+    ]
   },
   "mom_ay": {
     "ay": "2026-12",
