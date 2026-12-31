@@ -8,16 +8,13 @@
     "ASELS",
     "BIMAS",
     "BLUME",
-    "CITAS",
     "DMRGD",
     "DOHOL",
     "EFOR",
     "ENERY",
-    "GLYHO",
     "HATSN",
     "ISCTR",
     "ISDMR",
-    "ISGYO",
     "KLSER",
     "LILAK",
     "METEN",
@@ -31,6 +28,7 @@
     "THYAO",
     "TOASO",
     "TTRAK",
+    "TUKAS",
     "TUPRS",
     "VEYAS"
   ],
@@ -338,7 +336,7 @@
     "TSPOR": "SAT",
     "TTKOM": "SAT",
     "TTRAK": "AL",
-    "TUKAS": "SAT",
+    "TUKAS": "AL",
     "TUPRS": "AL",
     "TUREX": "SAT",
     "TURSG": "SAT",
@@ -420,6 +418,11 @@
       "tarih": "2026-12-31"
     },
     "SARAE": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2026-12-31"
+    },
+    "TUKAS": {
       "sinyal": "AL",
       "onceki": "SAT",
       "tarih": "2026-12-31"
@@ -709,7 +712,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1720364,
+  "kap_son": 1720392,
   "tk_gonderilen": {
     "tarih": "2026-12-31",
     "kodlar": [
