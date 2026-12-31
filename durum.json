@@ -13,15 +13,16 @@
     "DMRGD",
     "DOHOL",
     "EFOR",
+    "EGEPO",
     "ENERY",
     "GLYHO",
     "HATSN",
     "ISCTR",
+    "ISGYO",
     "KLSER",
     "LILAK",
     "METEN",
     "ORZAX",
-    "PCILT",
     "PGSUS",
     "QUICK",
     "RTALB",
@@ -656,7 +657,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1720022,
+  "kap_son": 1720082,
   "tk_gonderilen": {
     "tarih": "2026-12-31",
     "kodlar": []
