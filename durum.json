@@ -9,13 +9,12 @@
     "BIMAS",
     "BLUME",
     "CELHA",
-    "CITAS",
     "DMRGD",
     "DOHOL",
     "EFOR",
     "ENERY",
     "GLYHO",
-    "ICUGS",
+    "HATSN",
     "ISCTR",
     "ISGYO",
     "KLSER",
@@ -656,7 +655,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1719864,
+  "kap_son": 1719876,
   "tk_gonderilen": {
     "tarih": "2026-12-31",
     "kodlar": []
