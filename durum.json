@@ -6,7 +6,6 @@
     "ALARK",
     "ALTNY",
     "ANHYT",
-    "ARFYE",
     "ASELS",
     "BIMAS",
     "BLUME",
@@ -17,7 +16,6 @@
     "EGEPO",
     "ENERY",
     "HATSN",
-    "ICUGS",
     "ISCTR",
     "ISGYO",
     "KAYSE",
@@ -25,6 +23,7 @@
     "LILAK",
     "METEN",
     "NETGL",
+    "ORZAX",
     "PCILT",
     "PGSUS",
     "QUICK",
@@ -660,7 +659,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1720103,
+  "kap_son": 1720117,
   "tk_gonderilen": {
     "tarih": "2026-12-31",
     "kodlar": []
