@@ -12,6 +12,7 @@
     "DOHOL",
     "EFOR",
     "ENERY",
+    "ENTRA",
     "HATSN",
     "ISCTR",
     "ISDMR",
@@ -712,7 +713,7 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1720392,
+  "kap_son": 1720421,
   "tk_gonderilen": {
     "tarih": "2026-12-31",
     "kodlar": [
