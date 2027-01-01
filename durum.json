@@ -8,17 +8,17 @@
     "ASELS",
     "BIMAS",
     "BLUME",
+    "CITAS",
     "DMRGD",
     "DOHOL",
     "EFOR",
     "ENERY",
-    "ENTRA",
     "HATSN",
     "ISCTR",
-    "ISDMR",
     "KLSER",
     "LILAK",
     "METEN",
+    "NETGL",
     "ORZAX",
     "PCILT",
     "PGSUS",
@@ -195,7 +195,7 @@
     "INFO": "SAT",
     "INTET": "SAT",
     "ISCTR": "AL",
-    "ISDMR": "AL",
+    "ISDMR": "SAT",
     "ISGSY": "SAT",
     "ISGYO": "SAT",
     "ISKPL": "SAT",
@@ -373,17 +373,11 @@
     "ed52d36b8529c244",
     "fc9a269fa7f1b36a"
   ],
-  "ozet_tarih": "2026-12-31",
-  "hafta_tarih": "2026-12-25",
+  "ozet_tarih": "2027-01-01",
+  "hafta_tarih": "2027-01-01",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {
-    "ISDMR": {
-      "sinyal": "AL",
-      "onceki": "SAT",
-      "tarih": "2027-01-01"
-    }
-  },
+  "on_sinyal": {},
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -671,21 +665,27 @@
     ]
   },
   "mom_ay": {
-    "ay": "2026-12",
+    "ay": "2027-01",
     "kodlar": [
       "ENERY",
-      "AHGAZ",
       "TUPRS",
       "TKFEN",
+      "AHGAZ",
       "BRSAN",
+      "AYGAZ",
       "TAVHL",
-      "GARAN",
-      "CCOLA",
-      "ALARK",
       "RYSAS",
-      "AKSA",
+      "GARAN",
+      "ENJSA",
+      "ALARK",
+      "BIMAS",
+      "MPARK",
       "ENTRA",
-      "THYAO"
+      "THYAO",
+      "PGSUS",
+      "ISCTR",
+      "ASELS",
+      "TOASO"
     ]
   },
   "bs_gonderilen": {
