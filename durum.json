@@ -657,12 +657,10 @@
     "YKBNK": "SAT",
     "ZOREN": "SAT"
   },
-  "kap_son": 1720526,
+  "kap_son": 1720559,
   "tk_gonderilen": {
-    "tarih": "2027-01-01",
-    "kodlar": [
-      "CELHA"
-    ]
+    "tarih": "2027-01-02",
+    "kodlar": []
   },
   "mom_ay": {
     "ay": "2027-01",
@@ -689,16 +687,16 @@
     ]
   },
   "bs_gonderilen": {
-    "tarih": "2027-01-01",
+    "tarih": "2027-01-02",
     "kodlar": []
   },
   "d2_gonderilen": {
-    "tarih": "2027-01-01",
+    "tarih": "2027-01-02",
     "kodlar": []
   },
   "oa_tarih": "2027-01-01",
   "gunici": {
-    "tarih": "2027-01-01",
+    "tarih": "2027-01-02",
     "g": []
   },
   "sabah_tarih": "2027-01-01",
