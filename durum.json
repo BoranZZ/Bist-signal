@@ -195,7 +195,7 @@
     "INFO": "SAT",
     "INTET": "SAT",
     "ISCTR": "AL",
-    "ISDMR": "SAT",
+    "ISDMR": "AL",
     "ISGSY": "SAT",
     "ISGYO": "SAT",
     "ISKPL": "SAT",
@@ -377,7 +377,13 @@
   "hafta_tarih": "2026-12-25",
   "karar_kirilim_g": [],
   "alarm_tetik": [],
-  "on_sinyal": {},
+  "on_sinyal": {
+    "ISDMR": {
+      "sinyal": "AL",
+      "onceki": "SAT",
+      "tarih": "2027-01-01"
+    }
+  },
   "uv_son": {
     "A1CAP": "SAT",
     "ADEL": "SAT",
@@ -660,7 +666,9 @@
   "kap_son": 1720526,
   "tk_gonderilen": {
     "tarih": "2027-01-01",
-    "kodlar": []
+    "kodlar": [
+      "CELHA"
+    ]
   },
   "mom_ay": {
     "ay": "2026-12",
